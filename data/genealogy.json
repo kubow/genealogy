@@ -70,13 +70,13 @@
     {
       "id": "P0002",
       "name": "Joseph",
-      "birth_date": "c. 1803 (age 35 at marriage 31 Jul 1838)",
-      "birth_place": "Rudslavice",
+      "birth_date": "1805-04-15 (baptism)",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
       "father": "P0152",
       "mother": "P0153",
       "sex": "M",
-      "confidence": "probable",
-      "notes": "Born c. 1803 (age 35 at his 1838 marriage); baptism not found \u2013 not in Ludslavice, where Waida baptisms start only in 1807. The MyHeritage birth date 8 Dec 1827 was wrong (that entry is a Joseph Gaja). Death not yet found.",
+      "confidence": "confirmed",
+      "notes": "Baptised 15 Apr 1805 in Kostelec u Hole\u0161ova no. 16, son of Franz Wajda, Bauer, and Anna d. of \u2020 Karl Dowrtil (S0079). Moved with his parents to Ludslavice no. 18 in 1807/08; age '35' at his 1838 marriage is overstated by ~2 years. Death not yet found.",
       "provenance": "primary",
       "birth_surname": "Waida",
       "married_surname": "",
@@ -134,6 +134,14 @@
           "date": "1916",
           "source_id": "S0008",
           "evidence": "Frantisek Vajda death 1916"
+        },
+        {
+          "type": "birth",
+          "value": "baptised Josef at Kostelec no. 16, son of Franz Wajda, Bauer, and Anna (Dowrtil)",
+          "date": "1805-04-15",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0079",
+          "evidence": "Josef Wajda baptism 15 Apr 1805, Kostelec (book 7857, fol. 275)"
         }
       ]
     },
@@ -1389,16 +1397,16 @@
     {
       "id": "P0152",
       "name": "Franz",
-      "birth_date": "c. 1764 (age 63 at death 1827)",
+      "birth_date": "1764-01-03 (baptism)",
       "death_date": "1827-06-05",
-      "birth_place": "",
+      "birth_place": "Kostelec u Hole\u0161ova",
       "death_place": "Ludslavice no. 18",
-      "father": "",
-      "mother": "",
+      "father": "P0181",
+      "mother": "P0182",
       "sex": "M",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Origin unknown: he appears in Ludslavice c. 1806\u201307 (lodger at no. 17 in 1807, owner of farm no. 18 from 1808). His baptism (c. 1764) and marriage to Anna (c. 1795\u20131803) were not found in Ludslavice, Prusinovice, Vrb\u011btice or Lechotice (see research_log.json). The farm was held 1806\u201308 by Athanasius Wayda, relationship unknown. Godfather of his children 1807\u20131814 was 'Paul R\u2026/L\u2026, farmer and village mayor of L\u2026tz' (probably Lechotice) \u2013 possibly kin.",
+      "notes": "Baptised 3 Jan 1764 in Kostelec u Hole\u0161ova, son of Thomas Wajda, farmer, and Catharina (S0076; a namesake son of Paulus Wajda, lodger, was born Apr 1764). Half-l\u00e1n farmer at Kostelec old no. 16 (= later no. 18). First wife Veronika Zame\u010dn\u00edk (m. 25 Feb 1783), children 1784\u20131797 incl. Athanasius (1784); widower by Nov 1798, when he contracted marriage with Anna Dowrtil. Farm swap with son Athanas 1806\u201308; from 1808 at Ludslavice no. 18, died there 1827.",
       "birth_surname": "Waida",
       "married_surname": "",
       "facts": [
@@ -1419,7 +1427,7 @@
         },
         {
           "type": "property",
-          "value": "took over half-l\u00e1n farm (halber Lahnersgrund) no. 18 in Rutzlawitz, price 3200 fl (hypotheca 1600 fl)",
+          "value": "took over half-l\u00e1n farm no. 18 in Rutzlawitz from his son Athanas, price 3200 fl (hypotheca 1600 fl)",
           "date": "1808-06-10",
           "place": "Ludslavice",
           "source_id": "S0044",
@@ -1477,6 +1485,84 @@
           "date": "1827",
           "source_id": "S0033",
           "evidence": "Franz Waida death 5 Jun 1827, Ludslavice no. 18 (deaths book 8165, fol. 45, scan 23): Bauer, aged 63"
+        },
+        {
+          "type": "marriage contract",
+          "value": "marriage contract with Anna, daughter of Karel Dowrtil; in it Franz pledges his half-l\u00e1n farm Kostelec 'pod Num. 16' (= later no. 18)",
+          "date": "1798-11-25",
+          "place": "Hole\u0161ov",
+          "source_id": "S0069",
+          "evidence": "Marriage contract Franz Waida \u00d7 Anna Dowrtil, Hole\u0161ov 25 Nov 1798 (Ehepaktebuch 1797\u20131800, scan 157)"
+        },
+        {
+          "type": "signature",
+          "value": "signed himself 'Franz Waydt, \u017eenich' (no cross \u2014 could write?); groom's witness Pawel Zamazal(?); no father signed for him",
+          "date": "1798-11-25",
+          "source_id": "S0069",
+          "evidence": "Marriage contract Franz Waida \u00d7 Anna Dowrtil, Hole\u0161ov 25 Nov 1798 (Ehepaktebuch 1797\u20131800, scan 157)"
+        },
+        {
+          "type": "property",
+          "value": "signed (+++) as 'Franz Wagda, kupitel' (buyer) the purchase of farm no. 18 from Wenzl Zapletal \u2014 the deed text names the buyer as Athanas Wagda",
+          "date": "1806-09-10",
+          "place": "Ludslavice",
+          "source_id": "S0068",
+          "evidence": "Purchase contract Zapletal \u2192 Athanas Wagda, 10 Sep 1806 (kniha listin 13351, scans 249\u2013250)"
+        },
+        {
+          "type": "property",
+          "value": "half-l\u00e1n farm Kostelec no. 18 written to him by virtue of his marriage contract",
+          "date": "1798-12-08",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0071",
+          "evidence": "Kostelec land book 13395, fol. 91, house no. 18"
+        },
+        {
+          "type": "family",
+          "value": "signed (+++) as 'Franz Wagda, otec' (father of the groom) on son Athanas's marriage contract; Athanas receives the Kostelec farm",
+          "date": "1807-10-08",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0072",
+          "evidence": "Marriage contract Atanaz Weida \u00d7 Anastasia Tomanek, Kostelec 8 Oct 1807 (Ehepaktebuch II, scan 312)"
+        },
+        {
+          "type": "property",
+          "value": "named as holder of the half-l\u00e1n farm Kostelec no. 16 (old numbering; = later no. 18) when the 1781 village land book was set up",
+          "date": "c. 1781",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0075",
+          "evidence": "Kostelec land book 1781 (kniha 13391), fol. 106, heading 'N: 16 Halblahner Franz Waida'"
+        },
+        {
+          "type": "birth",
+          "value": "baptised Franciscus, son of Thomas Wajda, farmer, and Catharina",
+          "date": "1764-01-03",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0076",
+          "evidence": "Franciscus Wajda baptism 3 Jan 1764, Kostelec (book 7857, fol. 72)"
+        },
+        {
+          "type": "family",
+          "value": "father (Franz Wajda, Bauer, Kostelec no. 16) at son Athanasius's baptism; wife Veronika (Zamazal?)",
+          "date": "1784-01-17",
+          "place": "Kostelec no. 16",
+          "source_id": "S0077",
+          "evidence": "Athanasius Wajda baptism 17 Jan 1784, Kostelec (book 7857, fol. 198)"
+        },
+        {
+          "type": "origin",
+          "value": "called 'wdowcem z Kostelce' (widower from Kostelec) \u2014 first wife Veronika had died",
+          "date": "1798-11-25",
+          "source_id": "S0069",
+          "evidence": "Marriage contract Franz Waida \u00d7 Anna Dowrtil, Hole\u0161ov 25 Nov 1798 (Ehepaktebuch 1797\u20131800, scan 157)"
+        },
+        {
+          "type": "marriage",
+          "value": "married (1) Veronika, daughter of Paul Zame\u010dn\u00edk; he is 'son of Thomas Wajda'",
+          "date": "1783-02-25",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0081",
+          "evidence": "Marriage Franz Wajda \u00d7 Veronica Zame\u010dn\u00edk, 25 Feb 1783 (book 7871, p. 71)"
         }
       ]
     },
@@ -1517,6 +1603,14 @@
           "date": "1809",
           "source_id": "S0035",
           "evidence": "Josefa Wajda baptism 20 May 1809, Ludslavice no. 18 (book 8156, fol. 41, scan 22): Franz Wajda, Bauer; Anna d. of Karl Dowr\u017eil, podsedn\u00edk in Wrb\u011btitz"
+        },
+        {
+          "type": "marriage contract",
+          "value": "bride ('Anna Dowrtilka, new\u011bsta', signed +++) in marriage contract with Franz Waida; her father Karel signed",
+          "date": "1798-11-25",
+          "place": "Hole\u0161ov",
+          "source_id": "S0069",
+          "evidence": "Marriage contract Franz Waida \u00d7 Anna Dowrtil, Hole\u0161ov 25 Nov 1798 (Ehepaktebuch 1797\u20131800, scan 157)"
         }
       ]
     },
@@ -1716,7 +1810,7 @@
       "id": "P0160",
       "name": "Karl",
       "birth_date": "c. 1740\u20131765 (est.: granddaughter b. 1807)",
-      "death_date": "",
+      "death_date": "before 15 Apr 1805 (\u2020 in grandson Josef's baptism)",
       "birth_place": "",
       "death_place": "",
       "father": "",
@@ -1748,6 +1842,14 @@
           "date": "1816",
           "source_id": "S0037",
           "evidence": "Lucia Wajda baptism 15 Mar 1816, Ludslavice no. 18 (book 8156, fol. 56, scan 30): Franz Wajda, Bauer; Anna d. of Karl Dowr\u017eil, podsedn\u00edk von Wrb\u011btitz"
+        },
+        {
+          "type": "signature",
+          "value": "signed (+++) as 'Karel Dowrtil, otec' (father of the bride) on daughter Anna's marriage contract with Franz Waida",
+          "date": "1798-11-25",
+          "place": "Hole\u0161ov",
+          "source_id": "S0069",
+          "evidence": "Marriage contract Franz Waida \u00d7 Anna Dowrtil, Hole\u0161ov 25 Nov 1798 (Ehepaktebuch 1797\u20131800, scan 157)"
         }
       ]
     },
@@ -1829,32 +1931,72 @@
     {
       "id": "P0164",
       "name": "Athanasius",
-      "birth_date": "",
+      "birth_date": "1784-01-17 (baptism)",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0152",
+      "mother": "P0183",
       "sex": "M",
-      "confidence": "possible",
+      "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Owned farm no. 18 only 1806\u20131808, then Franz took it over. Relationship to Franz unknown (father? brother?). No baptisms, marriage or death of his in Ludslavice. The Hole\u0161ov deed-book index points to folio 325, but the deed is not there.",
+      "notes": "Son of Franz Waida of Kostelec (1807 marriage contract: 'Atanazem, Synem Franze Wajdy z Kostelce'; Franz signs as 'otec'). Mother Veronika, daughter of Paul Zamazal(?) of Kostelec (Franz's first wife). Married Anastasia, daughter of Jan Tomanek, farmer of Kostelec (contract 8 Oct 1807). Took over the family farm Kostelec no. 18 on 27 Nov 1807. The 1806 purchase of Ludslavice no. 18 was made in his name with Franz signing as buyer; in 1808 that farm passed to Franz. The name 'Anastasius' in family tradition probably mixes Athanasius with his wife Anastasia. Previously assumed to be Franz's father \u2013 disproved.",
       "birth_surname": "Waida",
       "married_surname": "",
       "facts": [
         {
-          "type": "residence",
-          "value": "lived at Ludslavice no. 18 (owner 1806\u20131808)",
-          "date": "1806",
-          "source_id": "S0044",
-          "evidence": "Ludslavice land book (pozemkov\u00e1 kniha) houses 1\u201355, 1798\u20131837, Hole\u0161ov estate (MZA, Pozemkov\u00e9 knihy, kniha 13405), house no. 18 at fol. 94\u201398 (viewer scans 97\u201398): owners Athanasius Wagda (10 Sep 1806), Franz Wagda (10 Jun 1808, 3200 fl), then Josef Waida"
+          "type": "property",
+          "value": "bought half-l\u00e1n farm no. 18 from Wenzl Zapletal for 3200 fl (with 2 horses, wagon, plough)",
+          "date": "1806-09-10",
+          "place": "Ludslavice",
+          "source_id": "S0068",
+          "evidence": "Purchase contract Zapletal \u2192 Athanas Wagda, 10 Sep 1806 (kniha listin 13351, scans 249\u2013250)"
+        },
+        {
+          "type": "origin",
+          "value": "called 'Atanaz Wagda z Kostelce(?)' \u2014 word hard to read, but Kostelec fits the 1807 records",
+          "date": "1806-09-10",
+          "source_id": "S0068",
+          "evidence": "Purchase contract Zapletal \u2192 Athanas Wagda, 10 Sep 1806 (kniha listin 13351, scans 249\u2013250)"
+        },
+        {
+          "type": "signature",
+          "value": "the buyer's cross-signature is written 'Franz Wagda, kupitel' \u2014 Franz signed the purchase for/with him",
+          "date": "1806-09-10",
+          "source_id": "S0068",
+          "evidence": "Purchase contract Zapletal \u2192 Athanas Wagda, 10 Sep 1806 (kniha listin 13351, scans 249\u2013250)"
+        },
+        {
+          "type": "marriage contract",
+          "value": "marriage contract with Anastasia, daughter of Jan Tomanek, farmer of Kostelec; he is 'son of Franz Wajda of Kostelec'",
+          "date": "1807-10-08",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0072",
+          "evidence": "Marriage contract Atanaz Weida \u00d7 Anastasia Tomanek, Kostelec 8 Oct 1807 (Ehepaktebuch II, scan 312)"
         },
         {
           "type": "property",
-          "value": "owner of half-l\u00e1n farm no. 18 (bought for 3200 fl)",
-          "date": "1806",
+          "value": "half-l\u00e1n farm Kostelec no. 18 (his father's) written to him by virtue of his marriage contract",
+          "date": "1807-11-27",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0071",
+          "evidence": "Kostelec land book 13395, fol. 91, house no. 18"
+        },
+        {
+          "type": "property",
+          "value": "registered owner of Ludslavice no. 18 from 10 Sep 1806 until 10 Jun 1808, when it passed to his father Franz (he himself stayed in Kostelec)",
+          "date": "1806-09-10",
+          "place": "Ludslavice",
           "source_id": "S0044",
-          "evidence": "Ludslavice land book (pozemkov\u00e1 kniha) houses 1\u201355, 1798\u20131837, Hole\u0161ov estate (MZA, Pozemkov\u00e9 knihy, kniha 13405), house no. 18 at fol. 94\u201398 (viewer scans 97\u201398): owners Athanasius Wagda (10 Sep 1806), Franz Wagda (10 Jun 1808, 3200 fl), then Josef Waida"
+          "evidence": "Ludslavice land book II (kniha 13405), house no. 18, fol. 94\u201398"
+        },
+        {
+          "type": "birth",
+          "value": "baptised Athanasius at Kostelec no. 16, son of Franz Wajda, Bauer, and Veronika",
+          "date": "1784-01-17",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0077",
+          "evidence": "Athanasius Wajda baptism 17 Jan 1784, Kostelec (book 7857, fol. 198)"
         }
       ]
     },
@@ -2324,6 +2466,271 @@
           "evidence": "Thomas Nowosad + Veronika \u0160migura marriage 9 Feb 1848, Zl\u00edn parish (marriages book 4184, p. 191, scan 98)"
         }
       ]
+    },
+    {
+      "id": "P0180",
+      "name": "Anastasia",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "sex": "F",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Jan Tomanek, farmer (hospod\u00e1\u0159) in Kostelec. Married Athanas Waida 1807 (contract 8 Oct 1807).",
+      "birth_surname": "Tomanek",
+      "married_surname": "Waida",
+      "facts": [
+        {
+          "type": "marriage contract",
+          "value": "bride ('Anastazia Tomankowa, new\u011bsta', signed +++) in marriage contract with Athanas Waida",
+          "date": "1807-10-08",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0072",
+          "evidence": "Marriage contract Atanaz Weida \u00d7 Anastasia Tomanek, Kostelec 8 Oct 1807 (Ehepaktebuch II, scan 312)"
+        }
+      ]
+    },
+    {
+      "id": "P0181",
+      "name": "Thomas",
+      "sex": "M",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "c. 1725\u20131735 (first child 1757)",
+      "death_date": "1790-10 (c. 13 Oct)",
+      "birth_place": "",
+      "death_place": "Kostelec u Hole\u0161ova no. 10",
+      "father": "P0188",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Farmer (rusticus) in Kostelec u Hole\u0161ova; children baptised there from 1757 (index: Johann 1757 \u2026 Veronika). Father of Franz (b. 1764) \u2014 probably the holder of Kostelec no. 16 before him. Son of the late Georg Wa\u2026(?) [Wajda], farmer of Kostelec; married Catharina 12 Jul 1756 (S0082).",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "rusticus (farmer) in Kostelec; father at son Franciscus's baptism",
+          "date": "1764-01-03",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0076",
+          "evidence": "Franciscus Wajda baptism 3 Jan 1764, Kostelec (book 7857, fol. 72)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Catharina, daughter of Mathias Matusa(?), schoolmaster (ludi rector) of Kostelec; groom 'son of the late Georg Wa\u2026, farmer of Kostelec'",
+          "date": "1756-07-12",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0082",
+          "evidence": "Marriage Thomas Wajda \u00d7 Catharina, 12 Jul 1756 (book 7871, p. 2)"
+        },
+        {
+          "type": "death",
+          "value": "died as 'Inmann, ein armer Mann' (lodger, poor man) at Kostelec no. 10 \u2014 had handed the farm to son Franz; age blotted",
+          "date": "1790-10",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0083",
+          "evidence": "Thomas Wajda death Oct 1790, Kostelec (book 7883, fol. 153)"
+        }
+      ]
+    },
+    {
+      "id": "P0182",
+      "name": "Catharina",
+      "sex": "F",
+      "birth_surname": "Matusa (?)",
+      "married_surname": "Wajda",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Mathias Matusa(?), schoolmaster (ludi rector) in Kostelec (1756 marriage, S0082; reading uncertain).",
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother at son Franciscus's baptism",
+          "date": "1764-01-03",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0076",
+          "evidence": "Franciscus Wajda baptism 3 Jan 1764, Kostelec (book 7857, fol. 72)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Thomas Wajda; daughter of Mathias Matusa(?), ludi rector of Kostelec",
+          "date": "1756-07-12",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0082",
+          "evidence": "Marriage Thomas Wajda \u00d7 Catharina, 12 Jul 1756 (book 7871, p. 2)"
+        }
+      ]
+    },
+    {
+      "id": "P0183",
+      "name": "Veronika",
+      "sex": "F",
+      "birth_surname": "Zame\u010dn\u00edk",
+      "married_surname": "Wajda",
+      "birth_date": "",
+      "death_date": "between 1797 and Nov 1798 (Franz a widower by 25 Nov 1798)",
+      "birth_place": "Kostelec u Hole\u0161ova",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "First wife of Franz Wajda; daughter of Paul Zame\u010dn\u00edk of Kostelec (1783 marriage S0081; the 1798 witness 'Pawel Zam\u2026' is probably her father). Children baptised in Kostelec 1784\u20131797: Athanasius, Johann, Anna, Franz, Johanna, Paul, Josef.",
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Athanasius; called daughter of Paul Zamazal(?) von da",
+          "date": "1784-01-17",
+          "place": "Kostelec no. 16",
+          "source_id": "S0077",
+          "evidence": "Athanasius Wajda baptism 17 Jan 1784, Kostelec (book 7857, fol. 198)"
+        },
+        {
+          "type": "alive",
+          "value": "mother of Josef (\u2020) \u2014 last record alive",
+          "date": "1797",
+          "place": "Kostelec no. 16",
+          "source_id": "S0078",
+          "evidence": "Josef Wajda baptism 1797, Kostelec (book 7857, fol. 256)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Franz Wajda, son of Thomas; she is daughter of Paul Zame\u010dn\u00edk",
+          "date": "1783-02-25",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0081",
+          "evidence": "Marriage Franz Wajda \u00d7 Veronica Zame\u010dn\u00edk, 25 Feb 1783 (book 7871, p. 71)"
+        }
+      ]
+    },
+    {
+      "id": "P0184",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1797",
+      "death_date": "young (marked \u2020)",
+      "birth_place": "Kostelec no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0183",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Son of Franz and his first wife Veronika; died young. Not the ancestor Josef (b. c. 1803, son of Anna Dowrtil).",
+      "facts": [
+        {
+          "type": "residence",
+          "value": "born at Kostelec no. 16; marked \u2020 in the register",
+          "date": "1797",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0078",
+          "evidence": "Josef Wajda baptism 1797, Kostelec (book 7857, fol. 256)"
+        }
+      ]
+    },
+    {
+      "id": "P0185",
+      "name": "Rosina",
+      "sex": "F",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1799-01-02",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0153",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and Anna Dowrtil, baptised in Kostelec. First name reading uncertain.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised at Kostelec no. 16",
+          "date": "1799-01-02",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0080",
+          "evidence": "Kostelec births book 7857, fol. 260\u2013272"
+        }
+      ]
+    },
+    {
+      "id": "P0186",
+      "name": "Karl",
+      "sex": "M",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1800-03-29",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0153",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and Anna Dowrtil, baptised in Kostelec.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised at Kostelec no. 16",
+          "date": "1800-03-29",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0080",
+          "evidence": "Kostelec births book 7857, fol. 260\u2013272"
+        }
+      ]
+    },
+    {
+      "id": "P0187",
+      "name": "Ignatz",
+      "sex": "M",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1803-10-13",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0153",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and Anna Dowrtil, baptised in Kostelec.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised at Kostelec no. 16",
+          "date": "1803-10-13",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0080",
+          "evidence": "Kostelec births book 7857, fol. 260\u2013272"
+        }
+      ]
+    },
+    {
+      "id": "P0188",
+      "name": "Georg",
+      "sex": "M",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "",
+      "death_date": "before 12 Jul 1756",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "possible",
+      "provenance": "primary",
+      "notes": "Farmer (rusticus) in Kostelec, dead by 1756; father of Thomas. Surname obscured in the record (S0082) \u2014 Wajda via the index.",
+      "facts": []
     }
   ],
   "events": [
@@ -2831,12 +3238,14 @@
     {
       "id": "E-marriage-franz-anna-dvorel",
       "event_type": "Marriage",
-      "date": "",
-      "place": "",
-      "confidence": "probable",
+      "date": "1798-11-25",
+      "place": "Hole\u0161ov (contract)",
+      "confidence": "confirmed",
       "groom_id": "P0152",
       "bride_id": "P0153",
       "source_ids": [
+        "S0069",
+        "S0071",
         "S0006",
         "S0020",
         "S0031",
@@ -2849,7 +3258,7 @@
         "S0043"
       ],
       "provenance": "primary",
-      "notes": "Marriage record not found. Not in Ludslavice (1797\u20131809), Vrb\u011btice (1797\u20131805), Prusinovice (1784\u20131843) or Lechotice (1784\u20131825)."
+      "notes": "Marriage contract made 25 Nov 1798 in Hole\u0161ov, registered 5 Dec 1798 (S0069); church wedding not yet found (Kostelec/Hole\u0161ov parish, winter 1798/99). Not in Ludslavice (1797\u20131809), Vrb\u011btice (1797\u20131805), Prusinovice or Lechotice."
     },
     {
       "id": "E-marriage-johann-dvorel-veronika",
@@ -3216,6 +3625,104 @@
       ],
       "provenance": "primary",
       "notes": "Date from a margin note or age at death; not a direct record."
+    },
+    {
+      "id": "E1807-10-08-marriage-contract-athanas-anastasia",
+      "event_type": "Marriage",
+      "date": "1807-10-08",
+      "place": "Kostelec u Hole\u0161ova",
+      "confidence": "confirmed",
+      "groom_id": "P0164",
+      "bride_id": "P0180",
+      "source_ids": [
+        "S0072",
+        "S0071"
+      ],
+      "provenance": "primary",
+      "notes": "Date is the marriage contract (Eheabrede), registered 27 Nov 1807; church wedding not yet found."
+    },
+    {
+      "id": "E1764-01-03-baptism-franz-wajda",
+      "event_type": "Birth",
+      "date": "1764-01-03",
+      "place": "Kostelec u Hole\u0161ova",
+      "confidence": "confirmed",
+      "person_id": "P0152",
+      "source_ids": [
+        "S0076"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E1784-01-17-baptism-athanasius-wajda",
+      "event_type": "Birth",
+      "date": "1784-01-17",
+      "place": "Kostelec u Hole\u0161ova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0164",
+      "source_ids": [
+        "S0077"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E-marriage-thomas-catharina-wajda",
+      "event_type": "Marriage",
+      "date": "1756-07-12",
+      "place": "Kostelec u Hole\u0161ova",
+      "confidence": "probable",
+      "groom_id": "P0181",
+      "bride_id": "P0182",
+      "source_ids": [
+        "S0082",
+        "S0076"
+      ],
+      "provenance": "primary",
+      "notes": "Groom surname obscured; index gives Wajda Thomas p. 2."
+    },
+    {
+      "id": "E-marriage-franz-veronika-wajda",
+      "event_type": "Marriage",
+      "date": "1783-02-25",
+      "place": "Kostelec u Hole\u0161ova",
+      "confidence": "confirmed",
+      "groom_id": "P0152",
+      "bride_id": "P0183",
+      "source_ids": [
+        "S0081",
+        "S0077",
+        "S0078"
+      ],
+      "provenance": "primary",
+      "notes": "Church marriage, Kostelec, groom from no. 16."
+    },
+    {
+      "id": "E1805-04-15-baptism-josef-wajda",
+      "event_type": "Birth",
+      "date": "1805-04-15",
+      "place": "Kostelec u Hole\u0161ova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0002",
+      "source_ids": [
+        "S0079"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E1790-10-death-thomas-wajda",
+      "event_type": "Death",
+      "date": "1790-10",
+      "place": "Kostelec u Hole\u0161ova no. 10",
+      "confidence": "confirmed",
+      "person_id": "P0181",
+      "source_ids": [
+        "S0083"
+      ],
+      "provenance": "primary",
+      "notes": "Inmann, poor man; age illegible."
     }
   ],
   "sources": [
@@ -3747,7 +4254,7 @@
     },
     {
       "id": "S0047",
-      "title": "Holleschauer Urkundenbuch (Kniha listin) vol. II, 1801\u20131809, Hole\u0161ov estate (MZA Pozemkov\u00e9 knihy, kniha 13351, digitised, 439 scans). Name index (scan 434, W): 'Wayda Athanas von Ludslawitz \u2014 fol. 325'. Folio 325r (scan 333) however holds the Joseph Trunkat contract (May 1808); the Wayda deed itself not yet located \u2014 checked scans 247\u2013248 (fol. 248\u2013249), 331\u2013335 (fol. 320\u2013327) \u2014 2026-11-14. Further check 2026-11-14: contract headings on scans 329\u2013351 (\u2248 fol. 321\u2013343, dated mid-April to 25 June 1808) read one by one \u2014 no Wayda/Waida contract; folio 325 = Trunkat (14 May 1808). The 10 Jun 1808 Franz Wagda deed is therefore not in this run; the 'fol. 325' references may point to a different book (e.g. a separate Kaufprotokoll or Dlu\u017en\u00ed kniha 1806\u20131812).",
+      "title": "Holleschauer Urkundenbuch (Kniha listin) vol. II, 1801\u20131809, Hole\u0161ov estate (MZA Pozemkov\u00e9 knihy, kniha 13351, digitised, 439 scans). Name index (scan 434, W): 'Wayda Athanas von Ludslawitz \u2014 fol. 325'. Folio 325r (scan 333) however holds the Joseph Trunkat contract (May 1808); the Wayda deed itself not yet located \u2014 checked scans 247\u2013248 (fol. 248\u2013249), 331\u2013335 (fol. 320\u2013327) \u2014 2026-11-14. Further check 2026-11-14: contract headings on scans 329\u2013351 (\u2248 fol. 321\u2013343, dated mid-April to 25 June 1808) read one by one \u2014 no Wayda/Waida contract; folio 325 = Trunkat (14 May 1808). The 10 Jun 1808 Franz Wagda deed is therefore not in this run; the 'fol. 325' references may point to a different book (e.g. a separate Kaufprotokoll or Dlu\u017en\u00ed kniha 1806\u20131812). UPDATE 2026-11-20: the 1806 purchase deed (Tomo 2 fol. 249) IS in this book at viewer scans 249\u2013250 (foliation \u2260 scan \u2212 8 in this part; earlier check of scans 247\u2013248 was too early) \u2014 see S0068.",
       "type": "Deed book (Kniha listin / Urkundenbuch)",
       "parish": "Hole\u0161ov estate",
       "date": "1801-1809",
@@ -3994,6 +4501,198 @@
       "archive_url": "https://www.mza.cz/actapublica/matrika/detail/4263?image=216000010-000253-003371-000000-004397-000000-FM-B09824-00270.jp2",
       "image_url": "https://www.mza.cz/actapublica/matrika/detail/4263?image=216000010-000253-003371-000000-004397-000000-FM-B09824-00270.jp2",
       "local_image": "",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0068",
+      "title": "Purchase contract Wenzl Zapletal \u2192 Athanas Wagda, Ludslavice no. 18 half-l\u00e1n farm, 10 Sep 1806 (Holleschauer Urkundenbuch II, MZA Pozemkov\u00e9 knihy kniha 13351, viewer scans 249\u2013250 = 'Tomo 2do Folio 249' cited in the land book). Heading 'Wenzl Zapletal mit Athanas Wagda'; body (Czech): sale made in Rutzlawice between Wenzel Zapletal (seller) and 'Atanaz Wagda z L?\u2026ky' (buyer; origin village uncertain, best reading 'z Lhotky', alternative 'z Lechotic'); price 3200 fl (1000 + 1000 + 1200); seller leaves 2 horses, 1 wagon, 1 plough; item 4: Atanaz Wagda the rightful owner from today. Signed with crosses: '+++ Franz Wagda, kupitel' (!) and '+++ Wenzl Zapletal, prodawatel'; witnesses Jan D\u2026a(?) and Josef \u2026(?); 'vide Ludslawitzer Grundbuch Folio 97'. Read 2026-11-20 from viewer screenshots (ARON viewer, hi-dpi).",
+      "type": "Deed book (Kniha listin / Urkundenbuch)",
+      "parish": "Ludslavice (Hole\u0161ov estate)",
+      "date": "1806-09-10",
+      "archive_url": "https://www.mza.cz/aron/apu/8ae5297c-4bad-4a3c-b6f8-1f4a75f42176",
+      "image_url": "https://www.mza.cz/aron/apu/8ae5297c-4bad-4a3c-b6f8-1f4a75f42176",
+      "local_image": "media/vajda/mza_13351_250_wayda_kontrakt_1806_podpisy.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0069",
+      "title": "Marriage contract (Eheabrede) 'Frans Waida mit Anna Dowrtilin', Hole\u0161ov, 25 Nov 1798, registered 5 Dec 1798 (Holleschauer Ehepaktebuch / Kniha svatebn\u00edch smluv 1797\u20131800, MZA Pozemkov\u00e9 knihy, viewer scan 157, folio 152v\u2013153; found via name index D, scan 374: 'Dowrtilin Anna mit Franz Waida p.v.'). Text (Czech): made between 'Frantzem Waidau, Ond\u0159ejow\u00fdm(?) synem z Kostelce(?), jako\u017eto \u017eenichem' and 'Annau, wlastn\u00ed dcerau Karla Dowrtila, jako\u017eto new\u011bstau ze Wrb\u011btic(?)'. Signed: 'Franz Waydt(?) \u017eenich', 'Pawel Zamazal(?) sw\u011bdek' (groom's side \u2014 no father signs); '+++ Anna Dowrtilka new\u011bsta', '+++ Karel Dowrtil otec', '+++ Ji\u0159\u00ed \u2026 sw\u011bdek'. 'Vorgemerkt in dem neuen Kostelecer(?) Grundbuch Folio 91 unterm 8ten December 798'. Father's name and villages are uncertain readings. Read 2026-11-20 from ARON viewer screenshots. Full read 2026-11-20: article 2 ('Druh\u00e9') \u2014 the groom Franz Weida [brings/settles on the bride] his half-l\u00e1n farm 'w d\u011bdin\u011b Kostelcy pod Num. 16 le\u017e\u00edc\u00edm' with its farmstead (old house no. 16 = later no. 18); a phrase in it may read 'od 15 let' (held for 15 years?) \u2014 uncertain. The father's name is not repeated in the body text. Article 3 ('T\u0159et\u00ed') concerns the bride's dowry/duties. CORRECTION 2026-11-20: the word after 'Frantzem Waidau' reads better as 'wdowcem' (widower), not 'Ond\u0159ejow\u00fdm' \u2014 consistent with first wife Veronika (alive 1797, S0078). Franz's father is Thomas (baptism S0076).",
+      "type": "Marriage contract book (Kniha svatebn\u00edch smluv)",
+      "parish": "Hole\u0161ov estate",
+      "date": "1798-11-25",
+      "archive_url": "https://www.mza.cz/aron/apu/da32146f-08da-412d-9bd6-05877f5366e1",
+      "image_url": "https://www.mza.cz/aron/apu/da32146f-08da-412d-9bd6-05877f5366e1",
+      "local_image": "media/vajda/mza_13372_157_waida_dowrtil_1798_hlavicka.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0070",
+      "title": "Holleschauer Ehepaktebuch II 1800\u20131811 (MZA kniha 13373), name index W (scan 453): only the first ~10 entries read 2026-11-20, no Waida among them \u2014 NOT a full negative: Athanas Waida's 1807 contract is in this book at fol. 307v (S0072)",
+      "type": "Marriage contract book (index)",
+      "parish": "Hole\u0161ov estate",
+      "date": "1800-1811",
+      "archive_url": "https://www.mza.cz/aron/apu/107a2f6e-449c-4178-ac67-5ac53b8e8907",
+      "image_url": "https://www.mza.cz/aron/apu/107a2f6e-449c-4178-ac67-5ac53b8e8907",
+      "local_image": "",
+      "reliability": "low",
+      "priority": "primary"
+    },
+    {
+      "id": "S0071",
+      "title": "Kostelec u Hole\u0161ova land book 'Kostelletz-Grundbuch' 1797\u20131835, houses 1\u201390 (MZA Pozemkov\u00e9 knihy kniha 13395, viewer scans 37\u201338), folio 91: 'Haus No. 18, Halblahner'. Owners: Franz Waida \u2014 8 Dec 1798, by the marriage contract (Ehepaktenbuch fol. 152 p.v. et 153) the half-l\u00e1n farm no. 18 with fundus instructus written to him; Athanas Waida \u2014 27 Nov 1807, by the marriage contract in Ehepaktenbuch Tomo 2 fol. 307 p.v.; Joseph Wagda \u2014 4 Aug 1819 (fol. 91v). Read 2026-11-20.",
+      "type": "Land register (pozemkov\u00e1 kniha)",
+      "parish": "Kostelec u Hole\u0161ova (Hole\u0161ov estate)",
+      "date": "1798-1819",
+      "archive_url": "https://www.mza.cz/aron/apu/c6575344-9aef-454f-bdf4-626926bf4bab",
+      "image_url": "https://www.mza.cz/aron/apu/c6575344-9aef-454f-bdf4-626926bf4bab",
+      "local_image": "media/vajda/mza_13395_037_kostelec_c18_fol91.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0072",
+      "title": "Marriage contract 'Atanaz Weida mit Anastasia Tomanek', Kostelec 8 Oct 1807, registered 27 Nov 1807 (Holleschauer Ehepaktebuch II 1800\u20131811, MZA kniha 13373, viewer scan 312, fol. 307v\u2013308). Groom: 'Atanazem, Synem Franze Wajdy z Kostelce'; bride: 'Anastazi\u00ed, dcerau po Janu Tomankowi, hospod\u00e1\u0159i z Kostelce'. Signed: '+++ Franz Wagda, otec', '+++ Atanaz Wagda, \u017eenich'; '+++ Anastazia Tomankowa, new\u011bsta', '+++ Ignatz \u2026, sw\u011bdek'; 'vide Kostelecer Grundbuch Folio 91'. Read 2026-11-20.",
+      "type": "Marriage contract book (Kniha svatebn\u00edch smluv)",
+      "parish": "Kostelec u Hole\u0161ova (Hole\u0161ov estate)",
+      "date": "1807-10-08",
+      "archive_url": "https://www.mza.cz/aron/apu/107a2f6e-449c-4178-ac67-5ac53b8e8907",
+      "image_url": "https://www.mza.cz/aron/apu/107a2f6e-449c-4178-ac67-5ac53b8e8907",
+      "local_image": "media/vajda/mza_13373_312_atanaz_tomanek_1807_hlavicka.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0073",
+      "title": "Kostelec u Hole\u0161ova 'kniha d\u011bdiny Kostelza v roku 1781 zalo\u017een\u00e1', houses 1\u201360 (MZA Pozemkov\u00e9 knihy kniha 13391, no index), viewer scan 118 = fol. 115: heading 'N: 18, Halblahner, Franz Mlez\u00e1k(?)' (surname uncertain \u2014 possibly Zehnal) with red note 'Abgeschlossen vide Extract \u2026 pro 15(?) Kostelecz'; folios 115v\u2013118 blank \u2014 no owner entries for no. 18 in this book. Checked 2026-11-20. NOTE: this is old no. 18 \u2014 a DIFFERENT farm; the Waida farm is old no. 16 (S0075).",
+      "type": "Land register (pozemkov\u00e1 kniha)",
+      "parish": "Kostelec u Hole\u0161ova (Hole\u0161ov estate)",
+      "date": "1781",
+      "archive_url": "https://www.mza.cz/aron/apu/358b3007-3b33-4f62-af46-f4a37aa5c85b",
+      "image_url": "https://www.mza.cz/aron/apu/358b3007-3b33-4f62-af46-f4a37aa5c85b",
+      "local_image": "media/vajda/mza_13391_118_kostelec_c18_1781_hlavicka.jpg",
+      "reliability": "medium",
+      "priority": "primary"
+    },
+    {
+      "id": "S0074",
+      "title": "Kostelec u Hole\u0161ova land book 1779\u20131879 (MZA kniha 13392), house no. 18(a), Cat. No. 13, 'Bauern Grund der Franz Zehnal', fol. 97\u201398 (viewer scans 99\u2013100): bilingual emphyteutic contract for Franz Zehnal, signatures 1832/1834, farm split into 18a/18b on 28 Aug 1852 \u2014 this section starts only in the 1830s (after Josef Wagda 1819); no pre-1798 owners of no. 18 here. Checked 2026-11-20.",
+      "type": "Land register (pozemkov\u00e1 kniha)",
+      "parish": "Kostelec u Hole\u0161ova (Hole\u0161ov estate)",
+      "date": "1830s-1879",
+      "archive_url": "https://www.mza.cz/aron/apu/4b023bd0-d8ac-4caa-834e-e010a0cd6166",
+      "image_url": "https://www.mza.cz/aron/apu/4b023bd0-d8ac-4caa-834e-e010a0cd6166",
+      "local_image": "media/vajda/mza_13392_099_kostelec_c18a_zehnal.jpg",
+      "reliability": "medium",
+      "priority": "primary"
+    },
+    {
+      "id": "S0075",
+      "title": "Kostelec u Hole\u0161ova 'kniha d\u011bdiny Kostelza v roku 1781 zalo\u017een\u00e1' (MZA kniha 13391), viewer scan 109 = fol. 106: heading 'N: 16, Halblahner, Franz Waida'; red note 'Abgeschrieben vide Tomo III A folio 100' (same continuation as the 1819 Josef Wagda entry of house 18 in kniha 13395 \u2192 old no. 16 = later no. 18). No owner entries written under the heading. Read 2026-11-20.",
+      "type": "Land register (pozemkov\u00e1 kniha)",
+      "parish": "Kostelec u Hole\u0161ova (Hole\u0161ov estate)",
+      "date": "1781",
+      "archive_url": "https://www.mza.cz/aron/apu/358b3007-3b33-4f62-af46-f4a37aa5c85b",
+      "image_url": "https://www.mza.cz/aron/apu/358b3007-3b33-4f62-af46-f4a37aa5c85b",
+      "local_image": "media/vajda/mza_13391_109_kostelec_c16_1781_franz_waida.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0076",
+      "title": "Franciscus Wajda baptism 3 Jan 1764, Kostelec u Hole\u0161ova (births 1755\u20131837, book 7857, fol. 72, scan 37): parents Thomas Wajda, rusticus (farmer), + Catharina, Kostelec; godparents Wenceslaus Lochmann rusticus + Barbara his wife. Index (scan 231): 'Wajda Johann \u2014 Thomae Rust. 1757' family \u2014 Johann, Barbara, Anna, Franz (fol. 72), Johanna, Johanna, Katharina, Eva, Peter, Apollonia, Wenzl, Martin, Marina, Johanna, Veronika. NB a second Franciscus Wajda was baptised 22 Apr 1764 (fol. 74, scan 38), son of Paulus Wajda, inquilinus (lodger), + Veronica \u2014 same godparents; the farmer's son (Thomas) is the better fit for the later half-l\u00e1n holder. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1764-01-03",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00370.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00370.jp2",
+      "local_image": "media/vajda/mza_7857_037_franz_wajda_bapt_1764.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0077",
+      "title": "Athanasius Wajda baptism 17 Jan 1784, Kostelec no. 16 (book 7857, fol. 198, scan 100): father Franz Wajda, Bauer von da; mother Veronika, daughter of Paul Zamazal(?) von da; godparents Johann R\u2026(?), Richter von da, + Kristina his wife. Index (scan 232): 'Wajda Athanas \u2014 Francisci Rustici \u2014 fol. 198', siblings Johann 207, Anna 219, Franz 228, Johanna 235, Paul 248, Josef 256. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1784-01-17",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01000.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01000.jp2",
+      "local_image": "media/vajda/mza_7857_100_athanasius_bapt_1784.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0078",
+      "title": "Josef Wajda baptism 1797 (Sept./Oct., day 30?), Kostelec no. 16 (book 7857, fol. 256, scan 129): father Wajda Franz, Bauer; mother Veronika, daughter of Paul Zamazal(?) of Kostelec; marked \u2020 (died). Proves Franz's first wife Veronika alive in 1797. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1797",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01290.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01290.jp2",
+      "local_image": "media/vajda/mza_7857_129_josef_1797.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0079",
+      "title": "Josef Wajda baptism 15 Apr 1805, Kostelec no. 16 (book 7857, fol. 275, scan 139): father Franz Wajda, Bauer; mother Anna, daughter of \u2020 Karl Dowrtil, Podsedler von Wrb\u011btitz; godparents Johann Russibar(?) + Barbara; no death cross. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1805-04-15",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01390.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01390.jp2",
+      "local_image": "media/vajda/mza_7857_139_josef_wajda_bapt_1805.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0080",
+      "title": "Other children of Franz Wajda + Anna Dowrtil, Kostelec no. 16 (book 7857): Rosina(?) 2 Jan 1799 (fol. 260, scan 131), Karl 29 Mar 1800 (fol. 262, scan 132), Ignatz 13 Oct 1803 (fol. 272, scan 137) \u2014 mother each time 'Anna nach dem Karl Dowrtil von Wrb\u011btitz'. 1801\u20131802 and 1804: no Wajda child of Franz found (Franz + Anna appear only as godparents); 15 Aug 1801 Johann at no. 16 too smudged to read. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1799-1805",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01310.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01310.jp2",
+      "local_image": "",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0081",
+      "title": "Marriage Franciscus Wajda \u00d7 Veronica Zame\u010dn\u00edk, 25 Feb 1783, Kostelec no. 16 (marriages 1755\u20131865, book 7871, p. 71, scan 39): 'Wajda Franciscus honestus adolescens filius Wajda Thomae et honesta ancilla Veronica filia legitima Zame\u010dn\u00edk Pauli'; witnesses Georgius Dole\u017eel rusticus Kostelec, Joannes Wibiral quadrans Ro\u0161t\u011bn\u00ed. Groom index W (scan 126): Wajda Thomas p.2, Paul p.66, Franz p.71, Thomas p.81, Paul p.85, Athanas p.97 \u2014 no second marriage of Franz (1798/99) in this book. Read 2026-11-20 (the URL image code is a best guess; open book 8879 scan 39).",
+      "type": "Parish marriage register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1783-02-25",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B04902-00390.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B04902-00390.jp2",
+      "local_image": "media/vajda/mza_7871_039_franz_wajda_veronika_zamecnik_1783.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0082",
+      "title": "Marriage Thomas [Wajda] \u00d7 Catharina, 12 Jul 1756, Kostelec (book 7871, p. 2, scan 4): 'Adolescens Thomas filius post defunctum Georgium Wa\u2026(?) rusticum Kostelecio cum virgine Catharina filia Mathiae Matusa(?) Ludi-Rectoris Kostelecio'; witnesses Georgius Schiska, Joannes Ml\u010d\u00e1k(?), rustici. Groom's surname obscured by ink bleed-through \u2014 identified as Wajda by the groom index ('Wajda Thomas p. 2'). Bride's surname reading uncertain. Read 2026-11-20.",
+      "type": "Parish marriage register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1756-07-12",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B04902-00040.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B04902-00040.jp2",
+      "local_image": "media/vajda/mza_7871_004_thomas_wajda_catharina_1756.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0083",
+      "title": "Thomas Wajda death, Oct 1790 (day 13?), Kostelec no. 10 (deaths 1755\u20131847, book 7883, fol. 153, scan 78): 'Thomas Wajda, Inmann, ein armer Mann'; age blotted (6x?); cause read 'an Schlagfluss'(?). Index W (scan 184) lists him at fol. 15[3]. Read 2026-11-20 (URL image code inferred; open book 8883 scan 78).",
+      "type": "Parish death register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1790-10",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B04902-00780.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B04902-00780.jp2",
+      "local_image": "media/vajda/mza_7883_078_thomas_wajda_death_1790.jpg",
       "reliability": "high",
       "priority": "primary"
     }

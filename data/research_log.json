@@ -67,5 +67,165 @@
       "Identify the godfather Paul … and his village"
     ],
     "note": "research_log moved out of genealogy.json on 2026-11-15 because the app drops unknown top-level keys when saving."
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — Athanasius (Anastasius) Wayda, possible father of Franz",
+    "summary": "Found the 10 Sep 1806 purchase deed of Ludslavice no. 18 in Holešov deed book II (kniha 13351) at viewer scans 249–250 (S0068) — earlier search stopped at scan 248. Seller Wenzl Zapletal; buyer 'Atanaz Wagda z L?…ky'; 3200 fl; but the buyer's cross-signature is recorded as 'Franz Wagda, kupitel'. Spelling in sources is Athanas/Atanaz, not Anastasius.",
+    "open_questions": [
+      "Origin village of Athanas: reading 'z L?…ky' — check Lhotka/Lhota villages near Holešov and Lechotice (Mysločovice parish); compare letterforms elsewhere in the same clerk's hand",
+      "Was Athanas Franz's father, or a clerk's slip for Franz? — the 1808 transfer (index 'Wayda Athanas … fol. 325') still not found; try deed book III 1810–1820 and Kniha svatebních smluv 1800–1811 (Holešov estate, ARON) for Franz × Anna Dvořel marriage contract",
+      "Kniha testamentů 1797–1816 (Holešov estate) for a will of Athanas",
+      "Baptism of Franz c.1764 in the parish of the origin village once identified"
+    ],
+    "method_notes": "ARON viewer read in headless Playwright Firefox with a large hi-dpi viewport (5200×3400 @2x) and crops of the viewer screenshot; iipsrv Deepzoom/FIF requests outside the viewer return 403 and were not used. ~10 s pauses between scans."
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — marriage contract of Franz Waida",
+    "summary": "Found 'Frans Waida mit Anna Dowrtilin' marriage contract, Holešov 25 Nov 1798 (reg. 5 Dec 1798), Ehepaktebuch 1797–1800 scan 157 (S0069), via bride entry in name index D. Franz = 'Ondřejowým(?) synem z Kostelce(?)'; bride 'ze Wrbětic(?)', father Karel Dowrtil signs. Groom's father did not sign (dead or absent). Noted in 'neues Kostelecer(?) Grundbuch fol. 91'. Ehepaktebuch 1800–1811 W index negative (S0070).",
+    "open_questions": [
+      "Confirm the father's name ('Ondřejowým' = son of Ondřej/Andreas?) — read the whole contract text, which may repeat it",
+      "Kostelec u Holešova: find the 'neues Kostelecer Grundbuch' (fol. 91) in ARON (Holešov estate > Jednotlivé obce > Kostelec) and the Kostelec/Holešov parish registers for Franz's baptism c.1764 (father Ondřej/Andreas Wajda) and the church wedding Nov 1798–Feb 1799",
+      "Re-read the 1806 deed word 'z L?…ky' as possibly 'z Kostelce' (Athanas's origin)",
+      "Witness 'Pawel Zamazal(?)' may be the later godfather 'Paul R…/L…, Richter von L…tz'"
+    ],
+    "method_notes": "Read in a visible (headed) Playwright Firefox on the ARON viewer; index p.v. = folio verso; index folio numbers match written folios, scan ≈ folio + 4 (+1 for verso)."
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — Kostelec no. 18 and Athanas",
+    "summary": "Kostelec land book 13395 fol. 91 (S0071): half-lán Kostelec no. 18 — Franz Waida 1798 (via his marriage contract), Athanas Waida 1807 (via his marriage contract, Ehepaktebuch II fol. 307v), Joseph Wagda 1819. Athanas's contract (S0072, 8 Oct 1807): 'Atanazem, synem Franze Wajdy z Kostelce' × Anastasia Tomanek; Franz signs as father. => Athanas is Franz's SON (from a first marriage), not his father. Franz's own father remains 'Ondřej(?)' per the 1798 contract. Family origin: Kostelec u Holešova no. 18.",
+    "corrections": [
+      "Athanasius (P0164) is Franz's son, not father; 'Anastasius' likely conflates Athanas with his wife Anastasia Tomanek",
+      "S0070 (W index of Ehepaktebuch II) was only partly read — not a negative"
+    ],
+    "open_questions": [
+      "Franz's first wife and Athanas's baptism (c. 1780–1787) — Kostelec parish registers",
+      "Franz's father 'Ondřej' Waida — earlier owners of Kostelec no. 18 in the 1781 Kostelec book (kniha 13391) and the 1779–1879 book (13392)",
+      "Joseph Wagda at Kostelec no. 18 from 1819 — Athanas's son? (fol. 91v)",
+      "Is our Josef (b. c.1803) Franz's son by Anna Dowrtil — consistent with the 1798 marriage"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — Kostelec no. 18 before 1798 (Ondřej?)",
+    "summary": "1781 Kostelec book (13391): no. 18 'Halblahner' page has only the heading 'Franz Mlezák(?)' and is otherwise blank (S0073). Book 13392 (1779–1879): house 18(a) section begins with Franz Zehnal in the 1830s (S0074) — nothing pre-1798. So the land books do not show how Kostelec no. 18 came to Franz Waida in 1798; the 1798 entry rests only on his marriage contract.",
+    "negative_searches": [
+      "Kostelec 1781 book no. 18 — heading only (S0073)",
+      "Kostelec 13392 no. 18a — 1830s onwards (S0074)"
+    ],
+    "open_questions": [
+      "Read the 1798 marriage contract (S0069) in full — it should state how Franz holds no. 18 (inherited from father Ondřej? bought?) and settle the father's name",
+      "Debt book 1794–1807 and Kontraktenbuch 1797–1801 (Holešov estate) for a pre-1798 transfer of Kostelec no. 18",
+      "Kostelec parish (Kostelec u Holešova) baptisms c. 1760–1787 for Franz (c.1764) and Athanas, and Ondřej Wajda's death"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — full read of 1798 contract; Kostelec old no. 16",
+    "summary": "1798 contract article 2: Franz's half-lán farm is 'w dědině Kostelcy pod Num. 16'. 1781 Kostelec book fol. 106: 'N: 16 Halblahner Franz Waida' (S0075) — the Waida farm under old numbering; same continuation note as house 18 later. So Franz held the farm already at the start of the 1781 book (aged c. 17 if born 1764 — or the heading was written later). Father's name not repeated in the contract body; 'Ondřejowým synem' remains the only mention.",
+    "corrections": [
+      "S0073 (1781 no. 18 'Franz Mlezák') is a different farm — Waida farm is old no. 16"
+    ],
+    "open_questions": [
+      "Who held Kostelec no. 16 before Franz (Ondřej Waida?) — older Holešov estate land registers before 1781, the Theresian cadastre (fond D 4, c. 1750) and Josephine cadastre (D 6, 1785–89) for Kostelec",
+      "Kostelec parish baptisms c. 1760–1767 for Franz, son of Ondřej"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — Kostelec baptisms (Franz's father found)",
+    "summary": "Kostelec births 1755–1837 (book 7857): Franz baptised 3 Jan 1764, son of Thomas Wajda, rusticus, + Catharina (S0076). Athanasius baptised 17 Jan 1784, house 16, son of Franz Wajda Bauer + Veronika d. of Paul Zamazal(?) (S0077). Josef 1797 (†) same parents (S0078). Franz's first wife Veronika died 1797–98; 1798 contract word re-read as 'wdowcem' (widower) — the 'Ondřej' reading is withdrawn.",
+    "corrections": [
+      "Franz's father is Thomas Wajda (not Ondřej — misreading of 'wdowcem')",
+      "Athanasius b. 1784, mother Veronika Zamazal(?)"
+    ],
+    "open_questions": [
+      "Our Josef (b. c.1803, son of Anna Dowrtil) — not in the 'Francisci Rustici' index block; read Kostelec births 1799–1806 page by page (fol. ~260–300)",
+      "Thomas Wajda's marriage (c. 1756) and death; Kostelec marriages 1755–1865 (book 7871) and deaths 1755–1847 (book 7883)",
+      "Franz × Veronika marriage c. 1780–83 (book 7871)",
+      "Second Franz Wajda b. Apr 1764 (son of Paulus, inquilinus) — rule out by his later life/death"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — baptism of Josef (ancestor)",
+    "summary": "Josef baptised 15 Apr 1805, Kostelec no. 16, son of Franz Wajda Bauer + Anna d. of † Karl Dowrtil, Podsedler von Wrbětitz (S0079). Siblings: Rosina(?) 1799, Karl 1800, Ignatz 1803 (S0080). Karl Dowrtil dead by Apr 1805. Scans 131–139 (1799–1805) read in full.",
+    "corrections": [
+      "Josef born 1805 (not c. 1803) in Kostelec, not Ludslavice"
+    ],
+    "open_questions": [
+      "Wrbětitz identification (Vrbětice?) for Karl Dowrtil — he was dead by 1805",
+      "Kostelec marriages (book 7871) for Franz × Veronika and Franz × Anna (winter 1798/99)",
+      "Thomas Wajda death (Kostelec deaths 1755–1847, book 7883)"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Lovecký (lovecky.json) — medallions and Martin Lovecký",
+    "summary": "Added 'Life in records' facts to all 93 people in lovecky.json (194 facts, from the existing transcriptions S0101–S0147; every person now has at least one). Followed up on the Martin Lovecký question: the other Lovecký baptisms of 1804–1806 belong to three other households (S0148), and 'Martin and Katharina Lowetzky' stand as godparents in Feb 1805 and Feb 1807 (S0149), so Jan's father (Martin × Mechtildis, no. 41) was probably not the Martin × Katharina of no. 76.",
+    "open_questions": [
+      "All baptisms at house no. 41 in 1795–1809 (children of Martin × Mechtildis)",
+      "Martin × Mechtildis marriage in neighbouring parishes",
+      "Kmínek × Doležalová marriage 1867 (book 5675)",
+      "Ignác Singer × Genovéfa Buriánková marriage c. 1879 (Popice/Svitávka)",
+      "Formánek × Šilnicová (Hluk), Dobřický × Kolářová 9 Sep 1902 (Polešovice/Vážany), Svoboda × Ravasová (Klobouky Helvetic)"
+    ],
+    "method_notes": "Acta Publica read in a visible Playwright Firefox (no verification prompt appeared), 1 scan per 30 s, 6 scans in total."
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — Kostelec marriages",
+    "summary": "Franz Wajda (son of Thomas) × Veronica Zamečník (d. of Paul) married 25 Feb 1783 (S0081). Thomas × Catharina d. of Mathias Matusa(?), schoolmaster, married 12 Jul 1756; Thomas son of the late Georg Wa…(?) [Wajda], farmer of Kostelec (S0082). Franz's second marriage (1798/99) is not in the Kostelec book.",
+    "corrections": [
+      "Veronika's surname is Zamečník (not Zamazal)"
+    ],
+    "open_questions": [
+      "Franz × Anna Dowrtil church wedding winter 1798/99 — bride's parish (Wrbětitz = ?) or Holešov",
+      "Thomas Wajda p. 81 in groom index (c. 1786?) — his second marriage?",
+      "Georg Wajda (d. before 1756) — Holešov registers before 1755 (books 7534/7589/7629)",
+      "Thomas's and Veronika's deaths — Kostelec deaths 1755–1847 (book 7883)"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — Thomas Wajda baptism/death (in progress)",
+    "summary": "Thomas's baptism (c. 1726–1736) would be in Holešov births 1706–1748 (book 7534, Acta Publica id 8685, 659 scans): NO name index in the scans (catalogue says index but none found at start/end) — needs page-by-page reading; scan 650 = Apr 1748 (p. 881–882). Kostelec deaths 1755–1847 (book 7883, id 8883): index W at scan 184 lists 'Wajda Thomas' with a faded folio after 152 (≈153–159); fol. 128–131 (scans 66–67, 1783) and 154–157 (scans 79–80, 1790–91) checked — not there.",
+    "negative_searches": [
+      "Kostelec deaths fol. 128–131 and 154–157 — no Thomas Wajda"
+    ],
+    "open_questions": [
+      "Thomas Wajda death: Kostelec deaths fol. 152–153 and 158–160 (scans ~78, 81)",
+      "Thomas baptism: Holešov births 7534, years 1726–1736 page by page (estimate scans ~250–400; calibrate by year headings)"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Lovecký (lovecky.json) — closing open issues",
+    "summary": "Closed: (1) Martin Lovecký — two different men: Martin × Katharina Kobližková (child at no. 84 in 1801, godparents 1802/1805/1807; marriages 1790 and 1810) vs. Jan's father Martin × Mechtildis (no. 41 in 1805, godparents 13 Apr 1809) (S0150); the 1790/1810 marriages removed from P0233's facts. (2) Kmínek × Doležalová marriage 8 Jan 1867 (S0151). (3) Josef Tihlařík × Josefa Janoušková marriage 9 Jun 1869 (S0155); his mother Františka is daughter of VAVŘINEC Doležal (1869 and re-read 1872), so the hypothesis that she was a sister of Kateřina Doležalová (daughter of Martin) is disproved. (4) Josef Dobřický × Marianna Nejezchlebová marriage 9 Oct 1867 (S0154) — new generation P0288–P0291 (Jiří Dobřický × Kateřina Blažková; František Nejezchleba × Juliana Rudecká?). Side finds: Antonín Lovecký's siblings Jiří (m. 1867, S0152) and Kateřina (m. 1867, S0153); the Dobřický and Tihlařík families intermarried in 1869.",
+    "negative_searches": [
+      "Births 1795–1809 (book 5668), scans 27–28, 31–32, 35–36, 40–47, 52–60, 62–63: no other child of Martin × Mechtildis seen (not every page read)"
+    ],
+    "open_questions": [
+      "Martin × Mechtildis marriage outside Moravský Písek (c. 1795–1805)",
+      "Dobřický × Kolářová 9 Sep 1902 (Polešovice/Vážany)",
+      "Ignác Singer × Genovéfa Buriánková c. 1879 (Popice/Svitávka)",
+      "Formánek × Šilnicová c. 1895–1898 (Hluk)",
+      "Sládek × Šupová 15 Nov 1898 (Mutěnice)"
+    ],
+    "method_notes": "Visible Playwright Firefox on Acta Publica, 1 scan per 30 s; book 5675 has a groom index at scans ~160–169 (scan 168 = S/T)."
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — Thomas Wajda death found; baptism search started",
+    "summary": "Thomas Wajda died Oct 1790 at Kostelec no. 10 as 'Inmann, ein armer Mann' (book 7883, fol. 153, scan 78; S0083); age blotted. Baptism search in Holešov births 1706–1748 (book 7534, id 8685, no index): scans 326–366 read = July 1727 – Dec 1729 (pp. 232–311) — no Wajda/Waida child named Thomas (other Thomases: Lowski/Žopy, Kamvas/Němčice, Konečný/Zahnašovice, Gazda, Kubn, Horák …). UPDATE: scans 367–386 NOT read — from ~scan 367 the viewer returned HTTP 410 for the image tiles (session/verification expired or rate limit); only Jan 1730 (p. 312–313) seen. Stopped; MZA marked blocked 30 min.",
+    "negative_searches": [
+      "Holešov births Jul 1727 – Dec 1729 (scans 326–366): no Thomas Wajda"
+    ],
+    "open_questions": [
+      "Continue Holešov births from scan 367 (Jan 1730) to ~520 (1736), and 1724–1727 (~300–325)",
+      "Spellings to watch: Wajda, Waida, Wayda, Vajda, Weida"
+    ]
   }
 ]
