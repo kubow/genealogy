@@ -24,7 +24,31 @@
           "value": "lived at Moravský Písek no. 405",
           "date": "1935",
           "source_id": "S0111",
-          "evidence": "Death 1935: Anna (Anička) Lovecká"
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
+        },
+        {
+          "type": "birth",
+          "value": "born 1926 (year on the family grave; exact date and place need his birth record from the registry office)",
+          "date": "1926",
+          "place": "Moravský Písek",
+          "source_id": "S0113",
+          "evidence": "Family grave 'Rodina Lovecká', Moravský Písek (photo from the family)"
+        },
+        {
+          "type": "family",
+          "value": "first child of František Lovecký and Františka Tihlaříková, who married 8 Nov 1925",
+          "date": "1925-11-08",
+          "place": "Moravský Písek",
+          "source_id": "S0101",
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
+        },
+        {
+          "type": "death",
+          "value": "died 2009; buried in the family grave 'Rodina Lovecká' with his parents, sister Anička and wife Marie",
+          "date": "2009",
+          "place": "Moravský Písek",
+          "source_id": "S0113",
+          "evidence": "Family grave 'Rodina Lovecká', Moravský Písek (photo from the family)"
         }
       ]
     },
@@ -52,35 +76,66 @@
           "value": "lived at Moravský Písek no. 110",
           "date": "1900",
           "source_id": "S0103",
-          "evidence": "Birth 1900: František Lovecký"
+          "evidence": "František Lovecký birth 9 Jan 1900, Moravský Písek no. 110 (book 5671, p. 160, scan 161)"
         },
         {
           "type": "occupation",
           "value": "worked as dělník (labourer)",
           "date": "1925",
           "source_id": "S0101",
-          "evidence": "Marriage 1925: František Lovecký + Františka Tihlaříková"
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 57",
           "date": "1925",
           "source_id": "S0101",
-          "evidence": "Marriage 1925: František Lovecký + Františka Tihlaříková"
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1935",
           "source_id": "S0111",
-          "evidence": "Death 1935: Anna (Anička) Lovecká"
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 405",
           "date": "1935",
           "source_id": "S0111",
-          "evidence": "Death 1935: Anna (Anička) Lovecká"
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
+        },
+        {
+          "type": "birth",
+          "value": "born 9 Jan, baptised 14 Jan 1900 at no. 110, son of Cyril Lovecký, cottager, and Kateřina Kmínková",
+          "date": "1900-01-09",
+          "place": "Moravský Písek no. 110",
+          "source_id": "S0103",
+          "evidence": "František Lovecký birth 9 Jan 1900, Moravský Písek no. 110 (book 5671, p. 160, scan 161)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Františka Tihlaříková (21) in St. Anne's church; groom labourer, 25, single, of no. 57; witnesses Josef F… and František Holásek",
+          "date": "1925-11-08",
+          "place": "Moravský Písek",
+          "source_id": "S0101",
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
+        },
+        {
+          "type": "family",
+          "value": "father of Anna (Anička), who died aged 3 in the hospital in Uherské Hradiště",
+          "date": "1935-12-24",
+          "source_id": "S0111",
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
+        },
+        {
+          "type": "death",
+          "value": "died 1984; buried in the family grave 'Rodina Lovecká'",
+          "date": "1984",
+          "place": "Moravský Písek",
+          "source_id": "S0113",
+          "evidence": "Family grave 'Rodina Lovecká', Moravský Písek (photo from the family)"
         }
       ]
     },
@@ -101,7 +156,25 @@
       "married_surname": "Lovecká",
       "display_name": "",
       "review_status": "imported",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "burial",
+          "value": "'Marie 1931–1994' on the Lovecký family grave — probably this Marie, wife of František (1926)",
+          "date": "1994",
+          "place": "Moravský Písek",
+          "source_id": "S0113",
+          "evidence": "Family grave 'Rodina Lovecká', Moravský Písek (photo from the family)"
+        },
+        {
+          "type": "origin",
+          "value": "probably the daughter of Jan Formánek and Marie Dobřická (the only Formánek marriage in Moravský Písek 1908–1943); not yet proven",
+          "date": "1926-11-09",
+          "place": "Moravský Písek",
+          "source_id": "S0134",
+          "evidence": "Moravský Písek marriage index 1908–1943, letter F (book 5676, scan 230)"
+        }
+      ]
     },
     {
       "id": "P0091",
@@ -120,7 +193,25 @@
       "married_surname": "",
       "display_name": "",
       "review_status": "imported",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 13 Jun 1955 in Kyjov (MyHeritage family tree)",
+          "date": "1955-06-13",
+          "place": "Kyjov",
+          "source_id": "S0017",
+          "evidence": "MyHeritage family tree (GEDCOM export, March 2026) — secondary"
+        },
+        {
+          "type": "death",
+          "value": "died 6 Mar 2019 in Moravský Písek (MyHeritage family tree)",
+          "date": "2019-03-06",
+          "place": "Moravský Písek",
+          "source_id": "S0017",
+          "evidence": "MyHeritage family tree (GEDCOM export, March 2026) — secondary"
+        }
+      ]
     },
     {
       "id": "P0092",
@@ -139,7 +230,25 @@
       "married_surname": "",
       "display_name": "",
       "review_status": "imported",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 1 Mar 1957 in Kyjov (MyHeritage family tree)",
+          "date": "1957-03-01",
+          "place": "Kyjov",
+          "source_id": "S0017",
+          "evidence": "MyHeritage family tree (GEDCOM export, March 2026) — secondary"
+        },
+        {
+          "type": "family",
+          "value": "daughter of Josef Sládek (1928–1968) and Drahomíra Svobodová (1930–2015), both on the Sládek family grave",
+          "date": "1957",
+          "place": "Moravský Písek",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
+        }
+      ]
     },
     {
       "id": "P0088",
@@ -158,7 +267,24 @@
       "married_surname": "Vajdová",
       "display_name": "",
       "review_status": "imported",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 7 Mar 1982 in Kyjov (MyHeritage family tree)",
+          "date": "1982-03-07",
+          "place": "Kyjov",
+          "source_id": "S0017",
+          "evidence": "MyHeritage family tree (GEDCOM export, March 2026) — secondary"
+        },
+        {
+          "type": "family",
+          "value": "has two sisters, Alena and Veronika",
+          "date": "2026-11-15",
+          "source_id": "S0129",
+          "evidence": "Family information from the user, 15 Nov 2026"
+        }
+      ]
     },
     {
       "id": "P0201",
@@ -184,21 +310,52 @@
           "value": "lived at Moravský Písek no. 27",
           "date": "1904",
           "source_id": "S0104",
-          "evidence": "Birth 1904: Františka Tihlaříková"
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
         },
         {
           "type": "occupation",
           "value": "worked as rolnická dcera (farmer's daughter)",
           "date": "1925",
           "source_id": "S0101",
-          "evidence": "Marriage 1925: František Lovecký + Františka Tihlaříková"
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 27",
           "date": "1925",
           "source_id": "S0101",
-          "evidence": "Marriage 1925: František Lovecký + Františka Tihlaříková"
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
+        },
+        {
+          "type": "birth",
+          "value": "born 5 Nov, baptised 6 Nov 1904 at no. 27, daughter of Jan Tihlařík, smallholder, and Kateřina Tomečková",
+          "date": "1904-11-05",
+          "place": "Moravský Písek no. 27",
+          "source_id": "S0104",
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
+        },
+        {
+          "type": "marriage",
+          "value": "married František Lovecký in St. Anne's church; bride farmer's daughter, 21 years 3 days, of no. 27",
+          "date": "1925-11-08",
+          "place": "Moravský Písek",
+          "source_id": "S0101",
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Anna (Anička), who died aged 3",
+          "date": "1935-12-24",
+          "source_id": "S0111",
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
+        },
+        {
+          "type": "death",
+          "value": "died 1996; buried in the family grave 'Rodina Lovecká'",
+          "date": "1996",
+          "place": "Moravský Písek",
+          "source_id": "S0113",
+          "evidence": "Family grave 'Rodina Lovecká', Moravský Písek (photo from the family)"
         }
       ]
     },
@@ -228,7 +385,31 @@
           "value": "lived at Moravský Písek no. 405",
           "date": "1935",
           "source_id": "S0111",
-          "evidence": "Death 1935: Anna (Anička) Lovecká"
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
+        },
+        {
+          "type": "birth",
+          "value": "born 18 Jul 1932, daughter of František Lovecký and Františka Tihlaříková (date from the death entry)",
+          "date": "1932-07-18",
+          "place": "Moravský Písek",
+          "source_id": "S0111",
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
+        },
+        {
+          "type": "death",
+          "value": "died in the state hospital in Uherské Hradiště, aged 3 years 5 months 6 days, of purulent peritonitis and pneumonia; buried 27 Dec in Moravský Písek",
+          "date": "1935-12-24",
+          "place": "Uherské Hradiště",
+          "source_id": "S0111",
+          "evidence": "Anna (Anička) Lovecká death 24 Dec 1935, Uherské Hradiště hospital (book 5681, p. 156, entry 25)"
+        },
+        {
+          "type": "burial",
+          "value": "'Anička 1932–1935' on the family grave",
+          "date": "1935",
+          "place": "Moravský Písek",
+          "source_id": "S0113",
+          "evidence": "Family grave 'Rodina Lovecká', Moravský Písek (photo from the family)"
         }
       ]
     },
@@ -258,35 +439,73 @@
           "value": "lived at Moravský Písek no. 110",
           "date": "1871",
           "source_id": "S0106",
-          "evidence": "Birth 1871: Cyril Lovecký"
+          "evidence": "Cyril Lovecký birth 2 Jul 1871, Moravský Písek no. 110 (book 5670, fol. 80)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1900",
           "source_id": "S0103",
-          "evidence": "Birth 1900: František Lovecký"
+          "evidence": "František Lovecký birth 9 Jan 1900, Moravský Písek no. 110 (book 5671, p. 160, scan 161)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 110",
           "date": "1900",
           "source_id": "S0103",
-          "evidence": "Birth 1900: František Lovecký"
+          "evidence": "František Lovecký birth 9 Jan 1900, Moravský Písek no. 110 (book 5671, p. 160, scan 161)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1920",
           "source_id": "S0109",
-          "evidence": "Death 1920: Cyril Lovecký"
+          "evidence": "Cyril Lovecký death 12 Sep 1920, Moravský Písek no. 57 (book 5681, p. 42, entry 27)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 57",
           "date": "1920",
           "source_id": "S0109",
-          "evidence": "Death 1920: Cyril Lovecký"
+          "evidence": "Cyril Lovecký death 12 Sep 1920, Moravský Písek no. 57 (book 5681, p. 42, entry 27)"
+        },
+        {
+          "type": "birth",
+          "value": "born 2 Jul, baptised 3 Jul 1871 at no. 110, son of Antonín Lovecký, cottager, and Marianna Blatecká",
+          "date": "1871-07-02",
+          "place": "Moravský Písek no. 110",
+          "source_id": "S0106",
+          "evidence": "Cyril Lovecký birth 2 Jul 1871, Moravský Písek no. 110 (book 5670, fol. 80)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Kateřina Kmínková",
+          "date": "1899-05-23",
+          "place": "Moravský Písek",
+          "source_id": "S0105",
+          "evidence": "Marriage Cyril Lovecký × Kateřina Kmínková, 23 May 1899, Moravský Písek (book 5675, scan 116)"
+        },
+        {
+          "type": "family",
+          "value": "father of František, born at no. 110",
+          "date": "1900-01-09",
+          "source_id": "S0103",
+          "evidence": "František Lovecký birth 9 Jan 1900, Moravský Písek no. 110 (book 5671, p. 160, scan 161)"
+        },
+        {
+          "type": "death",
+          "value": "died at no. 57 of tuberculosis of the lungs, aged 49; buried 14 Sep. His mother-in-law died at the same house a month later",
+          "date": "1920-09-12",
+          "place": "Moravský Písek no. 57",
+          "source_id": "S0109",
+          "evidence": "Cyril Lovecký death 12 Sep 1920, Moravský Písek no. 57 (book 5681, p. 42, entry 27)"
+        },
+        {
+          "type": "family",
+          "value": "called 'the late Cyril Lovecký, cottager' at his son's wedding",
+          "date": "1925-11-08",
+          "source_id": "S0101",
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
         }
       ]
     },
@@ -314,21 +533,59 @@
           "value": "lived at Moravský Písek no. 57",
           "date": "1876",
           "source_id": "S0108",
-          "evidence": "Birth 1876: Kateřina Kmínková"
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 110",
           "date": "1900",
           "source_id": "S0103",
-          "evidence": "Birth 1900: František Lovecký"
+          "evidence": "František Lovecký birth 9 Jan 1900, Moravský Písek no. 110 (book 5671, p. 160, scan 161)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 57",
           "date": "1920",
           "source_id": "S0109",
-          "evidence": "Death 1920: Cyril Lovecký"
+          "evidence": "Cyril Lovecký death 12 Sep 1920, Moravský Písek no. 57 (book 5681, p. 42, entry 27)"
+        },
+        {
+          "type": "birth",
+          "value": "born and baptised 23 Apr 1876 at no. 57 (the Kmínek house), daughter of František Kmínek, cottager, and Kateřina Doležalová",
+          "date": "1876-04-23",
+          "place": "Moravský Písek no. 57",
+          "source_id": "S0108",
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Cyril Lovecký",
+          "date": "1899-05-23",
+          "place": "Moravský Písek",
+          "source_id": "S0105",
+          "evidence": "Marriage Cyril Lovecký × Kateřina Kmínková, 23 May 1899, Moravský Písek (book 5675, scan 116)"
+        },
+        {
+          "type": "family",
+          "value": "mother of František (1900)",
+          "date": "1900-01-09",
+          "source_id": "S0103",
+          "evidence": "František Lovecký birth 9 Jan 1900, Moravský Písek no. 110 (book 5671, p. 160, scan 161)"
+        },
+        {
+          "type": "family",
+          "value": "widowed: her husband Cyril died at no. 57",
+          "date": "1920-09-12",
+          "place": "Moravský Písek no. 57",
+          "source_id": "S0109",
+          "evidence": "Cyril Lovecký death 12 Sep 1920, Moravský Písek no. 57 (book 5681, p. 42, entry 27)"
+        },
+        {
+          "type": "family",
+          "value": "named as the groom's mother at her son's wedding (written 'Kunínková', a misreading of Kmínková)",
+          "date": "1925-11-08",
+          "source_id": "S0101",
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
         }
       ]
     },
@@ -356,28 +613,59 @@
           "value": "lived at Moravský Písek no. 27",
           "date": "1872",
           "source_id": "S0107",
-          "evidence": "Birth 1872: Jan Tihlařík"
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek",
           "date": "1896",
           "source_id": "S0114",
-          "evidence": "Marriage 1896: Jan Tihlařík + Kateřina Tomečková"
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
         },
         {
           "type": "occupation",
           "value": "worked as čtvrtník (smallholder)",
           "date": "1904",
           "source_id": "S0104",
-          "evidence": "Birth 1904: Františka Tihlaříková"
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 27",
           "date": "1904",
           "source_id": "S0104",
-          "evidence": "Birth 1904: Františka Tihlaříková"
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
+        },
+        {
+          "type": "birth",
+          "value": "born and baptised 5 May 1872 at no. 27, son of Josef Tihlařík, smallholder, and Josefa Janoušková of Těmice",
+          "date": "1872-05-05",
+          "place": "Moravský Písek no. 27",
+          "source_id": "S0107",
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Kateřina Tomečková (20) in Veselí; groom 23, single, of Písek, son of the late Josef Tihlařík",
+          "date": "1896-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0114",
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
+        },
+        {
+          "type": "family",
+          "value": "father of Františka, born at no. 27",
+          "date": "1904-11-05",
+          "source_id": "S0104",
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
+        },
+        {
+          "type": "occupation",
+          "value": "smallholder (čtvrtník) at his daughter's wedding",
+          "date": "1925-11-08",
+          "place": "Moravský Písek",
+          "source_id": "S0101",
+          "evidence": "Marriage František Lovecký × Františka Tihlaříková, 8 Nov 1925, Moravský Písek (book 5676, p. 104, entry 14)"
         }
       ]
     },
@@ -405,14 +693,46 @@
           "value": "lived at Veselí nad Moravou-Předměstí no. 89",
           "date": "1896",
           "source_id": "S0114",
-          "evidence": "Marriage 1896: Jan Tihlařík + Kateřina Tomečková"
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 27",
           "date": "1904",
           "source_id": "S0104",
-          "evidence": "Birth 1904: Františka Tihlaříková"
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
+        },
+        {
+          "type": "birth",
+          "value": "born 29 Apr, baptised 30 Apr 1876 at Veselí-Předměstí no. 89, daughter of František Tomeček, small farmer, and Františka Trachtulcová; midwife Marie Timl",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou-Předměstí no. 89",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Jan Tihlařík in Veselí, aged 20; under age, her father gave his consent. The marriage entry gives her birth as 28 Apr",
+          "date": "1896-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0114",
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Františka (1904)",
+          "date": "1904-11-05",
+          "place": "Moravský Písek no. 27",
+          "source_id": "S0104",
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
+        },
+        {
+          "type": "death",
+          "value": "died in Moravský Písek (margin note in her birth record, written 27 Jun 1957)",
+          "date": "1957-06-20",
+          "place": "Moravský Písek",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
         }
       ]
     },
@@ -428,7 +748,7 @@
       "mother": "P0216",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Cottager (domkař) in Moravský Písek. Born 25 May 1843 at no. 110, son of Johann (Jan) Lovecký, cottager, and Marianna, daughter of the late Johann Žádník (S0116). Married Mariana Blatecká 1 Feb 1871 (S0118). Died 23 Mar 1911 at no. 147, aged 67, of 'rozedma plic' (emphysema), buried 25 Mar (S0119).",
+      "notes": "Cottager (domkař) in Moravský Písek. Born 25 May 1843 at no. 110, son of Johann (Jan) Lovecký, cottager, and Marianna, daughter of the late Johann Žádník (S0116). Married Mariana Blatecká 1 Feb 1871 (S0118). Died 23 Mar 1911 at no. 147, aged 67, of 'rozedma plic' (emphysema), buried 25 Mar (S0119).\n\nSiblings (2026-11-20): Jiří Lovecký (b. c. 1833, m. 9 Jan 1867 Alžběta Španihelová, S0152) and Kateřina Lovecká (b. c. 1836, m. 25 Sep 1867 Antonín Janík of Vážany, S0153), both of house no. 110.",
       "birth_surname": "Lovecký",
       "married_surname": "",
       "display_name": "",
@@ -440,35 +760,74 @@
           "value": "lived at Moravský Písek no. 110",
           "date": "1843",
           "source_id": "S0116",
-          "evidence": "Birth 1843: Antonín Lovecký"
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1871",
           "source_id": "S0118",
-          "evidence": "Marriage 1871: Antonín Lovecký + Mariana Blatecká"
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 110",
           "date": "1871",
           "source_id": "S0118",
-          "evidence": "Marriage 1871: Antonín Lovecký + Mariana Blatecká"
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1911",
           "source_id": "S0119",
-          "evidence": "Death 1911: Antonín Lovecký"
+          "evidence": "Antonín Lovecký death 23 Mar 1911, Moravský Písek no. 147 (book 5680, fol. 404, scan 212)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 147",
           "date": "1911",
           "source_id": "S0119",
-          "evidence": "Death 1911: Antonín Lovecký"
+          "evidence": "Antonín Lovecký death 23 Mar 1911, Moravský Písek no. 147 (book 5680, fol. 404, scan 212)"
+        },
+        {
+          "type": "birth",
+          "value": "born and baptised 25 May 1843 at no. 110 as 'Anton', son of Johann Lowetzky, cottager, and Marianna Žádníková; godfather Martin Stromský?, smallholder",
+          "date": "1843-05-25",
+          "place": "Moravský Písek no. 110",
+          "source_id": "S0116",
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Mariana Blatecká (23); groom 27, single; witnesses Jakub Šindelek? and Martin Hořejlek?",
+          "date": "1871-02-01",
+          "place": "Moravský Písek",
+          "source_id": "S0118",
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
+        },
+        {
+          "type": "family",
+          "value": "father of Cyril, born at no. 110",
+          "date": "1871-07-02",
+          "source_id": "S0106",
+          "evidence": "Cyril Lovecký birth 2 Jul 1871, Moravský Písek no. 110 (book 5670, fol. 80)"
+        },
+        {
+          "type": "death",
+          "value": "died at no. 147, aged 67 years 9 months 28 days, of 'rozedma plic' (emphysema); buried 25 Mar",
+          "date": "1911-03-23",
+          "place": "Moravský Písek no. 147",
+          "source_id": "S0119",
+          "evidence": "Antonín Lovecký death 23 Mar 1911, Moravský Písek no. 147 (book 5680, fol. 404, scan 212)"
+        },
+        {
+          "type": "family",
+          "value": "his brother Jiří Lovecký and sister Kateřina married this year; the family lived at no. 110",
+          "date": "1867",
+          "place": "Moravský Písek",
+          "source_id": "S0152",
+          "evidence": "Marriage Jiří Lovecký × Alžběta Španihelová, 9 Jan 1867, Moravský Písek (book 5675, p. 28)"
         }
       ]
     },
@@ -499,21 +858,60 @@
           "value": "lived at Moravský Písek no. 29",
           "date": "1847",
           "source_id": "S0117",
-          "evidence": "Birth 1847: Marianna Blatecká"
+          "evidence": "Marianna Blatecká birth 29 Aug 1847, Moravský Písek no. 29 (book 5669, fol. 86, scan 85)"
         },
         {
           "type": "occupation",
           "value": "worked as výměnkářka (retired farmer, widow)",
           "date": "1918",
           "source_id": "S0120",
-          "evidence": "Death 1918: Marie Lovecká née Blatecká"
+          "evidence": "Marie Lovecká née Blatecká death 28 Dec 1918, Moravský Písek no. 147 (book 5681, p. 27, scan 15)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 147",
           "date": "1918",
           "source_id": "S0120",
-          "evidence": "Death 1918: Marie Lovecká née Blatecká"
+          "evidence": "Marie Lovecká née Blatecká death 28 Dec 1918, Moravský Písek no. 147 (book 5681, p. 27, scan 15)"
+        },
+        {
+          "type": "birth",
+          "value": "born 29 Aug, baptised 30 Aug 1847 at no. 29, daughter of Johann Blatecký, smallholder, and Rosina Běhavková of Polešovice; godparents Franz Dobrovský and Marianna",
+          "date": "1847-08-29",
+          "place": "Moravský Písek no. 29",
+          "source_id": "S0117",
+          "evidence": "Marianna Blatecká birth 29 Aug 1847, Moravský Písek no. 29 (book 5669, fol. 86, scan 85)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Antonín Lovecký, aged 23, single",
+          "date": "1871-02-01",
+          "place": "Moravský Písek",
+          "source_id": "S0118",
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Cyril (1871)",
+          "date": "1871-07-02",
+          "source_id": "S0106",
+          "evidence": "Cyril Lovecký birth 2 Jul 1871, Moravský Písek no. 110 (book 5670, fol. 80)"
+        },
+        {
+          "type": "family",
+          "value": "widowed: Antonín died at no. 147",
+          "date": "1911-03-23",
+          "place": "Moravský Písek no. 147",
+          "source_id": "S0119",
+          "evidence": "Antonín Lovecký death 23 Mar 1911, Moravský Písek no. 147 (book 5680, fol. 404, scan 212)"
+        },
+        {
+          "type": "death",
+          "value": "died at no. 147 as a widow, aged 71 years 3 months 29 days, of old age; buried 30 Dec. Called 'Marie' here, 'Marianna' in 1847–1871",
+          "date": "1918-12-28",
+          "place": "Moravský Písek no. 147",
+          "source_id": "S0120",
+          "evidence": "Marie Lovecká née Blatecká death 28 Dec 1918, Moravský Písek no. 147 (book 5681, p. 27, scan 15)"
         }
       ]
     },
@@ -529,7 +927,7 @@
       "mother": "P0220",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Cottager in Moravský Písek no. 57. Dead by October 1920 (his widow's death entry, S0110).",
+      "notes": "Cottager in Moravský Písek no. 57. Dead by October 1920 (his widow's death entry, S0110).\n\nMarried Kateřina Doležalová 8 Jan 1867 (S0151, confirms the date); then cottager at no. 97, aged 26, so born c. 1840.",
       "birth_surname": "Kmínek",
       "married_surname": "",
       "display_name": "",
@@ -541,14 +939,45 @@
           "value": "worked as domkař (cottager)",
           "date": "1876",
           "source_id": "S0108",
-          "evidence": "Birth 1876: Kateřina Kmínková"
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 57",
           "date": "1876",
           "source_id": "S0108",
-          "evidence": "Birth 1876: Kateřina Kmínková"
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Kateřina Doležalová (date read as 8 Jan 1867 in her death entry; uncertain)",
+          "date": "1867",
+          "place": "Moravský Písek",
+          "source_id": "S0110",
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "family",
+          "value": "father of Kateřina, born at no. 57; son of Cyril Kmínek, cottager, and Alžběta Pešíková",
+          "date": "1876-04-23",
+          "place": "Moravský Písek no. 57",
+          "source_id": "S0108",
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "death",
+          "value": "already dead: his wife died a widow",
+          "date": "before 1920-10-15",
+          "source_id": "S0110",
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Kateřina Doležalová (25); groom cottager at no. 97, 26 (b. c. 1840), single, his father already dead; witnesses Fabián Lyžec? and Martin Kmínek",
+          "date": "1867-01-08",
+          "place": "Moravský Písek no. 97",
+          "source_id": "S0151",
+          "evidence": "Marriage František Kmínek × Kateřina Doležalová, 8 Jan 1867, Moravský Písek (book 5675, p. 28)"
         }
       ]
     },
@@ -576,14 +1005,54 @@
           "value": "worked as výměnkářka (retired farmer, widow)",
           "date": "1920",
           "source_id": "S0110",
-          "evidence": "Death 1920: Kateřina Kmínková née Doležalová"
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 57",
           "date": "1920",
           "source_id": "S0110",
-          "evidence": "Death 1920: Kateřina Kmínková née Doležalová"
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "birth",
+          "value": "born 9 May 1841 in Písek (date from her death entry), daughter of Martin Doležal, smallholder, and Marianna Kolaříková of Uherský Ostroh",
+          "date": "1841-05-09",
+          "place": "Moravský Písek",
+          "source_id": "S0110",
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "marriage",
+          "value": "married František Kmínek (date read as 8 Jan 1867; uncertain)",
+          "date": "1867",
+          "place": "Moravský Písek",
+          "source_id": "S0110",
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Kateřina (1876)",
+          "date": "1876-04-23",
+          "place": "Moravský Písek no. 57",
+          "source_id": "S0108",
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "death",
+          "value": "died at no. 57 as a widow, aged 79, of old age; buried 17 Oct — one month after her son-in-law Cyril Lovecký",
+          "date": "1920-10-15",
+          "place": "Moravský Písek no. 57",
+          "source_id": "S0110",
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "marriage",
+          "value": "married František Kmínek; bride 25, single, of no. 65, her father already dead",
+          "date": "1867-01-08",
+          "place": "Moravský Písek no. 65",
+          "source_id": "S0151",
+          "evidence": "Marriage František Kmínek × Kateřina Doležalová, 8 Jan 1867, Moravský Písek (book 5675, p. 28)"
         }
       ]
     },
@@ -599,7 +1068,7 @@
       "mother": "P0224",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Smallholder (čtvrtník) in Moravský Písek (S0107, S0104). Already dead by 29 Apr 1896 (marked † in his son's marriage entry, S0114).",
+      "notes": "Smallholder (čtvrtník) in Moravský Písek (S0107, S0104). Already dead by 29 Apr 1896 (marked † in his son's marriage entry, S0114).\n\nMarried Josefa Janoušková 9 Jun 1869 (S0155), aged 33, so born c. 1836. Sister Marianna married František Dobřický the same day.",
       "birth_surname": "Tihlařík",
       "married_surname": "",
       "display_name": "",
@@ -611,14 +1080,45 @@
           "value": "worked as čtvrtník (smallholder)",
           "date": "1872",
           "source_id": "S0107",
-          "evidence": "Birth 1872: Jan Tihlařík"
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 27",
           "date": "1872",
           "source_id": "S0107",
-          "evidence": "Birth 1872: Jan Tihlařík"
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "family",
+          "value": "father of Jan, born at no. 27; son of Ignác Tihlařík, smallholder, and Františka Doležalová",
+          "date": "1872-05-05",
+          "place": "Moravský Písek no. 27",
+          "source_id": "S0107",
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "death",
+          "value": "called 'the late Josef Tihlařík, smallholder in Písek' at his son's wedding",
+          "date": "before 1896-04-29",
+          "source_id": "S0114",
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Josefa Janoušková (23) of Těmice; groom smallholder at no. 27, 33 (b. c. 1836), single; mother 'Františka née Vavřinec Doležal'",
+          "date": "1869-06-09",
+          "place": "Moravský Písek no. 27",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
+        },
+        {
+          "type": "family",
+          "value": "same day his sister Marianna married František Dobřický",
+          "date": "1869-06-09",
+          "place": "Moravský Písek",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
         }
       ]
     },
@@ -646,7 +1146,30 @@
           "value": "lived at Moravský Písek no. 27",
           "date": "1872",
           "source_id": "S0107",
-          "evidence": "Birth 1872: Jan Tihlařík"
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "origin",
+          "value": "from Těmice; daughter of František Janoušek, half-laner, and Kateřina Zeníková?",
+          "date": "1872-05-05",
+          "place": "Těmice",
+          "source_id": "S0107",
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Jan (1872); still named at his wedding",
+          "date": "1896-04-29",
+          "source_id": "S0114",
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Josef Tihlařík, aged 23 (b. c. 1846), single; her baptism certificate came from Domanín",
+          "date": "1869-06-09",
+          "place": "Moravský Písek",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
         }
       ]
     },
@@ -674,28 +1197,44 @@
           "value": "worked as podsedník (small farmer), Veselí",
           "date": "1876",
           "source_id": "S0115",
-          "evidence": "Birth 1876: Kateřina Tomečková"
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
         },
         {
           "type": "residence",
           "value": "lived at Veselí nad Moravou-Předměstí no. 89",
           "date": "1876",
           "source_id": "S0115",
-          "evidence": "Birth 1876: Kateřina Tomečková"
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
         },
         {
           "type": "residence",
           "value": "lived at Veselí nad Moravou-Předměstí no. 89",
           "date": "1896",
           "source_id": "S0114",
-          "evidence": "Marriage 1896: Jan Tihlařík + Kateřina Tomečková"
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
         },
         {
           "type": "occupation",
           "value": "worked as podsedník (small farmer), Veselí",
           "date": "1904",
           "source_id": "S0104",
-          "evidence": "Birth 1904: Františka Tihlaříková"
+          "evidence": "Františka Tihlaříková birth 5 Nov 1904, Moravský Písek no. 27 (book 5671, p. 257, scan 259)"
+        },
+        {
+          "type": "family",
+          "value": "father of Kateřina, born at Veselí-Předměstí no. 89; son of Josef Tomeček and Kateřina Grabcová",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou-Předměstí no. 89",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        },
+        {
+          "type": "family",
+          "value": "gave consent to his under-age daughter's marriage",
+          "date": "1896-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0114",
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
         }
       ]
     },
@@ -723,7 +1262,22 @@
           "value": "lived at Veselí nad Moravou-Předměstí no. 89",
           "date": "1876",
           "source_id": "S0115",
-          "evidence": "Birth 1876: Kateřina Tomečková"
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Kateřina (1876); daughter of Josef Trachtulec, small farmer, and Alžběta Homínková",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou-Předměstí no. 89",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        },
+        {
+          "type": "family",
+          "value": "named as the bride's mother",
+          "date": "1896-04-29",
+          "source_id": "S0114",
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
         }
       ]
     },
@@ -739,7 +1293,7 @@
       "mother": "P0234",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Born and baptised 23 Nov 1805 at Moravský Písek no. 41, son of Martin Lovecký, smallholder (Viertler), and Mechtildis, daughter of the late Johann Potrzywacz? (S0122). Cottager (domkař) at no. 84 when he married Marianna Žádníková on 2 Feb 1831, aged 25 (S0121). Father of Antonín (1843).",
+      "notes": "Born and baptised 23 Nov 1805 at Moravský Písek no. 41, son of Martin Lovecký, smallholder (Viertler), and Mechtildis, daughter of the late Johann Potrzywacz? (S0122). Cottager (domkař) at no. 84 when he married Marianna Žádníková on 2 Feb 1831, aged 25 (S0121). Father of Antonín (1843). The godparent entries of 1805/1807 (S0149) suggest his father Martin was not the Martin × Katharina of no. 76.",
       "birth_surname": "Lovecký",
       "married_surname": "",
       "display_name": "",
@@ -751,42 +1305,96 @@
           "value": "lived at Moravský Písek no. 41",
           "date": "1805",
           "source_id": "S0122",
-          "evidence": "Birth 1805: Jan (Johann) Lovecký"
+          "evidence": "Jan (Johann) Lovecký birth 23 Nov 1805, Moravský Písek no. 41 (book 5668, fol. 53, scan 56)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1831",
           "source_id": "S0121",
-          "evidence": "Marriage 1831: Jan Lovecký + Marianna Žádníková"
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 84",
           "date": "1831",
           "source_id": "S0121",
-          "evidence": "Marriage 1831: Jan Lovecký + Marianna Žádníková"
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1843",
           "source_id": "S0116",
-          "evidence": "Birth 1843: Antonín Lovecký"
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 110",
           "date": "1843",
           "source_id": "S0116",
-          "evidence": "Birth 1843: Antonín Lovecký"
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1871",
           "source_id": "S0118",
-          "evidence": "Marriage 1871: Antonín Lovecký + Mariana Blatecká"
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
+        },
+        {
+          "type": "birth",
+          "value": "born and baptised 23 Nov 1805 at no. 41, son of Martin Lowetzky, smallholder, and Mechtildis, daughter of the late Johann Potrzywacz?",
+          "date": "1805-11-23",
+          "place": "Moravský Písek no. 41",
+          "source_id": "S0122",
+          "evidence": "Jan (Johann) Lovecký birth 23 Nov 1805, Moravský Písek no. 41 (book 5668, fol. 53, scan 56)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Marianna Žádníková (24) of no. 23; groom 25, cottager, single; witnesses Thomas Zmínek? and Georg Žádník",
+          "date": "1831-02-02",
+          "place": "Moravský Písek",
+          "source_id": "S0121",
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
+        },
+        {
+          "type": "family",
+          "value": "father of Antonín, born at no. 110",
+          "date": "1843-05-25",
+          "source_id": "S0116",
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
+        },
+        {
+          "type": "family",
+          "value": "named as the groom's father, cottager in Písek",
+          "date": "1871-02-01",
+          "source_id": "S0118",
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
+        },
+        {
+          "type": "family",
+          "value": "other Lovecký households in the village at his birth: Paul?/Franz? × Theresia (no. 84, later no. 87), Jos.? × Marianna Blatecká (no. 110), Thomas × Anna (no. 133). He later lived at nos. 84 and 110, so he was probably related to them",
+          "date": "1804-1806",
+          "place": "Moravský Písek",
+          "source_id": "S0148",
+          "evidence": "Lovecký baptisms 1804–1806, Moravský Písek (book 5668, scans 51–57)"
+        },
+        {
+          "type": "family",
+          "value": "his brother Jiří (33, of no. 110) married Alžběta Španihelová of Uherský Ostroh",
+          "date": "1867-01-09",
+          "place": "Moravský Písek",
+          "source_id": "S0152",
+          "evidence": "Marriage Jiří Lovecký × Alžběta Španihelová, 9 Jan 1867, Moravský Písek (book 5675, p. 28)"
+        },
+        {
+          "type": "family",
+          "value": "father of Kateřina (b. c. 1836, of no. 110), who married the widower Antonín Janík of Vážany",
+          "date": "1867-09-25",
+          "place": "Moravský Písek",
+          "source_id": "S0153",
+          "evidence": "Marriage Antonín Janík × Kateřina Lovecká, 25 Sep 1867, Moravský Písek (book 5675, p. 37)"
         }
       ]
     },
@@ -814,14 +1422,53 @@
           "value": "lived at Moravský Písek no. 23",
           "date": "1831",
           "source_id": "S0121",
-          "evidence": "Marriage 1831: Jan Lovecký + Marianna Žádníková"
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 110",
           "date": "1843",
           "source_id": "S0116",
-          "evidence": "Birth 1843: Antonín Lovecký"
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Jan Lovecký, aged 24, single, of no. 23; her father already dead",
+          "date": "1831-02-02",
+          "place": "Moravský Písek",
+          "source_id": "S0121",
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Antonín (1843)",
+          "date": "1843-05-25",
+          "place": "Moravský Písek no. 110",
+          "source_id": "S0116",
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
+        },
+        {
+          "type": "family",
+          "value": "named as the mother at her son Antonín's wedding and in his death entry (Mariana Žádníková)",
+          "date": "1911-03-23",
+          "source_id": "S0119",
+          "evidence": "Antonín Lovecký death 23 Mar 1911, Moravský Písek no. 147 (book 5680, fol. 404, scan 212)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Jiří Lovecký (b. c. 1833), who married in 1867",
+          "date": "1867-01-09",
+          "place": "Moravský Písek",
+          "source_id": "S0152",
+          "evidence": "Marriage Jiří Lovecký × Alžběta Španihelová, 9 Jan 1867, Moravský Písek (book 5675, p. 28)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Kateřina Lovecká (b. c. 1836), who married Antonín Janík of Vážany in 1867",
+          "date": "1867-09-25",
+          "place": "Moravský Písek",
+          "source_id": "S0153",
+          "evidence": "Marriage Antonín Janík × Kateřina Lovecká, 25 Sep 1867, Moravský Písek (book 5675, p. 37)"
         }
       ]
     },
@@ -849,21 +1496,36 @@
           "value": "worked as čtvrtník (smallholder)",
           "date": "1847",
           "source_id": "S0117",
-          "evidence": "Birth 1847: Marianna Blatecká"
+          "evidence": "Marianna Blatecká birth 29 Aug 1847, Moravský Písek no. 29 (book 5669, fol. 86, scan 85)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 29",
           "date": "1847",
           "source_id": "S0117",
-          "evidence": "Birth 1847: Marianna Blatecká"
+          "evidence": "Marianna Blatecká birth 29 Aug 1847, Moravský Písek no. 29 (book 5669, fol. 86, scan 85)"
         },
         {
           "type": "occupation",
           "value": "worked as čtvrtník (smallholder)",
           "date": "1871",
           "source_id": "S0118",
-          "evidence": "Marriage 1871: Antonín Lovecký + Mariana Blatecká"
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
+        },
+        {
+          "type": "family",
+          "value": "father of Marianna, born at no. 29",
+          "date": "1847-08-29",
+          "place": "Moravský Písek no. 29",
+          "source_id": "S0117",
+          "evidence": "Marianna Blatecká birth 29 Aug 1847, Moravský Písek no. 29 (book 5669, fol. 86, scan 85)"
+        },
+        {
+          "type": "family",
+          "value": "named as the bride's father at Marianna's wedding",
+          "date": "1871-02-01",
+          "source_id": "S0118",
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
         }
       ]
     },
@@ -875,8 +1537,8 @@
       "birth_place": "Polešovice",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0294",
+      "mother": "P0295",
       "confidence": "confirmed",
       "provenance": "primary",
       "notes": "Rosina, daughter of Jan Běhavka, smallholder in Polešovice. The name reads 'Běhavka' in the 1871 marriage (S0118) and 'Běhávková' in her daughter's 1918 death entry (S0120).",
@@ -891,7 +1553,29 @@
           "value": "lived at Moravský Písek no. 29",
           "date": "1847",
           "source_id": "S0117",
-          "evidence": "Birth 1847: Marianna Blatecká"
+          "evidence": "Marianna Blatecká birth 29 Aug 1847, Moravský Písek no. 29 (book 5669, fol. 86, scan 85)"
+        },
+        {
+          "type": "origin",
+          "value": "daughter of Johann Běhavka?, smallholder in Polešovice, and Anna Ozánová?",
+          "date": "1847-08-29",
+          "place": "Polešovice",
+          "source_id": "S0117",
+          "evidence": "Marianna Blatecká birth 29 Aug 1847, Moravský Písek no. 29 (book 5669, fol. 86, scan 85)"
+        },
+        {
+          "type": "family",
+          "value": "named 'Rosina née Jan Běhavka, from Polešovice' at her daughter's wedding",
+          "date": "1871-02-01",
+          "source_id": "S0118",
+          "evidence": "Marriage Antonín Lovecký × Mariana Blatecká, 1 Feb 1871, Moravský Písek (book 5675, p. 62, scan 47)"
+        },
+        {
+          "type": "family",
+          "value": "called 'Rosina Běhávková' in her daughter's death entry",
+          "date": "1918-12-28",
+          "source_id": "S0120",
+          "evidence": "Marie Lovecká née Blatecká death 28 Dec 1918, Moravský Písek no. 147 (book 5681, p. 27, scan 15)"
         }
       ]
     },
@@ -903,11 +1587,11 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0313",
+      "mother": "P0314",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Cottager in Písek (S0108).",
+      "notes": "Cottager in Písek (S0108).\n\nMarried Elisabeth Pešíková 17 Nov 1836 at no. 97, aged 37, so born c. 1799 (S0156). Son of the late Georg (Jiří) Kmínek, cottager in Písek, and Marianna née Jakob Kowarž?.",
       "birth_surname": "Kmínek",
       "married_surname": "",
       "display_name": "",
@@ -919,7 +1603,30 @@
           "value": "worked as domkař (cottager)",
           "date": "1876",
           "source_id": "S0108",
-          "evidence": "Birth 1876: Kateřina Kmínková"
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "family",
+          "value": "grandfather of Kateřina Kmínková (1876); his son František was a cottager at no. 57",
+          "date": "1876-04-23",
+          "place": "Moravský Písek",
+          "source_id": "S0108",
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "death",
+          "value": "called 'the late Cyril Kmínek, cottager' at his son's wedding",
+          "date": "before 1867-01-08",
+          "source_id": "S0151",
+          "evidence": "Marriage František Kmínek × Kateřina Doležalová, 8 Jan 1867, Moravský Písek (book 5675, p. 28)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Elisabeth (Alžběta) Pešíková (24) at no. 97; groom cottager, 37 (b. c. 1799), single, son of the late Georg Kmínek and Marianna Kowaržová?",
+          "date": "1836-11-17",
+          "place": "Moravský Písek no. 97",
+          "source_id": "S0156",
+          "evidence": "Marriage Cyrill Kmínek × Elisabeth Pešíková, 17 Nov 1836, Moravský Písek no. 97 (book 5674, fol. 41)"
         }
       ]
     },
@@ -931,16 +1638,41 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0296",
+      "mother": "P0315",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Daughter of Matouš Pešík, cottager in Písek (S0108).",
+      "notes": "Daughter of Matouš Pešík, cottager in Písek (S0108).\n\nBorn c. 1812; married Cyrill Kmínek 17 Nov 1836 (S0156). Mother Marianna née Georg Žil…? (reading uncertain).",
       "birth_surname": "Pešíková",
       "married_surname": "Kmínková",
       "display_name": "",
       "review_status": "reviewed",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Matouš Pešík, cottager in Písek",
+          "date": "1876-04-23",
+          "place": "Moravský Písek",
+          "source_id": "S0108",
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "family",
+          "value": "named as the groom's mother 'Alžběta née Matouš Pešík'",
+          "date": "1867-01-08",
+          "source_id": "S0151",
+          "evidence": "Marriage František Kmínek × Kateřina Doležalová, 8 Jan 1867, Moravský Písek (book 5675, p. 28)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Cyrill Kmínek; bride 24 (b. c. 1812), single, daughter of Matthias Pešík, cottager, and Marianna Žil…?",
+          "date": "1836-11-17",
+          "place": "Moravský Písek no. 97",
+          "source_id": "S0156",
+          "evidence": "Marriage Cyrill Kmínek × Elisabeth Pešíková, 17 Nov 1836, Moravský Písek no. 97 (book 5674, fol. 41)"
+        }
+      ]
     },
     {
       "id": "P0221",
@@ -966,7 +1698,21 @@
           "value": "worked as čtvrtník (smallholder)",
           "date": "1876",
           "source_id": "S0108",
-          "evidence": "Birth 1876: Kateřina Kmínková"
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "family",
+          "value": "father of Kateřina Doležalová (1841), named in her death entry",
+          "date": "1920-10-15",
+          "source_id": "S0110",
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "death",
+          "value": "called 'the late Martin Doležal, smallholder' at his daughter's wedding",
+          "date": "before 1867-01-08",
+          "source_id": "S0151",
+          "evidence": "Marriage František Kmínek × Kateřina Doležalová, 8 Jan 1867, Moravský Písek (book 5675, p. 28)"
         }
       ]
     },
@@ -978,7 +1724,7 @@
       "birth_place": "Uherský Ostroh",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0297",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -987,7 +1733,32 @@
       "married_surname": "Doležalová",
       "display_name": "",
       "review_status": "reviewed",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Filip Kolařík, small farmer (podsedník) in Uherský Ostroh",
+          "date": "1876-04-23",
+          "place": "Uherský Ostroh",
+          "source_id": "S0108",
+          "evidence": "Kateřina Kmínková birth 23 Apr 1876, Moravský Písek no. 57 (book 5670, fol. 131)"
+        },
+        {
+          "type": "family",
+          "value": "named as the mother of Kateřina Doležalová",
+          "date": "1920-10-15",
+          "source_id": "S0110",
+          "evidence": "Kateřina Kmínková née Doležalová death 15 Oct 1920, Moravský Písek no. 57 (book 5681, p. 43, entry 30)"
+        },
+        {
+          "type": "origin",
+          "value": "'Marianna née Filip Kolařík, podsedník in Uherský Ostroh' at her daughter's wedding",
+          "date": "1867-01-08",
+          "place": "Uherský Ostroh",
+          "source_id": "S0151",
+          "evidence": "Marriage František Kmínek × Kateřina Doležalová, 8 Jan 1867, Moravský Písek (book 5675, p. 28)"
+        }
+      ]
     },
     {
       "id": "P0223",
@@ -1013,7 +1784,23 @@
           "value": "worked as čtvrtník (smallholder)",
           "date": "1872",
           "source_id": "S0107",
-          "evidence": "Birth 1872: Jan Tihlařík"
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "family",
+          "value": "grandfather of Jan Tihlařík (1872); his son Josef was a smallholder at no. 27",
+          "date": "1872-05-05",
+          "place": "Moravský Písek",
+          "source_id": "S0107",
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "family",
+          "value": "named as father of both grooms' families at the double wedding: son Josef and daughter Marianna (m. František Dobřický)",
+          "date": "1869-06-09",
+          "place": "Moravský Písek",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
         }
       ]
     },
@@ -1025,16 +1812,34 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0298",
       "mother": "",
-      "confidence": "probable",
+      "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Daughter of Martin Doležal, smallholder in Písek (S0107). Possibly a sister of Kateřina Doležalová (P0210), which would make the Lovecký and Tihlařík lines related; not verified.",
+      "notes": "Daughter of Vavřinec (Lawrence) Doležal, smallholder in Písek (S0155, and re-reading of S0107: 'Františky roz. Vavřinec Doležal'). CORRECTED 2026-11-20: earlier read as 'Martin Doležal', which suggested she was a sister of Kateřina Doležalová (P0210, daughter of Martin). That link is disproved; the two Doležal families may still be related, but not as sisters. Mother of Josef (b. c. 1836) and Marianna (b. c. 1845, m. 1869 František Dobřický).",
       "birth_surname": "Doležalová",
       "married_surname": "Tihlaříková",
       "display_name": "",
       "review_status": "reviewed",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "named as Josef Tihlařík's mother 'Františka roz. Vavřinec Doležal' (first misread as Martin Doležal)",
+          "date": "1872-05-05",
+          "place": "Moravský Písek",
+          "source_id": "S0107",
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "origin",
+          "value": "'Františka née Vavřinec Doležal, smallholder in Písek' — her father was Vavřinec (Lawrence) Doležal, not Martin",
+          "date": "1869-06-09",
+          "place": "Moravský Písek",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
+        }
+      ]
     },
     {
       "id": "P0225",
@@ -1060,7 +1865,23 @@
           "value": "worked as půlláník (half-laner), Těmice",
           "date": "1872",
           "source_id": "S0107",
-          "evidence": "Birth 1872: Jan Tihlařík"
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "family",
+          "value": "maternal grandfather of Jan Tihlařík (1872); named again at Jan's wedding",
+          "date": "1896-04-29",
+          "place": "Těmice",
+          "source_id": "S0114",
+          "evidence": "Marriage Jan Tihlařík × Kateřina Tomečková, 29 Apr 1896, Veselí nad Moravou (book 5934, vol. II p. 335, scan 169)"
+        },
+        {
+          "type": "family",
+          "value": "named as the bride's father, half-laner from Těmice",
+          "date": "1869-06-09",
+          "place": "Těmice",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
         }
       ]
     },
@@ -1072,7 +1893,7 @@
       "birth_place": "Těmice",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0299",
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
@@ -1081,7 +1902,25 @@
       "married_surname": "Janoušková",
       "display_name": "",
       "review_status": "reviewed",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "surname hard to read: 'roz. Martin Zeník?, podsedník z Těmic'",
+          "date": "1872-05-05",
+          "place": "Těmice",
+          "source_id": "S0107",
+          "evidence": "Jan Tihlařík birth 5 May 1872, Moravský Písek no. 27 (book 5670, fol. 90)"
+        },
+        {
+          "type": "origin",
+          "value": "'Kateřina née Martin Zeník?, podsedník from Těmice' (the 1872 baptism also reads Martin Zeník)",
+          "date": "1869-06-09",
+          "place": "Těmice",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
+        }
+      ]
     },
     {
       "id": "P0227",
@@ -1107,7 +1946,15 @@
           "value": "worked as podsedník (small farmer), Veselí",
           "date": "1876",
           "source_id": "S0115",
-          "evidence": "Birth 1876: Kateřina Tomečková"
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        },
+        {
+          "type": "family",
+          "value": "paternal grandfather of Kateřina Tomečková (1876)",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
         }
       ]
     },
@@ -1119,7 +1966,7 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0300",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -1128,7 +1975,17 @@
       "married_surname": "Tomečková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Josef Grabec, small farmer (podsedník) from Veselí",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        }
+      ]
     },
     {
       "id": "P0229",
@@ -1154,7 +2011,15 @@
           "value": "worked as podsedník (small farmer), Veselí",
           "date": "1876",
           "source_id": "S0115",
-          "evidence": "Birth 1876: Kateřina Tomečková"
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        },
+        {
+          "type": "family",
+          "value": "maternal grandfather of Kateřina Tomečková (1876)",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
         }
       ]
     },
@@ -1166,7 +2031,7 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0301",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -1175,7 +2040,17 @@
       "married_surname": "Trachtulcová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of … Homínek, small farmer (podsedník) from Veselí",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0115",
+          "evidence": "Kateřina Tomečková birth 29 Apr 1876, Veselí-Předměstí no. 89 (book 5922, p. 191, scan 96)"
+        }
+      ]
     },
     {
       "id": "P0231",
@@ -1201,7 +2076,22 @@
           "value": "worked as čtvrtník (smallholder)",
           "date": "before 1831",
           "source_id": "S0121",
-          "evidence": "Marriage 1831: Jan Lovecký + Marianna Žádníková"
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
+        },
+        {
+          "type": "death",
+          "value": "called 'the late Johann Žádník, smallholder' at his daughter's wedding",
+          "date": "before 1831-02-02",
+          "source_id": "S0121",
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
+        },
+        {
+          "type": "occupation",
+          "value": "called Halblehner? (half-laner) in his grandson's baptism",
+          "date": "1843-05-25",
+          "place": "Moravský Písek",
+          "source_id": "S0116",
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
         }
       ]
     },
@@ -1213,7 +2103,7 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0311",
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
@@ -1222,7 +2112,24 @@
       "married_surname": "Žádníková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Matthias Nygrschláb? (spelling uncertain)",
+          "date": "1831-02-02",
+          "place": "Moravský Písek",
+          "source_id": "S0121",
+          "evidence": "Marriage Jan Lovecký × Marianna Žádníková, 2 Feb 1831, Moravský Písek (book 5674, scan 33)"
+        },
+        {
+          "type": "family",
+          "value": "named as Antonín Lovecký's grandmother ('geb. Matthias Ungr…/Nygr…')",
+          "date": "1843-05-25",
+          "source_id": "S0116",
+          "evidence": "Antonín Lovecký birth 25 May 1843, Moravský Písek no. 110 (book 5669, fol. 70, scan 71)"
+        }
+      ]
     },
     {
       "id": "P0233",
@@ -1236,7 +2143,7 @@
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Smallholder (Viertler / čtvrtník) in Moravský Písek, house no. 41 in 1805. Father of Jan (1805) (S0122). The 1784–1809 births index lists other Lovecký children who may be his (e.g. Thomas 1804, Marianna 1805/1806).\n\nUnresolved (2026-11-14): the 1784–1851 marriages book has only two Martin Lovecký weddings, and neither bride is Mechtildis: 20 Jan 1790, Martin, smallholder at no. 76, aged 26, to Katharina, daughter of Matthias Kobližek?, cottager (S0123); and 1 May 1810, Martin, WIDOWER, smallholder at no. 76, aged 46, to Josepha, daughter of the late Martin Andrlík, cottager, aged 23 (S0124). Both are probably the same man (born c. 1764). If he is Jan's father, he married Mechtildis between 1790 and 1805 somewhere else (probably her home parish), and she died before 1810. Not proven: Jan's father lived at no. 41 in 1805, not no. 76. The 1784–1820 deaths index (image 67) has no Mechtildis Lovecká; it lists Katharina Lovecká twice (fol. 35 and 45), but fol. 35 (image 36, Aug 1804–Jan 1805) did not show her, so the folio number was probably misread.",
+      "notes": "Smallholder (Viertler / čtvrtník) in Moravský Písek, house no. 41 in 1805. Father of Jan (1805) (S0122). The 1784–1809 births index lists other Lovecký children who may be his (e.g. Thomas 1804, Marianna 1805/1806).\n\nUnresolved (2026-11-14): the 1784–1851 marriages book has only two Martin Lovecký weddings, and neither bride is Mechtildis: 20 Jan 1790, Martin, smallholder at no. 76, aged 26, to Katharina, daughter of Matthias Kobližek?, cottager (S0123); and 1 May 1810, Martin, WIDOWER, smallholder at no. 76, aged 46, to Josepha, daughter of the late Martin Andrlík, cottager, aged 23 (S0124). Both are probably the same man (born c. 1764). If he is Jan's father, he married Mechtildis between 1790 and 1805 somewhere else (probably her home parish), and she died before 1810. Not proven: Jan's father lived at no. 41 in 1805, not no. 76. The 1784–1820 deaths index (image 67) has no Mechtildis Lovecká; it lists Katharina Lovecká twice (fol. 35 and 45), but fol. 35 (image 36, Aug 1804–Jan 1805) did not show her, so the folio number was probably misread.\n\nUPDATE 2026-11-20 (S0148, S0149): probably NOT the Martin of no. 76. 'Lowetzky Martin, Katharina, Viertler' stand as a godparent couple on 10 Feb 1805 and 18 Feb 1807, on both sides of Jan's birth to Martin and MECHTILDIS (23 Nov 1805, no. 41). So in 1805–1807 there seem to be two Martins: Martin × Katharina of no. 76 (m. 1790; widower by 1810) and Jan's father, Martin × Mechtildis of no. 41. Not proven (the godmother could be another Katharina). The other Lovecký baptisms of 1804–1806 belong to three more households — Paul?/Franz? × Theresia (nos. 84/87), Jos[eph]? × Marianna Blatecká (no. 110), Thomas × Anna (no. 133) — none of them is Martin's. Next: go through the births 1784–1809 for all children of Martin × Mechtildis (house no. 41) to find their marriage date; look for the marriage in neighbouring parishes c. 1795–1805.\n\nRESOLVED 2026-11-20 (S0149, S0150): two different men named Martin Lovecký. Martin × Katharina Kobližková (m. 1790 at no. 76, child at no. 84 in 1801, godparents 1802/1805/1807; he was widowed and remarried in 1810) is NOT Jan's father. Jan's father is Martin × Mechtildis (no. 41 in 1805, godparents together on 13 Apr 1809). The 1790 and 1810 marriages (S0123, S0124) therefore belong to the other Martin. Still open: where and when Martin married Mechtildis (not in Moravský Písek 1784–1809), and Martin's birth.",
       "birth_surname": "Lovecký",
       "married_surname": "",
       "display_name": "",
@@ -1248,14 +2155,54 @@
           "value": "worked as čtvrtník (smallholder)",
           "date": "1805",
           "source_id": "S0122",
-          "evidence": "Birth 1805: Jan (Johann) Lovecký"
+          "evidence": "Jan (Johann) Lovecký birth 23 Nov 1805, Moravský Písek no. 41 (book 5668, fol. 53, scan 56)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 41",
           "date": "1805",
           "source_id": "S0122",
-          "evidence": "Birth 1805: Jan (Johann) Lovecký"
+          "evidence": "Jan (Johann) Lovecký birth 23 Nov 1805, Moravský Písek no. 41 (book 5668, fol. 53, scan 56)"
+        },
+        {
+          "type": "family",
+          "value": "father of Johann (Jan), born at no. 41; wife Mechtildis",
+          "date": "1805-11-23",
+          "place": "Moravský Písek no. 41",
+          "source_id": "S0122",
+          "evidence": "Jan (Johann) Lovecký birth 23 Nov 1805, Moravský Písek no. 41 (book 5668, fol. 53, scan 56)"
+        },
+        {
+          "type": "family",
+          "value": "'Lowetzky Martin, Katharina, Viertler' godparents at a baptism — a Martin still married to a Katharina, so probably a different man from Jan's father",
+          "date": "1805-02-10",
+          "place": "Moravský Písek",
+          "source_id": "S0149",
+          "evidence": "Godparents 'Lowetzky Martin, Katharina', 10 Feb 1805 and 18 Feb 1807 (book 5668, scans 54, 58)"
+        },
+        {
+          "type": "family",
+          "value": "'Lowetzky Martin, Katharina' again godparents, two years after Jan was born to Martin and Mechtildis",
+          "date": "1807-02-18",
+          "place": "Moravský Písek",
+          "source_id": "S0149",
+          "evidence": "Godparents 'Lowetzky Martin, Katharina', 10 Feb 1805 and 18 Feb 1807 (book 5668, scans 54, 58)"
+        },
+        {
+          "type": "family",
+          "value": "another Martin Lowetzky (wife Katharina Kobližková) has a child at house no. 84; he and Jan's father were two different men",
+          "date": "1801-04-04",
+          "place": "Moravský Písek no. 84",
+          "source_id": "S0150",
+          "evidence": "Lovecký baptisms and godparents, Moravský Písek 1795–1809 (book 5668)"
+        },
+        {
+          "type": "family",
+          "value": "'Lowetzky Martin, Mechtildis' godparents at a baptism at no. 56 — Jan's parents both alive in 1809, while Martin × Katharina were godparents in 1805 and 1807",
+          "date": "1809-04-13",
+          "place": "Moravský Písek",
+          "source_id": "S0150",
+          "evidence": "Lovecký baptisms and godparents, Moravský Písek 1795–1809 (book 5668)"
         }
       ]
     },
@@ -1267,7 +2214,7 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0312",
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
@@ -1278,6 +2225,24 @@
       "review_status": "",
       "aliases": [
         "Mechtilda"
+      ],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Johann (Jan) Lovecký; 'daughter of the late Johann Potrzywacz?' (or 'Potmiwacz')",
+          "date": "1805-11-23",
+          "place": "Moravský Písek no. 41",
+          "source_id": "S0122",
+          "evidence": "Jan (Johann) Lovecký birth 23 Nov 1805, Moravský Písek no. 41 (book 5668, fol. 53, scan 56)"
+        },
+        {
+          "type": "family",
+          "value": "'Lowetzky Martin, Mechtildis' godparents together — she was alive in 1809",
+          "date": "1809-04-13",
+          "place": "Moravský Písek",
+          "source_id": "S0150",
+          "evidence": "Lovecký baptisms and godparents, Moravský Písek 1795–1809 (book 5668)"
+        }
       ]
     },
     {
@@ -1297,7 +2262,31 @@
       "married_surname": "",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 25 Nov 1928 (family grave)",
+          "date": "1928-11-25",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
+        },
+        {
+          "type": "origin",
+          "value": "probably the son of Jiří Sládek and Františka Janečková, married 11 May 1928 in Dolní Bojanovice (6½ months before his birth); not proven",
+          "date": "1928-05-11",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0141",
+          "evidence": "Marriage Jiří Sládek × Františka Janečková, 11 May 1928, Dolní Bojanovice (book 5236, vol. V p. 239)"
+        },
+        {
+          "type": "death",
+          "value": "died 3 Aug 1968, 'trag. smrtí' (tragic death), aged 39",
+          "date": "1968-08-03",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
+        }
+      ]
     },
     {
       "id": "P0236",
@@ -1316,7 +2305,39 @@
       "married_surname": "Sládková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 10 Oct 1930 (family grave; MyHeritage says 11 Nov 1930)",
+          "date": "1930-10-10",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
+        },
+        {
+          "type": "family",
+          "value": "her parents Josef Svoboda and Štěpánka Šingrová married 8 Apr 1929",
+          "date": "1929-04-08",
+          "place": "Moravský Písek",
+          "source_id": "S0126",
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        },
+        {
+          "type": "family",
+          "value": "widowed at 37 when Josef Sládek died",
+          "date": "1968-08-03",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
+        },
+        {
+          "type": "death",
+          "value": "died 11 Dec 2015; buried in the Sládek family grave with her husband and parents",
+          "date": "2015-12-11",
+          "place": "Moravský Písek",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
+        }
+      ]
     },
     {
       "id": "P0237",
@@ -1344,21 +2365,53 @@
           "value": "lived at Morkůvky",
           "date": "1906",
           "source_id": "S0126",
-          "evidence": "Marriage 1929: Josef Svoboda + Štěpánka Šingrová"
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
         },
         {
           "type": "occupation",
           "value": "worked as pekař (baker)",
           "date": "1929",
           "source_id": "S0126",
-          "evidence": "Marriage 1929: Josef Svoboda + Štěpánka Šingrová"
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 250",
           "date": "1929",
           "source_id": "S0126",
-          "evidence": "Marriage 1929: Josef Svoboda + Štěpánka Šingrová"
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        },
+        {
+          "type": "birth",
+          "value": "born 9 Oct 1906 at Morkůvky no. 154, baptised Josef Jan on 14 Oct in the Evangelical (Helvetic) church at Klobouky; pastor Ferdinand Císař",
+          "date": "1906-10-09",
+          "place": "Morkůvky no. 154",
+          "source_id": "S0144",
+          "evidence": "Josef Jan Svoboda birth 9 Oct 1906, Morkůvky no. 154 (Klobouky Helvetic births, book 3709, p. 99)"
+        },
+        {
+          "type": "religion",
+          "value": "Protestant family — not in the Catholic Morkůvky births",
+          "date": "1906",
+          "place": "Morkůvky",
+          "source_id": "S0130",
+          "evidence": "Morkůvky Catholic births 1906 and index (book 2395, scans 39, 58) — negative search"
+        },
+        {
+          "type": "marriage",
+          "value": "married Štěpánka Šingrová (21); groom 22, baker, both parents dead; mixed-marriage dispensation from Olomouc, promised a Catholic upbringing for the children",
+          "date": "1929-04-08",
+          "place": "Moravský Písek",
+          "source_id": "S0126",
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        },
+        {
+          "type": "death",
+          "value": "died 23 May 1976; buried in the Sládek family grave",
+          "date": "1976-05-23",
+          "place": "Moravský Písek",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
         }
       ]
     },
@@ -1388,14 +2441,38 @@
           "value": "lived at Moravský Písek no. 293",
           "date": "1907",
           "source_id": "S0127",
-          "evidence": "Birth 1907: Štěpánka Šingrová"
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 254",
           "date": "1929",
           "source_id": "S0126",
-          "evidence": "Marriage 1929: Josef Svoboda + Štěpánka Šingrová"
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        },
+        {
+          "type": "birth",
+          "value": "born 25 Dec 1907 at no. 293, baptised 1 Jan 1908; godparents Josef Dobřický, innkeeper, and Jenofefa Dobřická",
+          "date": "1907-12-25",
+          "place": "Moravský Písek no. 293",
+          "source_id": "S0127",
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Josef Svoboda, baker; bride 21, living with her parents at no. 254",
+          "date": "1929-04-08",
+          "place": "Moravský Písek",
+          "source_id": "S0126",
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        },
+        {
+          "type": "death",
+          "value": "died 8 Jan 1987; buried in the Sládek family grave as Štěpánka Svobodová",
+          "date": "1987-01-08",
+          "place": "Moravský Písek",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
         }
       ]
     },
@@ -1423,14 +2500,29 @@
           "value": "worked as domkař (cottager), Morkůvky",
           "date": "1906",
           "source_id": "S0144",
-          "evidence": "Birth 1906: Josef Jan Svoboda (Klobouky Helvetic parish)"
+          "evidence": "Josef Jan Svoboda birth 9 Oct 1906, Morkůvky no. 154 (Klobouky Helvetic births, book 3709, p. 99)"
         },
         {
           "type": "residence",
           "value": "lived at Morkůvky no. 154",
           "date": "1906",
           "source_id": "S0144",
-          "evidence": "Birth 1906: Josef Jan Svoboda (Klobouky Helvetic parish)"
+          "evidence": "Josef Jan Svoboda birth 9 Oct 1906, Morkůvky no. 154 (Klobouky Helvetic births, book 3709, p. 99)"
+        },
+        {
+          "type": "family",
+          "value": "father of Josef Jan; son of Václav Svoboda, cottager, and Marianna Petrášová of Morkůvky; Protestant (Helvetic)",
+          "date": "1906-10-09",
+          "place": "Morkůvky no. 154",
+          "source_id": "S0144",
+          "evidence": "Josef Jan Svoboda birth 9 Oct 1906, Morkůvky no. 154 (Klobouky Helvetic births, book 3709, p. 99)"
+        },
+        {
+          "type": "death",
+          "value": "called 'the late František Svoboda, cottager in Morkůvky' at his son's wedding",
+          "date": "before 1929-04-08",
+          "source_id": "S0126",
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
         }
       ]
     },
@@ -1451,7 +2543,24 @@
       "married_surname": "Svobodová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Josef Jan; daughter of Karel Ravas, farmer, and Kateřina Petrášová of Morkůvky",
+          "date": "1906-10-09",
+          "place": "Morkůvky no. 154",
+          "source_id": "S0144",
+          "evidence": "Josef Jan Svoboda birth 9 Oct 1906, Morkůvky no. 154 (Klobouky Helvetic births, book 3709, p. 99)"
+        },
+        {
+          "type": "death",
+          "value": "already dead at her son's wedding",
+          "date": "before 1929-04-08",
+          "source_id": "S0126",
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        }
+      ]
     },
     {
       "id": "P0241",
@@ -1477,42 +2586,65 @@
           "value": "lived at Moravský Písek no. 83",
           "date": "1880",
           "source_id": "S0131",
-          "evidence": "Birth 1880: František Singer (Šingr)"
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 254",
           "date": "1903",
           "source_id": "S0132",
-          "evidence": "Marriage 1903: František Singer + Anděla Večeřová"
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1907",
           "source_id": "S0127",
-          "evidence": "Birth 1907: Štěpánka Šingrová"
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 293",
           "date": "1907",
           "source_id": "S0127",
-          "evidence": "Birth 1907: Štěpánka Šingrová"
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1929",
           "source_id": "S0126",
-          "evidence": "Marriage 1929: Josef Svoboda + Štěpánka Šingrová"
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 254",
           "date": "1929",
           "source_id": "S0126",
-          "evidence": "Marriage 1929: Josef Svoboda + Štěpánka Šingrová"
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        },
+        {
+          "type": "birth",
+          "value": "born 24 Sep, baptised 25 Sep 1880 at no. 83 as František Singer, son of Ignác Singer, railway-station guard, and Genovéfa Buriánková; godfather Jiří Dýkora?, smith",
+          "date": "1880-09-24",
+          "place": "Moravský Písek no. 83",
+          "source_id": "S0131",
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Anděla Večeřová (26); groom 22, under age, his father consented; witnesses Rudolf Palkovský, teacher, and Adolf Burian?, railway guard in Břeclav",
+          "date": "1903-05-27",
+          "place": "Moravský Písek no. 254",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        },
+        {
+          "type": "family",
+          "value": "father of Štěpánka, born at no. 293",
+          "date": "1907-12-25",
+          "source_id": "S0127",
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
         }
       ]
     },
@@ -1540,14 +2672,37 @@
           "value": "lived at Moravský Písek no. 293",
           "date": "1907",
           "source_id": "S0127",
-          "evidence": "Birth 1907: Štěpánka Šingrová"
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 254",
           "date": "1929",
           "source_id": "S0126",
-          "evidence": "Marriage 1929: Josef Svoboda + Štěpánka Šingrová"
+          "evidence": "Marriage Josef Svoboda × Štěpánka Šingrová, 8 Apr 1929, Moravský Písek (book 5676, p. 130)"
+        },
+        {
+          "type": "birth",
+          "value": "born 29 Mar 1877, daughter of František Večeře, cottager in 'Spytinov' (Spytihněv?), and Josefa Hrdinová",
+          "date": "1877-03-29",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        },
+        {
+          "type": "marriage",
+          "value": "married František Singer, aged 26; her baptism certificate came from the parish office in Spytinov (6 May 1903)",
+          "date": "1903-05-27",
+          "place": "Moravský Písek",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        },
+        {
+          "type": "family",
+          "value": "mother of Štěpánka (1907)",
+          "date": "1907-12-25",
+          "place": "Moravský Písek no. 293",
+          "source_id": "S0127",
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
         }
       ]
     },
@@ -1575,14 +2730,36 @@
           "value": "worked as hlídač na nádraží (railway-station guard)",
           "date": "1880",
           "source_id": "S0131",
-          "evidence": "Birth 1880: František Singer (Šingr)"
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager)",
           "date": "1903",
           "source_id": "S0132",
-          "evidence": "Marriage 1903: František Singer + Anděla Večeřová"
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        },
+        {
+          "type": "origin",
+          "value": "son of Tomáš Singer, smallholder from Popice, and Eleonora Odehnalová of Popice",
+          "date": "1880-09-24",
+          "place": "Popice",
+          "source_id": "S0131",
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
+        },
+        {
+          "type": "family",
+          "value": "consented to his under-age son's marriage",
+          "date": "1903-05-27",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        },
+        {
+          "type": "family",
+          "value": "named as Štěpánka's grandfather, cottager",
+          "date": "1907-12-25",
+          "source_id": "S0127",
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
         }
       ]
     },
@@ -1603,7 +2780,24 @@
       "married_surname": "Šingrová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "from Svitávka (Brno district); daughter of Tomáš Buriánek, farmhand, and Barbora Zámková",
+          "date": "1880-09-24",
+          "place": "Svitávka",
+          "source_id": "S0131",
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
+        },
+        {
+          "type": "family",
+          "value": "named as the groom's mother, 'Genovéfa née Tomáš Buriánek'",
+          "date": "1903-05-27",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        }
+      ]
     },
     {
       "id": "P0245",
@@ -1629,7 +2823,14 @@
           "value": "worked as domkař (cottager), Spytinov?",
           "date": "1877",
           "source_id": "S0127",
-          "evidence": "Birth 1907: Štěpánka Šingrová"
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
+        },
+        {
+          "type": "family",
+          "value": "named as the bride's father, cottager in Spytinov",
+          "date": "1903-05-27",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
         }
       ]
     },
@@ -1650,7 +2851,23 @@
       "married_surname": "Večeřová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Josef Hrdina, cottager in Spytinov",
+          "date": "1903-05-27",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        },
+        {
+          "type": "family",
+          "value": "named as Štěpánka's grandmother",
+          "date": "1907-12-25",
+          "source_id": "S0127",
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
+        }
+      ]
     },
     {
       "id": "P0247",
@@ -1669,7 +2886,16 @@
       "married_surname": "Kozumplíková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "sister of Michaela; married name Kozumplíková",
+          "date": "2026-11-15",
+          "source_id": "S0129",
+          "evidence": "Family information from the user, 15 Nov 2026"
+        }
+      ]
     },
     {
       "id": "P0248",
@@ -1688,7 +2914,16 @@
       "married_surname": "Jandásková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "sister of Michaela; married name Jandásková",
+          "date": "2026-11-15",
+          "source_id": "S0129",
+          "evidence": "Family information from the user, 15 Nov 2026"
+        }
+      ]
     },
     {
       "id": "P0249",
@@ -1714,7 +2949,15 @@
           "value": "worked as čtvrtník (smallholder), Popice",
           "date": "1880",
           "source_id": "S0131",
-          "evidence": "Birth 1880: František Singer (Šingr)"
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
+        },
+        {
+          "type": "family",
+          "value": "named as Ignác Singer's father",
+          "date": "1880-09-24",
+          "place": "Popice",
+          "source_id": "S0131",
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
         }
       ]
     },
@@ -1726,7 +2969,7 @@
       "birth_place": "Popice",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0302",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -1735,7 +2978,17 @@
       "married_surname": "Šingrová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Leopold Odehnal, cottager from Popice",
+          "date": "1880-09-24",
+          "place": "Popice",
+          "source_id": "S0131",
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
+        }
+      ]
     },
     {
       "id": "P0251",
@@ -1761,7 +3014,15 @@
           "value": "worked as podruh (farmhand), Svitávka",
           "date": "1880",
           "source_id": "S0131",
-          "evidence": "Birth 1880: František Singer (Šingr)"
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
+        },
+        {
+          "type": "family",
+          "value": "named as the groom's maternal grandfather, farmhand from Svitávka",
+          "date": "1903-05-27",
+          "place": "Svitávka",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
         }
       ]
     },
@@ -1773,7 +3034,7 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0303",
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
@@ -1782,7 +3043,16 @@
       "married_surname": "Buriánková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Šimon Zámek, cottager from Dzbánovice? (place hard to read)",
+          "date": "1880-09-24",
+          "source_id": "S0131",
+          "evidence": "František Singer (Šingr) birth 24 Sep 1880, Moravský Písek no. 83 (book 5670, fol. 178)"
+        }
+      ]
     },
     {
       "id": "P0253",
@@ -1801,7 +3071,16 @@
       "married_surname": "",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "cottager in Spytinov",
+          "date": "1903-05-27",
+          "source_id": "S0132",
+          "evidence": "Marriage František Singer × Anděla Večeřová, 27 May 1903, Moravský Písek (book 5675, vol. II p. 204, scan 133)"
+        }
+      ]
     },
     {
       "id": "P0254",
@@ -1829,14 +3108,30 @@
           "value": "lived at Bzenec no. 373",
           "date": "1903",
           "source_id": "S0135",
-          "evidence": "Birth 1903: Jan Antonín Formánek"
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
         },
         {
           "type": "residence",
           "value": "lived at Bzenec no. 609",
           "date": "1926",
           "source_id": "S0133",
-          "evidence": "Marriage 1926: Jan Formánek + Marie Dobřická"
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
+        },
+        {
+          "type": "birth",
+          "value": "born 14 May, baptised 23 May 1903 at Bzenec no. 373 as Jan Antonín, son of František Formánek, knacker (pohodný), and Antonie Šilnicová",
+          "date": "1903-05-14",
+          "place": "Bzenec no. 373",
+          "source_id": "S0135",
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Marie Dobřická (22) in the church at Velehrad; groom 23, single, of Bzenec, his father dead; witness František Formánek, innkeeper in Ostrožská Nová Ves",
+          "date": "1926-11-09",
+          "place": "Velehrad",
+          "source_id": "S0133",
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
         }
       ]
     },
@@ -1864,21 +3159,37 @@
           "value": "lived at Moravský Písek no. 90 (pub)",
           "date": "1904",
           "source_id": "S0137",
-          "evidence": "Birth 1904: Marie Dobřická (innkeeper's daughter, pub no. 90)"
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
         },
         {
           "type": "occupation",
           "value": "worked as hostinská (innkeeper) — family pub, no. 90",
           "date": "1926",
           "source_id": "S0133",
-          "evidence": "Marriage 1926: Jan Formánek + Marie Dobřická"
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 90 (pub)",
           "date": "1926",
           "source_id": "S0133",
-          "evidence": "Marriage 1926: Jan Formánek + Marie Dobřická"
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
+        },
+        {
+          "type": "birth",
+          "value": "born 11 Sep, baptised 21 Sep 1904 at no. 90, the family pub; godparents Rudolf Palkovský, teacher, and his wife Aloisie",
+          "date": "1904-09-11",
+          "place": "Moravský Písek no. 90",
+          "source_id": "S0137",
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Jan Formánek of Bzenec at Velehrad; bride 22, single, her father dead",
+          "date": "1926-11-09",
+          "place": "Velehrad",
+          "source_id": "S0133",
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
         }
       ]
     },
@@ -1906,21 +3217,44 @@
           "value": "worked as pohodný (knacker), Bzenec",
           "date": "1903",
           "source_id": "S0135",
-          "evidence": "Birth 1903: Jan Antonín Formánek"
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
         },
         {
           "type": "residence",
           "value": "lived at Bzenec no. 373",
           "date": "1903",
           "source_id": "S0135",
-          "evidence": "Birth 1903: Jan Antonín Formánek"
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
         },
         {
           "type": "occupation",
           "value": "worked as domkař (cottager), Bzenec",
           "date": "before 1926",
           "source_id": "S0133",
-          "evidence": "Marriage 1926: Jan Formánek + Marie Dobřická"
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
+        },
+        {
+          "type": "origin",
+          "value": "son of Jan Formánek, small farmer from Stupava, and Františka Kalábová; not in the Stupava births 1864–1900, so probably born before 1864",
+          "date": "1903-05-14",
+          "place": "Stupava",
+          "source_id": "S0135",
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
+        },
+        {
+          "type": "family",
+          "value": "children in the Bzenec births index: Antonín 1898, Marie 1899, Jan 1903, Kateřina 1905, Josef 1907 (not yet checked one by one)",
+          "date": "1877-1907",
+          "place": "Bzenec",
+          "source_id": "S0136",
+          "evidence": "Bzenec births index 1877–1907, letter F (book 5152, scan 349)"
+        },
+        {
+          "type": "death",
+          "value": "called 'the late František Formánek, cottager in Bzenec' at his son's wedding",
+          "date": "before 1926-11-09",
+          "source_id": "S0133",
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
         }
       ]
     },
@@ -1941,7 +3275,25 @@
       "married_surname": "Formánková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of František Šilnice, cottager in Hluk, and Františka Angrová of Veselí",
+          "date": "1903-05-14",
+          "place": "Hluk",
+          "source_id": "S0135",
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
+        },
+        {
+          "type": "residence",
+          "value": "alive and living with her son Jan in Bzenec no. 609 (written 'Šilinová')",
+          "date": "1926-11-09",
+          "place": "Bzenec no. 609",
+          "source_id": "S0133",
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
+        }
+      ]
     },
     {
       "id": "P0258",
@@ -1967,21 +3319,51 @@
           "value": "worked as hostinský (innkeeper)",
           "date": "1904",
           "source_id": "S0137",
-          "evidence": "Birth 1904: Marie Dobřická (innkeeper's daughter, pub no. 90)"
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
         },
         {
           "type": "residence",
           "value": "lived at Moravský Písek no. 90 (pub)",
           "date": "1904",
           "source_id": "S0137",
-          "evidence": "Birth 1904: Marie Dobřická (innkeeper's daughter, pub no. 90)"
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
         },
         {
           "type": "occupation",
           "value": "worked as hostinský (innkeeper)",
           "date": "1907",
           "source_id": "S0127",
-          "evidence": "Birth 1907: Štěpánka Šingrová"
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
+        },
+        {
+          "type": "birth",
+          "value": "born 11 Mar 1874 in Písek (date from his daughter's baptism), son of Josef Dobřický, cottager, and Marianna Nejezchlebová",
+          "date": "1874-03-11",
+          "place": "Moravský Písek",
+          "source_id": "S0137",
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Marie Kolářová (date from his daughter's baptism; not in the Moravský Písek book)",
+          "date": "1902-09-09",
+          "source_id": "S0137",
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        },
+        {
+          "type": "family",
+          "value": "probably the 'Josef Dobřický, innkeeper' who was godfather to Štěpánka Šingrová",
+          "date": "1908-01-01",
+          "place": "Moravský Písek",
+          "source_id": "S0127",
+          "evidence": "Štěpánka Šingrová birth 25 Dec 1907, Moravský Písek no. 293 (book 5671, p. 326, scan 328)"
+        },
+        {
+          "type": "death",
+          "value": "called 'the late Josef Dobřický, innkeeper' at his daughter's wedding",
+          "date": "before 1926-11-09",
+          "source_id": "S0133",
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
         }
       ]
     },
@@ -2002,7 +3384,31 @@
       "married_surname": "Dobřická",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 6 Sep 1879 (date from her daughter's baptism), daughter of Florián Kolář, smallholder from Vážany, and Terezie Hrobařová? of Polešovice",
+          "date": "1879-09-06",
+          "place": "Vážany",
+          "source_id": "S0137",
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Josef Dobřický",
+          "date": "1902-09-09",
+          "source_id": "S0137",
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        },
+        {
+          "type": "family",
+          "value": "named as the bride's mother at her daughter's wedding",
+          "date": "1926-11-09",
+          "source_id": "S0133",
+          "evidence": "Marriage Jan Formánek × Marie Dobřická, 9 Nov 1926, Velehrad for Moravský Písek (book 5676, p. 112)"
+        }
+      ]
     },
     {
       "id": "P0260",
@@ -2028,7 +3434,15 @@
           "value": "worked as podsedník (small farmer), Stupava",
           "date": "1903",
           "source_id": "S0135",
-          "evidence": "Birth 1903: Jan Antonín Formánek"
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
+        },
+        {
+          "type": "family",
+          "value": "named as the father of František Formánek, small farmer from Stupava",
+          "date": "1903-05-14",
+          "place": "Stupava",
+          "source_id": "S0135",
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
         }
       ]
     },
@@ -2040,7 +3454,7 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0304",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -2049,7 +3463,16 @@
       "married_surname": "Formánková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Karel Kaláb, smallholder from 'Otaslavice' (reading uncertain)",
+          "date": "1903-05-14",
+          "source_id": "S0135",
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
+        }
+      ]
     },
     {
       "id": "P0262",
@@ -2087,7 +3510,7 @@
       "birth_place": "Veselí nad Moravou",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0305",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -2096,7 +3519,17 @@
       "married_surname": "Šilnicová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Antonín Angr, cottager in Veselí",
+          "date": "1903-05-14",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0135",
+          "evidence": "Jan Antonín Formánek birth 14 May 1903, Bzenec no. 373 (book 5152, vol. VI p. 548, scan 276)"
+        }
+      ]
     },
     {
       "id": "P0264",
@@ -2106,11 +3539,11 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0288",
+      "mother": "P0289",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Cottager (domkař) in Písek; father of the innkeeper Josef (1874) (S0137).",
+      "notes": "Cottager (domkař) in Písek; father of the innkeeper Josef (1874) (S0137).\n\nMarried Marianna Nejezchlebová 9 Oct 1867 (S0154), aged 25 (b. c. 1842), cottager at no. 187. Son of Jiří Dobřický, cottager in Písek, and Kateřina Blažková. His brother František (b. c. 1840) married Marianna Tihlaříková, sister of Josef Tihlařík, in 1869 (S0155) — so the Dobřický and Tihlařík families were connected by marriage.",
       "birth_surname": "Dobřický",
       "married_surname": "",
       "display_name": "",
@@ -2123,6 +3556,14 @@
           "date": "1874",
           "source_id": "S0137",
           "evidence": "Birth 1904: Marie Dobřická (innkeeper's daughter, pub no. 90)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Marianna Nejezchlebová (23¾) of no. 17; groom cottager at no. 187, 25 (b. c. 1842), son of Jiří Dobřický, cottager, and Kateřina Blažková",
+          "date": "1867-10-09",
+          "place": "Moravský Písek no. 187",
+          "source_id": "S0154",
+          "evidence": "Marriage Josef Dobřický × Marianna Nejezchlebová, 9 Oct 1867, Moravský Písek (book 5675, p. 37)"
         }
       ]
     },
@@ -2134,16 +3575,34 @@
       "birth_place": "Moravský Písek",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0290",
+      "mother": "P0291",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "'Marianna z rodu Nejezchlebového z Písku' (S0137).",
+      "notes": "'Marianna z rodu Nejezchlebového z Písku' (S0137).\n\nDaughter of František Nejezchleba, smallholder in Písek, and Juliana née Josef Rudecký? (S0154); aged 23¾ in Oct 1867, so born c. Jan 1844. Married Josef Dobřický 9 Oct 1867.",
       "birth_surname": "Nejezchlebová",
       "married_surname": "Dobřická",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "'Marianna z rodu Nejezchlebového z Písku'",
+          "date": "1904-09-11",
+          "place": "Moravský Písek",
+          "source_id": "S0137",
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Josef Dobřický; bride 23¾ (b. c. 1844), daughter of František Nejezchleba, smallholder, and Juliana Rudecká?; her father consented and signed",
+          "date": "1867-10-09",
+          "place": "Moravský Písek no. 17",
+          "source_id": "S0154",
+          "evidence": "Marriage Josef Dobřický × Marianna Nejezchlebová, 9 Oct 1867, Moravský Písek (book 5675, p. 37)"
+        }
+      ]
     },
     {
       "id": "P0266",
@@ -2190,7 +3649,17 @@
       "married_surname": "Kolářová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "'Terezie z rodu Hrobařového z Polešovic' (surname reading uncertain)",
+          "date": "1904-09-11",
+          "place": "Polešovice",
+          "source_id": "S0137",
+          "evidence": "Marie Dobřická birth 11 Sep 1904, Moravský Písek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        }
+      ]
     },
     {
       "id": "P0268",
@@ -2216,7 +3685,30 @@
           "value": "worked as rolník (farmer), Dolní Bojanovice",
           "date": "1928",
           "source_id": "S0141",
-          "evidence": "Marriage 1928: Jiří Sládek + Františka Janečková"
+          "evidence": "Marriage Jiří Sládek × Františka Janečková, 11 May 1928, Dolní Bojanovice (book 5236, vol. V p. 239)"
+        },
+        {
+          "type": "birth",
+          "value": "born 22 Apr 1905 in Dolní Bojanovice (date from his marriage entry)",
+          "date": "1905-04-22",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0141",
+          "evidence": "Marriage Jiří Sládek × Františka Janečková, 11 May 1928, Dolní Bojanovice (book 5236, vol. V p. 239)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Františka Janečková (20, a minor); groom farmer, reservist of the 2nd cavalry regiment; his mother already dead; witnesses František Lekavý and Pavel Sládek",
+          "date": "1928-05-11",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0141",
+          "evidence": "Marriage Jiří Sládek × Františka Janečková, 11 May 1928, Dolní Bojanovice (book 5236, vol. V p. 239)"
+        },
+        {
+          "type": "family",
+          "value": "probably the father of Josef Sládek, born 25 Nov 1928",
+          "date": "1928-11-25",
+          "source_id": "S0125",
+          "evidence": "Family grave 'Rodina Sládkova', Moravský Písek (photo from the family)"
         }
       ]
     },
@@ -2228,8 +3720,8 @@
       "birth_place": "Prušánky",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0292",
+      "mother": "P0293",
       "confidence": "probable",
       "provenance": "primary",
       "notes": "Born 11 Mar 1908 in Prušánky, day-labourer (domkařka?) in Dolní Bojanovice in 1928; daughter of the late Jan Janeček, chalupník in Prušánky, and Julie Králová (living). Under age at marriage (consent of guardian Juliána Janečková, court Hodonín 1928) (S0141). Probable mother of Josef Sládek (1928).",
@@ -2237,7 +3729,25 @@
       "married_surname": "Sládková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 11 Mar 1908 in Prušánky, daughter of the late Jan Janeček, chalupník, and Julie Králová",
+          "date": "1908-03-11",
+          "place": "Prušánky",
+          "source_id": "S0141",
+          "evidence": "Marriage Jiří Sládek × Františka Janečková, 11 May 1928, Dolní Bojanovice (book 5236, vol. V p. 239)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Jiří Sládek with the consent of her guardian Juliána Janečková (Hodonín court); banns also in Prušánky",
+          "date": "1928-05-11",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0141",
+          "evidence": "Marriage Jiří Sládek × Františka Janečková, 11 May 1928, Dolní Bojanovice (book 5236, vol. V p. 239)"
+        }
+      ]
     },
     {
       "id": "P0270",
@@ -2263,7 +3773,62 @@
           "value": "worked as podsedník (small farmer), Dolní Bojanovice",
           "date": "1923",
           "source_id": "S0140",
-          "evidence": "Marriage 1923: František Sládek + Kristina Herková"
+          "evidence": "Marriage František Sládek × Kristina Herková, 14 May 1923, Dolní Bojanovice (book 5236, vol. V p. 140)"
+        },
+        {
+          "type": "birth",
+          "value": "born 13 Sep, baptised 14 Sep 1871 at no. 146, son of František Sládek, small farmer, and Lucie Hubáčková; priest František Páral",
+          "date": "1871-09-13",
+          "place": "Dolní Bojanovice no. 146",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Kateřina Šupová (date from their son's baptism; probably in Mutěnice)",
+          "date": "1898-11-15",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
+        },
+        {
+          "type": "family",
+          "value": "father of František (b. 24 Oct 1899)",
+          "date": "1899-10-24",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
+        },
+        {
+          "type": "family",
+          "value": "father of Petr (b. 14 Jun 1901), who married Ludmila Balusová",
+          "date": "1925-01-20",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0142",
+          "evidence": "Marriage Petr Sládek × Ludmila Balusová, 20 Jan 1925, Dolní Bojanovice (book 5236, vol. V p. 171)"
+        },
+        {
+          "type": "family",
+          "value": "father of Jiří (b. 22 Apr 1905), who married Františka Janečková",
+          "date": "1928-05-11",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0141",
+          "evidence": "Marriage Jiří Sládek × Františka Janečková, 11 May 1928, Dolní Bojanovice (book 5236, vol. V p. 239)"
+        },
+        {
+          "type": "marriage",
+          "value": "second marriage in Mutěnice to Anna, née Havlíková (margin note in his baptism)",
+          "date": "1924",
+          "place": "Mutěnice",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        },
+        {
+          "type": "death",
+          "value": "died in Hodonín (margin note in his baptism)",
+          "date": "1955-12-24",
+          "place": "Hodonín",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
         }
       ]
     },
@@ -2284,7 +3849,31 @@
       "married_surname": "Sládková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 24 Jul 1876 (date from her son's baptism), daughter of Martin Šupa, quarter-laner in Mutěnice, and Františka Amentová?",
+          "date": "1876-07-24",
+          "place": "Mutěnice",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
+        },
+        {
+          "type": "marriage",
+          "value": "married František Sládek",
+          "date": "1898-11-15",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
+        },
+        {
+          "type": "death",
+          "value": "already dead at her son Petr's wedding",
+          "date": "before 1925-01-20",
+          "source_id": "S0142",
+          "evidence": "Marriage Petr Sládek × Ludmila Balusová, 20 Jan 1925, Dolní Bojanovice (book 5236, vol. V p. 171)"
+        }
+      ]
     },
     {
       "id": "P0272",
@@ -2303,7 +3892,25 @@
       "married_surname": "",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 24 Oct 1899 in Dolní Bojanovice; godparents František Lekavý, cottager, and Kristýna Lekavá",
+          "date": "1899-10-24",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Kristina Herková (b. 16 Sep 1901), daughter of Josef Herka, farmer; groom farmer, reservist of the 13th infantry regiment; both his parents living",
+          "date": "1923-05-14",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0140",
+          "evidence": "Marriage František Sládek × Kristina Herková, 14 May 1923, Dolní Bojanovice (book 5236, vol. V p. 140)"
+        }
+      ]
     },
     {
       "id": "P0273",
@@ -2322,7 +3929,25 @@
       "married_surname": "",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 14 Jun 1901 (date from his marriage entry)",
+          "date": "1901-06-14",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0142",
+          "evidence": "Marriage Petr Sládek × Ludmila Balusová, 20 Jan 1925, Dolní Bojanovice (book 5236, vol. V p. 171)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Ludmila Balusová (b. 26 May 1899), daughter of Jan Balus, cottager; groom labourer, his mother dead",
+          "date": "1925-01-20",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0142",
+          "evidence": "Marriage Petr Sládek × Ludmila Balusová, 20 Jan 1925, Dolní Bojanovice (book 5236, vol. V p. 171)"
+        }
+      ]
     },
     {
       "id": "P0274",
@@ -2348,7 +3973,22 @@
           "value": "worked as podsedník (small farmer), Dolní Bojanovice",
           "date": "1871",
           "source_id": "S0145",
-          "evidence": "Birth 1871: František Sládek (Dolní Bojanovice)"
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        },
+        {
+          "type": "family",
+          "value": "father of František, born at no. 146; son of Martin Sládek and Veronika Růžičková",
+          "date": "1871-09-13",
+          "place": "Dolní Bojanovice no. 146",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        },
+        {
+          "type": "family",
+          "value": "named as the grandfather of František Sládek (1899)",
+          "date": "1899-10-24",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
         }
       ]
     },
@@ -2369,7 +4009,24 @@
       "married_surname": "Sládková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Pavel Hubáček, quarter-laner in Dolní Bojanovice, and Mariana Hubená",
+          "date": "1871-09-13",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        },
+        {
+          "type": "family",
+          "value": "named as the grandmother of František Sládek (1899)",
+          "date": "1899-10-24",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
+        }
+      ]
     },
     {
       "id": "P0276",
@@ -2416,7 +4073,16 @@
       "married_surname": "Šupová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "maiden name read as 'Amentová' (uncertain)",
+          "date": "1899-10-24",
+          "source_id": "S0143",
+          "evidence": "František Sládek birth 24 Oct 1899, Dolní Bojanovice (book 5225, vol. IV p. 118, entry 70)"
+        }
+      ]
     },
     {
       "id": "P0278",
@@ -2463,7 +4129,17 @@
       "married_surname": "Svobodová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "'Marianna rozená Petrášová z Morkůvek'",
+          "date": "1906-10-09",
+          "place": "Morkůvky",
+          "source_id": "S0144",
+          "evidence": "Josef Jan Svoboda birth 9 Oct 1906, Morkůvky no. 154 (Klobouky Helvetic births, book 3709, p. 99)"
+        }
+      ]
     },
     {
       "id": "P0280",
@@ -2510,7 +4186,17 @@
       "married_surname": "Ravasová",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "'Kateřina rodem Petrášová z Morkůvek'",
+          "date": "1906-10-09",
+          "place": "Morkůvky",
+          "source_id": "S0144",
+          "evidence": "Josef Jan Svoboda birth 9 Oct 1906, Morkůvky no. 154 (Klobouky Helvetic births, book 3709, p. 99)"
+        }
+      ]
     },
     {
       "id": "P0282",
@@ -2536,14 +4222,37 @@
           "value": "lived at Dolní Bojanovice no. 146",
           "date": "1833",
           "source_id": "S0146",
-          "evidence": "Marriage 1833: Martin Sládek + Veronika Růžičková"
+          "evidence": "Marriage Martin Sládek × Veronika Růžičková, 27 Nov 1833, Dolní Bojanovice no. 146 (book 5233, fol. 85)"
         },
         {
           "type": "occupation",
           "value": "worked as podsedník, Dolní Bojanovice",
           "date": "1871",
           "source_id": "S0145",
-          "evidence": "Birth 1871: František Sládek (Dolní Bojanovice)"
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        },
+        {
+          "type": "birth",
+          "value": "born and baptised 31 Oct 1803 at no. 146, son of Franz Sládek, small farmer, and Marina Jordánová; godfather Georg Ludwig?, half-laner",
+          "date": "1803-10-31",
+          "place": "Dolní Bojanovice no. 146",
+          "source_id": "S0147",
+          "evidence": "Martin Sládek birth 31 Oct 1803, Dolní Bojanovice no. 146 (annual copy, opis 12, fol. 141)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Veronika Růžičková (24); groom 30, single, small farmer at no. 146, his father already dead",
+          "date": "1833-11-27",
+          "place": "Dolní Bojanovice no. 146",
+          "source_id": "S0146",
+          "evidence": "Marriage Martin Sládek × Veronika Růžičková, 27 Nov 1833, Dolní Bojanovice no. 146 (book 5233, fol. 85)"
+        },
+        {
+          "type": "family",
+          "value": "named as the grandfather of František Sládek (1871), born in the same house no. 146",
+          "date": "1871-09-13",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
         }
       ]
     },
@@ -2555,8 +4264,8 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0306",
+      "mother": "P0307",
       "confidence": "confirmed",
       "provenance": "primary",
       "notes": "Veronika, daughter of the late Josef Růžička, podsedník in Dolní Bojanovice; aged 24 at her marriage to Martin Sládek on 27 Nov 1833 (S0146). The 1871 baptism (S0145) was first misread as 'Vráčera'; the marriage entry and index ('Sladek Martin und Veronika Růžička', S0146) settle it as Růžičková.",
@@ -2564,7 +4273,24 @@
       "married_surname": "Sládková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "marriage",
+          "value": "married Martin Sládek, aged 24 (b. c. 1809), single; daughter of the late Josef Růžička, small farmer, and Klara? (maiden name hard to read, possibly Bílek)",
+          "date": "1833-11-27",
+          "place": "Dolní Bojanovice no. 146",
+          "source_id": "S0146",
+          "evidence": "Marriage Martin Sládek × Veronika Růžičková, 27 Nov 1833, Dolní Bojanovice no. 146 (book 5233, fol. 85)"
+        },
+        {
+          "type": "family",
+          "value": "named as the grandmother of František Sládek (1871) (first misread as 'Vráčera')",
+          "date": "1871-09-13",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        }
+      ]
     },
     {
       "id": "P0284",
@@ -2590,7 +4316,15 @@
           "value": "worked as čtvrtláník (quarter-laner), Dolní Bojanovice",
           "date": "1871",
           "source_id": "S0145",
-          "evidence": "Birth 1871: František Sládek (Dolní Bojanovice)"
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        },
+        {
+          "type": "family",
+          "value": "named as the maternal grandfather of František Sládek (1871)",
+          "date": "1871-09-13",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
         }
       ]
     },
@@ -2602,7 +4336,7 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0308",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -2611,7 +4345,17 @@
       "married_surname": "Hubáčková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Matouš Huben",
+          "date": "1871-09-13",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0145",
+          "evidence": "František Sládek birth 13 Sep 1871, Dolní Bojanovice no. 146 (book 5224, scan 154)"
+        }
+      ]
     },
     {
       "id": "P0286",
@@ -2637,14 +4381,29 @@
           "value": "worked as podsedník, Dolní Bojanovice",
           "date": "1803",
           "source_id": "S0147",
-          "evidence": "Birth 1803: Martin Sládek (Dolní Bojanovice, annual copy)"
+          "evidence": "Martin Sládek birth 31 Oct 1803, Dolní Bojanovice no. 146 (annual copy, opis 12, fol. 141)"
         },
         {
           "type": "residence",
           "value": "lived at Dolní Bojanovice no. 146",
           "date": "1803",
           "source_id": "S0147",
-          "evidence": "Birth 1803: Martin Sládek (Dolní Bojanovice, annual copy)"
+          "evidence": "Martin Sládek birth 31 Oct 1803, Dolní Bojanovice no. 146 (annual copy, opis 12, fol. 141)"
+        },
+        {
+          "type": "family",
+          "value": "father of Martin, born at no. 146 (surname written like 'Hladek' in the copy)",
+          "date": "1803-10-31",
+          "place": "Dolní Bojanovice no. 146",
+          "source_id": "S0147",
+          "evidence": "Martin Sládek birth 31 Oct 1803, Dolní Bojanovice no. 146 (annual copy, opis 12, fol. 141)"
+        },
+        {
+          "type": "death",
+          "value": "already dead at his son Martin's wedding",
+          "date": "before 1833-11-27",
+          "source_id": "S0146",
+          "evidence": "Marriage Martin Sládek × Veronika Růžičková, 27 Nov 1833, Dolní Bojanovice no. 146 (book 5233, fol. 85)"
         }
       ]
     },
@@ -2665,7 +4424,955 @@
       "married_surname": "Sládková",
       "display_name": "",
       "review_status": "",
-      "aliases": []
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Martin, 'Marina gebohrene Jordan'",
+          "date": "1803-10-31",
+          "place": "Dolní Bojanovice no. 146",
+          "source_id": "S0147",
+          "evidence": "Martin Sládek birth 31 Oct 1803, Dolní Bojanovice no. 146 (annual copy, opis 12, fol. 141)"
+        },
+        {
+          "type": "family",
+          "value": "named as the groom's mother, 'Marina geb. Jordan'",
+          "date": "1833-11-27",
+          "source_id": "S0146",
+          "evidence": "Marriage Martin Sládek × Veronika Růžičková, 27 Nov 1833, Dolní Bojanovice no. 146 (book 5233, fol. 85)"
+        }
+      ]
+    },
+    {
+      "id": "P0288",
+      "name": "Jiří",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0316",
+      "mother": "P0317",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Jiří Dobřický, cottager in Písek; father of Josef (b. c. 1842, m. 1867) and František (b. c. 1840, m. 1869) (S0154, S0155).\n\nMarried Katharina Blažková 6 Feb 1839 (S0157): journeyman carpenter, 28 (b. c. 1811), from the suburb of Uherský Ostroh; son of the late Franz Dobřický, Viertler there, and Elisabeth née Wenzl Slowaczek. The Dobřický family came to Písek from Ostroh.",
+      "birth_surname": "Dobřický",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "cottager (domkář) in Písek; father of the groom Josef",
+          "date": "1867-10-09",
+          "place": "Moravský Písek",
+          "source_id": "S0154",
+          "evidence": "Marriage Josef Dobřický × Marianna Nejezchlebová, 9 Oct 1867, Moravský Písek (book 5675, p. 37)"
+        },
+        {
+          "type": "family",
+          "value": "father of František Dobřický, who married Marianna Tihlaříková",
+          "date": "1869-06-09",
+          "place": "Moravský Písek",
+          "source_id": "S0155",
+          "evidence": "Marriages Tihlařík × Janoušková and Dobřický × Tihlaříková, 9 Jun 1869, Moravský Písek (book 5675, p. 53)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Katharina Blažková (21) at no. 94; groom journeyman carpenter from the Ostroh suburb, 28 (b. c. 1811), son of the late Franz Dobřický, smallholder there, and Elisabeth Slováčková?",
+          "date": "1839-02-06",
+          "place": "Moravský Písek no. 94",
+          "source_id": "S0157",
+          "evidence": "Marriage Georg Dobřický × Katharina Blažková, 6 Feb 1839, Moravský Písek no. 94 (book 5674, fol. 44)"
+        }
+      ]
+    },
+    {
+      "id": "P0289",
+      "name": "Kateřina",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0309",
+      "mother": "P0318",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "'Kateřina née Karel Blažek, cottager in Písek' (S0154, S0155).\n\nMarried Georg Dobřický 6 Feb 1839 (S0157), aged 21 (b. c. 1818); daughter of the late Karl Blažek, cottager, and Theresia née Johann Hawlik?; guardian Thomas Blažek.",
+      "birth_surname": "Blažková",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Karel Blažek, cottager in Písek",
+          "date": "1867-10-09",
+          "place": "Moravský Písek",
+          "source_id": "S0154",
+          "evidence": "Marriage Josef Dobřický × Marianna Nejezchlebová, 9 Oct 1867, Moravský Písek (book 5675, p. 37)"
+        },
+        {
+          "type": "marriage",
+          "value": "married Georg (Jiří) Dobřický; bride 21 (b. c. 1818), her father dead, her guardian Thomas Blažek consented; mother Theresia née Johann Hawlik?",
+          "date": "1839-02-06",
+          "place": "Moravský Písek no. 94",
+          "source_id": "S0157",
+          "evidence": "Marriage Georg Dobřický × Katharina Blažková, 6 Feb 1839, Moravský Písek no. 94 (book 5674, fol. 44)"
+        }
+      ]
+    },
+    {
+      "id": "P0290",
+      "name": "František",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "František Nejezchleba, smallholder (čtvrtník) in Písek; consented to and signed his daughter Marianna's marriage in 1867 (S0154).",
+      "birth_surname": "Nejezchleba",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "bride's father; consented and signed 'Franz Nejezchleba, otec nevěsty'",
+          "date": "1867-10-09",
+          "place": "Moravský Písek",
+          "source_id": "S0154",
+          "evidence": "Marriage Josef Dobřický × Marianna Nejezchlebová, 9 Oct 1867, Moravský Písek (book 5675, p. 37)"
+        }
+      ]
+    },
+    {
+      "id": "P0291",
+      "name": "Juliana",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0310",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "'Juliana née Josef Rudecký?, cottager in Písek' (S0154); surname reading uncertain.",
+      "birth_surname": "Rudecká",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "origin",
+          "value": "daughter of Josef Rudecký?, cottager in Písek (reading uncertain)",
+          "date": "1867-10-09",
+          "place": "Moravský Písek",
+          "source_id": "S0154",
+          "evidence": "Marriage Josef Dobřický × Marianna Nejezchlebová, 9 Oct 1867, Moravský Písek (book 5675, p. 37)"
+        }
+      ]
+    },
+    {
+      "id": "P0292",
+      "name": "Jan",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "chalupník in Prušánky; dead by 1928 (S0141).",
+      "birth_surname": "Janeček",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Františka Janečková",
+          "date": "1928-05-11",
+          "place": "Prušánky",
+          "source_id": "S0141",
+          "evidence": "Marriage 1928: Jiří Sládek + Františka Janečková"
+        }
+      ]
+    },
+    {
+      "id": "P0293",
+      "name": "Julie",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "living in 1928; daughter of Jan Král (S0141).",
+      "birth_surname": "Králová",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Františka Janečková",
+          "date": "1928-05-11",
+          "place": "Prušánky",
+          "source_id": "S0141",
+          "evidence": "Marriage 1928: Jiří Sládek + Františka Janečková"
+        }
+      ]
+    },
+    {
+      "id": "P0294",
+      "name": "Jan",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "smallholder (Viertler) in Polešovice; read 'Běhavka?' in 1847 (S0117).",
+      "birth_surname": "Běhavka",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Rozina Běhavková",
+          "date": "1847-08-29",
+          "place": "Polešovice",
+          "source_id": "S0117",
+          "evidence": "Birth 1847: Marianna Blatecká"
+        }
+      ]
+    },
+    {
+      "id": "P0295",
+      "name": "Anna",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "maiden name read 'Ozánová?' (uncertain) (S0117).",
+      "birth_surname": "Ozánová",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Rozina Běhavková",
+          "date": "1847-08-29",
+          "place": "Polešovice",
+          "source_id": "S0117",
+          "evidence": "Birth 1847: Marianna Blatecká"
+        }
+      ]
+    },
+    {
+      "id": "P0296",
+      "name": "Matouš",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "cottager in Písek (S0108).",
+      "birth_surname": "Pešík",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Alžběta Pešíková",
+          "date": "1876-04-23",
+          "place": "Moravský Písek",
+          "source_id": "S0108",
+          "evidence": "Birth 1876: Kateřina Kmínková"
+        },
+        {
+          "type": "family",
+          "value": "named as the bride's father, cottager in Písek (alive in 1836)",
+          "date": "1836-11-17",
+          "place": "Moravský Písek",
+          "source_id": "S0156",
+          "evidence": "Marriage Cyrill Kmínek × Elisabeth Pešíková, 17 Nov 1836, Moravský Písek no. 97 (book 5674, fol. 41)"
+        }
+      ]
+    },
+    {
+      "id": "P0297",
+      "name": "Filip",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "podsedník (small farmer) in Uherský Ostroh (S0151).",
+      "birth_surname": "Kolařík",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Marianna Kolaříková",
+          "date": "1867-01-08",
+          "place": "Uherský Ostroh",
+          "source_id": "S0151",
+          "evidence": "Marriage 1867: František Kmínek + Kateřina Doležalová"
+        }
+      ]
+    },
+    {
+      "id": "P0298",
+      "name": "Vavřinec",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "smallholder (čtvrtník) in Písek; father of Františka (read 'Vavřinec' in 1869 and 1872) (S0155).",
+      "birth_surname": "Doležal",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Františka Doležalová",
+          "date": "1869-06-09",
+          "place": "Moravský Písek",
+          "source_id": "S0155",
+          "evidence": "Marriage 1869: Josef Tihlařík + Josefa Janoušková; same day František Dobřický + Marianna Tihlaříková"
+        }
+      ]
+    },
+    {
+      "id": "P0299",
+      "name": "Martin",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "podsedník in Těmice; surname read 'Zeník?' (1872) / 'Zesík?' (1869) (S0107).",
+      "birth_surname": "Zeník",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Kateřina Zeníková",
+          "date": "1872-05-05",
+          "place": "Těmice",
+          "source_id": "S0107",
+          "evidence": "Birth 1872: Jan Tihlařík"
+        }
+      ]
+    },
+    {
+      "id": "P0300",
+      "name": "Josef",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "podsedník from Veselí (S0115).",
+      "birth_surname": "Grabec",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Kateřina Grabcová",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0115",
+          "evidence": "Birth 1876: Kateřina Tomečková"
+        }
+      ]
+    },
+    {
+      "id": "P0301",
+      "name": "(first name unknown)",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "podsedník from Veselí; first name not given in the record (S0115).",
+      "birth_surname": "Homínek",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Alžběta Homínková",
+          "date": "1876-04-29",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0115",
+          "evidence": "Birth 1876: Kateřina Tomečková"
+        }
+      ]
+    },
+    {
+      "id": "P0302",
+      "name": "Leopold",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "cottager from Popice (S0131).",
+      "birth_surname": "Odehnal",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Eleonora Odehnalová",
+          "date": "1880-09-24",
+          "place": "Popice",
+          "source_id": "S0131",
+          "evidence": "Birth 1880: František Singer (Šingr)"
+        }
+      ]
+    },
+    {
+      "id": "P0303",
+      "name": "Šimon",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "cottager from Dzbánovice? (place hard to read) (S0131).",
+      "birth_surname": "Zámek",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Barbora Zámková",
+          "date": "1880-09-24",
+          "place": "Dzbánovice?",
+          "source_id": "S0131",
+          "evidence": "Birth 1880: František Singer (Šingr)"
+        }
+      ]
+    },
+    {
+      "id": "P0304",
+      "name": "Karel",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "smallholder (čtvrtník) from 'Otaslavice' (reading uncertain) (S0135).",
+      "birth_surname": "Kaláb",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Františka Kalábová",
+          "date": "1903-05-14",
+          "place": "Otaslavice?",
+          "source_id": "S0135",
+          "evidence": "Birth 1903: Jan Antonín Formánek"
+        }
+      ]
+    },
+    {
+      "id": "P0305",
+      "name": "Antonín",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "cottager in Veselí (S0135).",
+      "birth_surname": "Angr",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Františka Angrová",
+          "date": "1903-05-14",
+          "place": "Veselí nad Moravou",
+          "source_id": "S0135",
+          "evidence": "Birth 1903: Jan Antonín Formánek"
+        }
+      ]
+    },
+    {
+      "id": "P0306",
+      "name": "Josef",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "podsedník in Dolní Bojanovice; dead by 27 Nov 1833 (S0146).",
+      "birth_surname": "Růžička",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Veronika Růžičková",
+          "date": "1833-11-27",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0146",
+          "evidence": "Marriage 1833: Martin Sládek + Veronika Růžičková"
+        }
+      ]
+    },
+    {
+      "id": "P0307",
+      "name": "Klara",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "maiden name hard to read, possibly 'Bílek' (S0146).",
+      "birth_surname": "Bílková",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Veronika Růžičková",
+          "date": "1833-11-27",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0146",
+          "evidence": "Marriage 1833: Martin Sládek + Veronika Růžičková"
+        }
+      ]
+    },
+    {
+      "id": "P0308",
+      "name": "Matouš",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "named as father of Mariana Hubená (S0145).",
+      "birth_surname": "Huben",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Mariana Hubená",
+          "date": "1871-09-13",
+          "place": "Dolní Bojanovice",
+          "source_id": "S0145",
+          "evidence": "Birth 1871: František Sládek (Dolní Bojanovice)"
+        }
+      ]
+    },
+    {
+      "id": "P0309",
+      "name": "Karel",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "cottager in Písek (S0154).",
+      "birth_surname": "Blažek",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Kateřina Blažková",
+          "date": "1867-10-09",
+          "place": "Moravský Písek",
+          "source_id": "S0154",
+          "evidence": "Marriage 1867: Josef Dobřický + Marianna Nejezchlebová"
+        }
+      ]
+    },
+    {
+      "id": "P0310",
+      "name": "Josef",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "cottager in Písek; surname reading uncertain (S0154).",
+      "birth_surname": "Rudecký",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Juliana Rudecká",
+          "date": "1867-10-09",
+          "place": "Moravský Písek",
+          "source_id": "S0154",
+          "evidence": "Marriage 1867: Josef Dobřický + Marianna Nejezchlebová"
+        }
+      ]
+    },
+    {
+      "id": "P0311",
+      "name": "Matthias",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "spelling uncertain (Nygrschláb? / Ungr…) (S0121).",
+      "birth_surname": "Nygrschláb",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Kateřina Nygrschláb",
+          "date": "1831-02-02",
+          "place": "Moravský Písek",
+          "source_id": "S0121",
+          "evidence": "Marriage 1831: Jan Lovecký + Marianna Žádníková"
+        }
+      ]
+    },
+    {
+      "id": "P0312",
+      "name": "Johann",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "dead by 1805; surname reading uncertain (Potrzywacz? / Potmiwacz?) (S0122).",
+      "birth_surname": "Potrzywacz",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Mechtildis Potrzywaczová",
+          "date": "1805-11-23",
+          "place": "",
+          "source_id": "S0122",
+          "evidence": "Birth 1805: Jan (Johann) Lovecký"
+        }
+      ]
+    },
+    {
+      "id": "P0313",
+      "name": "Georg (Jiří)",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Cottager in Písek; dead by Nov 1836 (S0156).",
+      "birth_surname": "Kmínek",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Cyrill Kmínek; already dead in 1836",
+          "date": "1836-11-17",
+          "place": "Moravský Písek",
+          "source_id": "S0156",
+          "evidence": "Marriage Cyrill Kmínek × Elisabeth Pešíková, 17 Nov 1836, Moravský Písek no. 97 (book 5674, fol. 41)"
+        }
+      ]
+    },
+    {
+      "id": "P0314",
+      "name": "Marianna",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "'Marianna née Jakob Kowarž?, Viertler in Písek' (S0156); surname reading uncertain.",
+      "birth_surname": "Kowaržová",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Cyrill Kmínek",
+          "date": "1836-11-17",
+          "place": "Moravský Písek",
+          "source_id": "S0156",
+          "evidence": "Marriage Cyrill Kmínek × Elisabeth Pešíková, 17 Nov 1836, Moravský Písek no. 97 (book 5674, fol. 41)"
+        }
+      ]
+    },
+    {
+      "id": "P0315",
+      "name": "Marianna",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "'Marianna née Georg Žil…?' (S0156); surname hard to read.",
+      "birth_surname": "Žilová",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Elisabeth Pešíková",
+          "date": "1836-11-17",
+          "place": "Moravský Písek",
+          "source_id": "S0156",
+          "evidence": "Marriage Cyrill Kmínek × Elisabeth Pešíková, 17 Nov 1836, Moravský Písek no. 97 (book 5674, fol. 41)"
+        }
+      ]
+    },
+    {
+      "id": "P0316",
+      "name": "Franz (František)",
+      "sex": "M",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Viertler (smallholder) in the suburb of Uherský Ostroh; dead by Feb 1839 (S0157).",
+      "birth_surname": "Dobřický",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "father of Georg Dobřický; already dead in 1839",
+          "date": "1839-02-06",
+          "place": "Moravský Písek",
+          "source_id": "S0157",
+          "evidence": "Marriage Georg Dobřický × Katharina Blažková, 6 Feb 1839, Moravský Písek no. 94 (book 5674, fol. 44)"
+        }
+      ]
+    },
+    {
+      "id": "P0317",
+      "name": "Elisabeth (Alžběta)",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "'Elisabeth née Wenzl Slowaczek' (of Hluk?) (S0157).",
+      "birth_surname": "Slováčková",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Georg Dobřický",
+          "date": "1839-02-06",
+          "place": "Moravský Písek",
+          "source_id": "S0157",
+          "evidence": "Marriage Georg Dobřický × Katharina Blažková, 6 Feb 1839, Moravský Písek no. 94 (book 5674, fol. 44)"
+        }
+      ]
+    },
+    {
+      "id": "P0318",
+      "name": "Theresia (Terezie)",
+      "sex": "F",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Widow of Karl Blažek; 'née Johann Hawlik?' (S0157).",
+      "birth_surname": "Havlíková",
+      "married_surname": "",
+      "display_name": "",
+      "review_status": "",
+      "aliases": [],
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Katharina Blažková; widow in 1839",
+          "date": "1839-02-06",
+          "place": "Moravský Písek",
+          "source_id": "S0157",
+          "evidence": "Marriage Georg Dobřický × Katharina Blažková, 6 Feb 1839, Moravský Písek no. 94 (book 5674, fol. 44)"
+        }
+      ]
     }
   ],
   "events": [
@@ -2771,7 +5478,7 @@
     {
       "id": "E1867-marriage-kminek-dolezalova",
       "event_type": "Marriage",
-      "date": "1867",
+      "date": "1867-01-08",
       "place": "Moravský Písek",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -2780,15 +5487,16 @@
       "bride_id": "P0210",
       "source_ids": [
         "S0108",
-        "S0110"
+        "S0110",
+        "S0151"
       ],
-      "notes": "S0110 seems to give 8 Jan 1867; reading uncertain."
+      "notes": "Found 2026-11-20 (S0151): groom 26, cottager at no. 97; bride 25, of no. 65; witnesses Fabián Lyžec? and Martin Kmínek."
     },
     {
       "id": "Eundated-marriage-josef-tihlarik-janouskova",
       "event_type": "Marriage",
-      "date": "",
-      "place": "",
+      "date": "1869-06-09",
+      "place": "Moravský Písek",
       "confidence": "confirmed",
       "provenance": "primary",
       "person_id": "",
@@ -2796,9 +5504,10 @@
       "bride_id": "P0212",
       "source_ids": [
         "S0107",
-        "S0104"
+        "S0104",
+        "S0155"
       ],
-      "notes": ""
+      "notes": "Found 2026-11-20 via the index (S0155): groom 33, smallholder at no. 27; bride 23, of no. 46. Same day his sister Marianna married František Dobřický."
     },
     {
       "id": "Eundated-marriage-tomecek-trachtulcova",
@@ -2854,21 +5563,6 @@
       "notes": ""
     },
     {
-      "id": "Eundated-marriage-cyril-kminek-pesikova",
-      "event_type": "Marriage",
-      "date": "",
-      "place": "",
-      "confidence": "confirmed",
-      "provenance": "primary",
-      "person_id": "",
-      "groom_id": "P0219",
-      "bride_id": "P0220",
-      "source_ids": [
-        "S0108"
-      ],
-      "notes": ""
-    },
-    {
       "id": "Eundated-marriage-dolezal-kolarikova",
       "event_type": "Marriage",
       "date": "",
@@ -2889,13 +5583,14 @@
       "event_type": "Marriage",
       "date": "",
       "place": "",
-      "confidence": "probable",
+      "confidence": "confirmed",
       "provenance": "primary",
       "person_id": "",
       "groom_id": "P0223",
       "bride_id": "P0224",
       "source_ids": [
-        "S0107"
+        "S0107",
+        "S0155"
       ],
       "notes": ""
     },
@@ -3313,7 +6008,7 @@
       "event_type": "ResearchTask",
       "date": "1790-1810",
       "place": "Moravský Písek",
-      "confidence": "open",
+      "confidence": "confirmed",
       "provenance": "primary",
       "person_id": "P0233",
       "groom_id": "",
@@ -3321,9 +6016,12 @@
       "source_ids": [
         "S0122",
         "S0123",
-        "S0124"
+        "S0124",
+        "S0148",
+        "S0149",
+        "S0150"
       ],
-      "notes": "NEXT STEPS (Martin Lovecký, father of Jan 1805):\n\n1. Baptisms of Jan's siblings in births 1784–1809 (MZA 5150; index image 71, letter L): Thomas 1804 (fol. 48–51), Marianna 1805 (fol. 51) and 1806 (fol. 55). Note house number and mother: no. 41 + Mechtildis, or no. 76 + Katharina?\n\n2. Deaths of the two Katharina Lovecká in deaths 1784–1820 (MZA 5154; index image 67 says fol. 35 and 45, but fol. 35 = image 36 did not show her). Page through 1790–1810 by year instead of trusting folio numbers.\n\n3. Martin × Mechtildis marriage is not in the Moravský Písek book; look in neighbouring parishes (Bzenec, Veselí, Uherský Ostroh, Polešovice) c. 1790–1805, and search her surname (Potrzywacz? / Potmiwacz?).\n\nKnown so far: Martin of no. 76, b. c. 1764, married 20 Jan 1790 Katharina Kobližková? (S0123) and, as widower, 1 May 1810 Josepha Andrlíková (S0124). Jan's father in 1805 lived at no. 41 (S0122)."
+      "notes": "NEXT STEPS (Martin Lovecký, father of Jan 1805):\n\n1. Baptisms of Jan's siblings in births 1784–1809 (MZA 5150; index image 71, letter L): Thomas 1804 (fol. 48–51), Marianna 1805 (fol. 51) and 1806 (fol. 55). Note house number and mother: no. 41 + Mechtildis, or no. 76 + Katharina?\n\n2. Deaths of the two Katharina Lovecká in deaths 1784–1820 (MZA 5154; index image 67 says fol. 35 and 45, but fol. 35 = image 36 did not show her). Page through 1790–1810 by year instead of trusting folio numbers.\n\n3. Martin × Mechtildis marriage is not in the Moravský Písek book; look in neighbouring parishes (Bzenec, Veselí, Uherský Ostroh, Polešovice) c. 1790–1805, and search her surname (Potrzywacz? / Potmiwacz?).\n\nKnown so far: Martin of no. 76, b. c. 1764, married 20 Jan 1790 Katharina Kobližková? (S0123) and, as widower, 1 May 1810 Josepha Andrlíková (S0124). Jan's father in 1805 lived at no. 41 (S0122).\n\nDONE 2026-11-20: step 1 — Thomas 1804 (no. 110, father Jos.?), Anna 1804 (no. 84, father Paul?), Marianna 1805 (no. 133, father Thomas) and Maria Anna 1806 (no. 87, father Franz?) are NOT Martin's children (S0148). Martin × Katharina were godparents in Feb 1805 and Feb 1807 (S0149), so Jan's father (Martin × Mechtildis, no. 41) was probably a different Martin. Still open: steps 2–3, and all baptisms at house no. 41, 1795–1809.\n\nRESOLVED 2026-11-20 (S0150): Martin × Katharina had a child at no. 84 in 1801, and Martin × Mechtildis were godparents in 1809 — two different men. Remaining: the Martin × Mechtildis marriage outside Moravský Písek."
     },
     {
       "id": "E1928-11-25-birth-josef-sladek",
@@ -3539,7 +6237,7 @@
         "S0126",
         "S0144"
       ],
-      "notes": "Probably in the Klobouky Helvetic marriages (1902–1938, MZA 10587)."
+      "notes": "NOT in Klobouky Helvetic marriages 1902–c.1906 (MZA 10587 = book 3718, scans 2–32, read 2026-11-20). Probably before 1902: next try Klobouky Helvetic marriages 1878–1902 (MZA 3630)."
     },
     {
       "id": "Eundated-marriage-singr-buriankova",
@@ -3683,7 +6381,7 @@
         "S0133",
         "S0134"
       ],
-      "notes": "NEXT STEPS (Marie Formánková 1931–1994): 1) confirm her parents — request her birth record (1931, Moravský Písek registry office) or ask family; 2) DONE: Marie Dobřická's birth found (S0137, image 258) — family pub at no. 90; 3) DONE: Jan Formánek's birth found (S0135); next: František Formánek × Antonie Šilnicová marriage c. 1895–1898 (Bzenec marriages 1883–1913, MZA 372, or Hluk), František's birth (Stupava); 4) Josef Dobřický × Marie Kolářová marriage (c. 1895–1904, Moravský Písek 1852–1907, MZA 431). 5) Formánek × Šilnicová marriage: not in Bzenec (S0138) — try Hluk c. 1895–1898. 6) Dobřický × Kolářová marriage 9 Sep 1902 — try Vážany (parish?) / Polešovice. 7) The pub at no. 90: look for its history (obecní kronika Moravský Písek, SOkA Uherské Hradiště/Hodonín; 'hostinec Dobřický'); when did it pass to Formánek/close (nationalisation c. 1948–1950?). 8) Formánek of Stupava (2026-11-15): Stupava 1864+ registers have no Formánek (S0139). Next: Osvětimany parish — births index 1827–1879 (MZA 9633, Stupava section images 62–79, German, ordered by house), marriages 1827–1863 (MZA 9630; index MZA 9634) for Jan Formánek × Františka Kalábová; František's birth c. 1855–1863 (MZA 9627)."
+      "notes": "NEXT STEPS (Marie Formánková 1931–1994): 1) confirm her parents — request her birth record (1931, Moravský Písek registry office) or ask family; 2) DONE: Marie Dobřická's birth found (S0137, image 258) — family pub at no. 90; 3) DONE: Jan Formánek's birth found (S0135); next: František Formánek × Antonie Šilnicová marriage c. 1895–1898 (Bzenec marriages 1883–1913, MZA 372, or Hluk), František's birth (Stupava); 4) Josef Dobřický × Marie Kolářová marriage (c. 1895–1904, Moravský Písek 1852–1907, MZA 431). 5) Formánek × Šilnicová marriage: not in Bzenec (S0138) — try Hluk c. 1895–1898. 6) Dobřický × Kolářová marriage 9 Sep 1902 — try Vážany (parish?) / Polešovice. 7) The pub at no. 90: look for its history (obecní kronika Moravský Písek, SOkA Uherské Hradiště/Hodonín; 'hostinec Dobřický'); when did it pass to Formánek/close (nationalisation c. 1948–1950?). 8) Formánek of Stupava (2026-11-15): Stupava 1864+ registers have no Formánek (S0139). Next: Osvětimany parish — births index 1827–1879 (MZA 9633, Stupava section images 62–79, German, ordered by house), marriages 1827–1863 (MZA 9630; index MZA 9634) for Jan Formánek × Františka Kalábová; František's birth c. 1855–1863 (MZA 9627). 9) DONE 2026-11-20: Josef Dobřický × Marianna Nejezchlebová married 9 Oct 1867 (S0154) — new generation: Jiří Dobřický × Kateřina Blažková; František Nejezchleba × Juliana Rudecká?."
     },
     {
       "id": "E1903-05-14-birth-jan-formanek",
@@ -3749,17 +6447,18 @@
     {
       "id": "Eundated-marriage-dobricky-nejezchlebova",
       "event_type": "Marriage",
-      "date": "",
-      "place": "",
+      "date": "1867-10-09",
+      "place": "Moravský Písek",
       "confidence": "confirmed",
       "provenance": "primary",
       "person_id": "",
       "groom_id": "P0264",
       "bride_id": "P0265",
       "source_ids": [
-        "S0137"
+        "S0137",
+        "S0154"
       ],
-      "notes": ""
+      "notes": "Found 2026-11-20 (S0154): groom 25, cottager at no. 187; bride 23¾, of no. 17."
     },
     {
       "id": "Eundated-marriage-kolar-hrobarova",
@@ -3961,6 +6660,156 @@
         "S0146"
       ],
       "notes": "Before 1803. Searched 2026-11-15 in Dolní Bojanovice marriages 1754–1818 (MZA 4953, book 5232, no index), entry by entry: images 37–50 = late Nov 1792 – Jan 1803, NOT found (only unrelated Martin/Franz grooms). Next: image 36 (earlier 1792, 22 marriages that year) and backwards to c. 1780. Alternatively look for the marriage in the bride's parish if Jordán was not local, or find Martin's older siblings' baptisms in the 1783–1817 births copy (MZA 10380) to narrow the date."
+    },
+    {
+      "id": "Eundated-marriage-P0290-P0291",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0290",
+      "bride_id": "P0291",
+      "source_ids": [
+        "S0154"
+      ],
+      "notes": "Named as parents in the 1867 marriage (S0154)."
+    },
+    {
+      "id": "Eundated-marriage-P0292-P0293",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0292",
+      "bride_id": "P0293",
+      "source_ids": [
+        "S0141"
+      ],
+      "notes": "Named as parents of Františka Janečková (S0141)."
+    },
+    {
+      "id": "Eundated-marriage-P0294-P0295",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0294",
+      "bride_id": "P0295",
+      "source_ids": [
+        "S0117"
+      ],
+      "notes": "Named as parents of Rozina Běhavková (S0117)."
+    },
+    {
+      "id": "Eundated-marriage-P0306-P0307",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0306",
+      "bride_id": "P0307",
+      "source_ids": [
+        "S0146"
+      ],
+      "notes": "Named as parents of Veronika Růžičková (S0146)."
+    },
+    {
+      "id": "Eundated-marriage-P0313-P0314",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0313",
+      "bride_id": "P0314",
+      "source_ids": [
+        "S0156"
+      ],
+      "notes": "Named as parents in S0156."
+    },
+    {
+      "id": "Eundated-marriage-P0296-P0315",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0296",
+      "bride_id": "P0315",
+      "source_ids": [
+        "S0156"
+      ],
+      "notes": "Named as parents in S0156."
+    },
+    {
+      "id": "Eundated-marriage-P0316-P0317",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0316",
+      "bride_id": "P0317",
+      "source_ids": [
+        "S0157"
+      ],
+      "notes": "Named as parents in S0157."
+    },
+    {
+      "id": "Eundated-marriage-P0309-P0318",
+      "event_type": "Marriage",
+      "date": "",
+      "place": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0309",
+      "bride_id": "P0318",
+      "source_ids": [
+        "S0157"
+      ],
+      "notes": "Named as parents in S0157."
+    },
+    {
+      "id": "E1836-11-17-marriage-cyrill-kminek-pesikova",
+      "event_type": "Marriage",
+      "date": "1836-11-17",
+      "place": "Moravský Písek no. 97",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0219",
+      "bride_id": "P0220",
+      "source_ids": [
+        "S0156"
+      ],
+      "notes": "Groom 37, bride 24."
+    },
+    {
+      "id": "E1839-02-06-marriage-dobricky-blazkova",
+      "event_type": "Marriage",
+      "date": "1839-02-06",
+      "place": "Moravský Písek no. 94",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "",
+      "groom_id": "P0288",
+      "bride_id": "P0289",
+      "source_ids": [
+        "S0157"
+      ],
+      "notes": "Groom 28, carpenter from Ostroh suburb; bride 21."
     }
   ],
   "sources": [
@@ -4587,6 +7436,149 @@
       "reliability": "medium-high",
       "priority": "primary",
       "notes": "MZA opis 12 (copy of Dolní Bojanovice births 1783–1817, replacing the lost original), image 133, left page (fol. 141), 31 Oct 1803. Close-up: mza_opis12_133_martin_sladek1803_zoom.png. In German: born and baptised 31 Oct 1803, house no. 146, Martin, Catholic, male, legitimate. Father Franz Sládek (written like 'Hladek'), podsedník; mother Marina née Jordan. Godfather Georg Ludwig?, ½-Lehner. Identification: same house (146) and mother's name as the 1833 marriage (S0146); age 30 in Nov 1833 fits."
+    },
+    {
+      "id": "S0148",
+      "title": "Lovecký baptisms 1804–1806 in Moravský Písek (sibling search for Jan 1805)",
+      "type": "Parish birth register",
+      "parish": "Moravský Písek",
+      "date": "1804-1806",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/5150",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/5150",
+      "local_image": "media/lovecky/mza_5668_053_thomas_lovecky1804.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5668 (births 1784–1809), read 2026-11-20 from the index entries (image 71). None of these children belongs to Martin × Mechtildis — they show three OTHER Lovecký households: (1) image 51 (fol. 49), 1 May 1804, house no. 84: Anna, father Lowetzky Paul? (first name unclear), Viertler, mother Theresia, daughter of the late Johann …, Häusler; godparents Paul and Anna Prokesch? (mza_5668_051_anna_lovecka1804.png). (2) image 53 (fol. 51), 13 Dec 1804, house no. 110: Thomas, father Lowetzky Jos[eph]?, Viertler, mother Marianna, daughter of Andreas Blatetzky, Viertler; godparents Ignaz and Katharina Sobotka? (mza_5668_053_thomas_lovecky1804.png). (3) image 54 (fol. 51v), 8 Jan 1805, house no. 133: Marianna, father Thomas Lowetzky (status word unclear), mother Anna, daughter of Johann …; godparents Ignaz and Anna Maria Kirchberger?, Häusler (mza_5668_054_marianna_lovecka1805.png). (4) image 57 (fol. 55), 15 Aug 1806, house no. 87: Maria Anna, father Lowetzky Franz?, Viertler, mother Theresia, daughter of the late Johann Madek?, Häusler; godparents Paul and Anna Prokesch? — the same mother and godparents as (1), so (1) and (4) are one family. The 1806 'Lnij Marianne' (fol. 55) is not a Lovecký. Note: house no. 84 is where Jan Lovecký lived at his 1831 marriage, and no. 110 is where his son Antonín was born in 1843."
+    },
+    {
+      "id": "S0149",
+      "title": "Martin and Katharina Lovecký as godparents, 1805 and 1807 (Moravský Písek)",
+      "type": "Parish birth register",
+      "parish": "Moravský Písek",
+      "date": "1805-1807",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/5150",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/5150",
+      "local_image": "media/lovecky/mza_5668_054_kmotri_martin_katharina1805.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5668: image 54 (fol. 51v), 10 Feb 1805, house no. 4, baptism of Apolonia Hollas?: godparents 'Lowetzky Martin, Katharina', Viertler (mza_5668_054_kmotri_martin_katharina1805.png). Image 58 (fol. 56), 18 Feb 1807, house no. 22, baptism of Matthias Hanak (father Martin Hanak, Halblehner): godparents 'Lowetzky Martin, Katharina', Viertler (mza_5668_058_kmotri_martin_katharina1807.png). Also image 52 (fol. 49v), 14 Aug 1804: godfather 'Lowetzky Martin', Viertler. Martin and Katharina appear as a godparent couple (the usual form for husband and wife) on both sides of Jan's birth (23 Nov 1805), when Jan's mother was Mechtildis. So Martin × Katharina (m. 1790, no. 76; Martin widowed by 1810) were probably a different couple from Jan's parents Martin × Mechtildis (no. 41)."
+    },
+    {
+      "id": "S0150",
+      "title": "Martin Lovecký and his two wives: baptisms and godparent entries 1795–1809",
+      "type": "Parish birth register",
+      "parish": "Moravský Písek",
+      "date": "1795-1809",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/5150",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/5150",
+      "local_image": "media/lovecky/mza_5668_042_martin_lovecky_1801_dite.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5668 (births 1784–1809), read 2026-11-20, scans 27–28, 31–32, 35–36, 40–47, 59–60, 62–63. (1) Scan 42 (fol. 40), 4 Apr 1801, house no. 84: Franziska? Lowetzky, father Martin Lowetzky, Viertler; mother Katharina, daughter of the late Matthias Koblich (Kobližek) — so the Martin × Katharina of the 1790 marriage (S0123) lived at no. 84 in 1801 (mza_5668_042_martin_lovecky_1801_dite.png). (2) Scan 47, 27 Dec 1802: godparents 'Lowetzky Martin, Katharina' (mza_5668_047_kmotri_martin_katharina1802.png). (3) Scan 63 (fol. 61), 13/14 Apr 1809, house no. 56, baptism of Johann Rudnicka: godparents 'Lowetzky Martin, Mechtildis', Häusler (mza_5668_063_kmotri_martin_mechtildis1809.png). Together with S0149 (Martin + Katharina godparents 1805, 1807): two different couples named Martin Lovecký were living in 1801–1809 — Martin × Katharina Kobližková (nos. 76/84) and Martin × Mechtildis (no. 41, Jan's parents). No baptism of another child of Martin × Mechtildis was found in the scans read (1795–1799, 1800–1803, 1807–1809); not every page of those years was read. Also noted: Joseph Lowetzky × Marianna Blatecká (daughter of Andreas Blatecký), house no. 40: Barbara 27 Nov 1801, Anna 29 Dec 1802; Thomas Lowetzky × Anna, house no. 133: a child 21 Aug 1802."
+    },
+    {
+      "id": "S0151",
+      "title": "Marriage 1867: František Kmínek + Kateřina Doležalová",
+      "type": "Parish marriage register",
+      "parish": "Moravský Písek",
+      "date": "1867-01-08",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "local_image": "media/lovecky/mza_5675_029_kminek_dolezalova1867.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5675 (marriages 1852–1907), scan 29, p. 28, entry 1 of 1867. 8 Jan 1867, priest Theodor Vymětal, cooperator. Groom František Kmínek, cottager in Písek, house no. 97, son of the late Cyril Kmínek, cottager in Písek, and Alžběta née Matouš Pešík, cottager in Písek; Catholic, 26, single. Bride Kateřina, daughter of the late Martin Doležal, smallholder in Písek, and Marianna née Filip Kolařík, podsedník in Uherský Ostroh; house no. 65; Catholic, 25, single. Witnesses Fabián Lyžec?, smallholder, and Martin Kmínek, cottager, both of Písek. Permission of the district office in Uherský Ostroh 28 Dec 1866, no. 292."
+    },
+    {
+      "id": "S0152",
+      "title": "Marriage 1867: Jiří Lovecký + Alžběta Španihelová (brother of Antonín)",
+      "type": "Parish marriage register",
+      "parish": "Moravský Písek",
+      "date": "1867-01-09",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "local_image": "media/lovecky/mza_5675_029_jiri_lovecky1867.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5675, scan 29, p. 28, entry 2 of 1867. 9 Jan 1867. Groom Jiří Lovecký, cottager in Písek, house no. 110, son of Jan Lovecký, cottager in Písek, and Marianna née Jan Žádník, smallholder in Písek; 33, single. Bride Alžběta, daughter of Antonín Španihel, smallholder in Uherský Ostroh, and Kateřina née Josef Kašpárek?, smallholder there; house no. 113; 28, single. Witnesses Josef Doležal, half-laner, and Franz Dobřický, smallholder, of Písek."
+    },
+    {
+      "id": "S0153",
+      "title": "Marriage 1867: Antonín Janík + Kateřina Lovecká (sister of Antonín)",
+      "type": "Parish marriage register",
+      "parish": "Moravský Písek",
+      "date": "1867-09-25",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "local_image": "media/lovecky/mza_5675_034_katerina_lovecka1867.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5675, scan 34, p. 37, first entry. 25 Sep 1867. Groom Antonín Janík?, cottager from Vážany, house no. 100, son of Josef Janík, smallholder in Vážany, and Terezie née Tomáš Mikšík?, cottager from Ořechov; 32, widower (death certificate of his wife Anna, Polešovice 21 Sep 1867). Bride Kateřina, daughter of Jan Lovecký, cottager in Písek, and Marianna née Jan Žádník, smallholder in Písek; house no. 110; 31, single. Witnesses Cyril Urbaník, cottager of Písek, and Nikodém Lukeštík?, smallholder from Vážany."
+    },
+    {
+      "id": "S0154",
+      "title": "Marriage 1867: Josef Dobřický + Marianna Nejezchlebová",
+      "type": "Parish marriage register",
+      "parish": "Moravský Písek",
+      "date": "1867-10-09",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "local_image": "media/lovecky/mza_5675_034_dobricky_nejezchlebova1867.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5675, scan 34, p. 37, second entry. 9 Oct 1867, priest Theodor Vymětal. Groom Josef Dobřický, cottager in Písek, house no. 187, son of Jiří Dobřický, cottager in Písek, and Kateřina née Karel Blažek, cottager in Písek; 25, single. Bride Marianna, daughter of František Nejezchleba, smallholder in Písek, and Juliana née Josef Rudecký?, cottager in Písek; house no. 17; 23¾, single (her father consented and signed). Witnesses Fabián Lyžec?, smallholder, and Jan Nejezchleba, smallholder, of Písek. Permission of the district office in Ostroh 20 Sep 1867, no. 302."
+    },
+    {
+      "id": "S0155",
+      "title": "Marriage 1869: Josef Tihlařík + Josefa Janoušková; same day František Dobřický + Marianna Tihlaříková",
+      "type": "Parish marriage register",
+      "parish": "Moravský Písek",
+      "date": "1869-06-09",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/431",
+      "local_image": "media/lovecky/mza_5675_042_tihlarik_janouskova1869.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5675, scan 42, p. 53, entries 1–2; found via the groom index (scan 168, letter T: 'Tihlařík Josef 1869, p. 53'). 9 Jun 1869, priest Antonín Sedláček, cooperator. (1) Groom Josef Tihlařík, smallholder in Písek, house no. 27, son of Ignác Tihlařík, smallholder in Písek, and Františka née Vavřinec Doležal, smallholder in Písek; 33, single. Bride Josefa, daughter of František Janoušek, half-laner from Těmice, and Kateřina née Martin Zeník?, podsedník from Těmice; house no. 46; 23, single; her baptism certificate from Domanín (7 Jun 1869). Witnesses Fabián Lyžec? and … Rozehnal?, half-laner, Martin Hrabec?, smallholder. (2) Groom František Dobřický, cottager in Písek, house no. 172, son of Jiří Dobřický, cottager, and Kateřina née Karel Blažek (= brother of Josef Dobřický, S0154); 29, single. Bride Marianna, daughter of Ignác Tihlařík, smallholder, and Františka née Vavřinec Doležal (= sister of Josef Tihlařík); house no. 27; 24. The 1872 baptism (S0107) also reads 'Františky roz. Vavřinec Doležal' — the earlier reading 'Martin Doležal' was wrong."
+    },
+    {
+      "id": "S0156",
+      "title": "Marriage 1836: Cyrill Kmínek + Elisabeth (Alžběta) Pešíková",
+      "type": "Parish marriage register",
+      "parish": "Moravský Písek",
+      "date": "1836-11-17",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/5153",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/5153",
+      "local_image": "media/lovecky/mza_5674_040_cyrill_kminek_pesikova1836.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5674 (marriages 1784–1851), scan 40, fol. 41, last entry of 1836; found via the index (scan 61, letter K: 'Kminek Cyrill 41'). In German: 17 Nov 1836, house no. 97. Groom Cyrill Kmínek, Häusler (cottager) and weaver? in Písek, son of the late Georg Kmínek, Häusler in Písek, and Marianna née Jakob Kowarž?, Viertler in Písek; Catholic, 37, single. Bride Elisabeth, daughter of Matthias Pešík, Häusler in Písek, and Marianna née Georg Žil…? (reading uncertain), Häusler in Písek; Catholic, 24, single. Witnesses Thomas Lužek?, half-laner, and Fabian Hořejš?, … in Ostroh? Fasc. XVIII no. 15."
+    },
+    {
+      "id": "S0157",
+      "title": "Marriage 1839: Georg (Jiří) Dobřický + Katharina Blažková",
+      "type": "Parish marriage register",
+      "parish": "Moravský Písek",
+      "date": "1839-02-06",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/5153",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/5153",
+      "local_image": "media/lovecky/mza_5674_044_georg_dobricky_blazkova1839.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5674, scan 44, fol. 44, third entry of 1839; index letter D ('Dobřitzky Georg 44'). In German: 6 Feb 1839, house no. 94. Groom Georg Dobřický, journeyman carpenter (Zimmermannsgesell) from the suburb of Ostroh (Vorstadt Ostra), son of the late Franz Dobřický, Viertler in the Ostroh suburb, and Elisabeth née Wenzl Slowaczek of Hluk?; 28, single. Bride Katharina, daughter of the late Karl Blažek, Häusler in Písek, and his surviving wife Theresia née Johann Hawlik?, Häusler in Písek; 21, single; her guardian Thomas Blažek consented (bride under age). Witnesses Thomas Blažek and Thomas Benedik?, Viertler in Písek. Fasc. XXI no. 3."
+    },
+    {
+      "id": "S0158",
+      "title": "Moravský Písek marriage index 1784–1851 (negative/partial checks)",
+      "type": "Parish marriage index",
+      "parish": "Moravský Písek",
+      "date": "1784-1851",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/5153",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/5153",
+      "local_image": "media/lovecky/mza_5674_062_index_T.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5674, index scans 61–63 (groom names A–Z with folios). Checked 2026-11-20: fol. 48 (1841 'Doležal Johann', son of Johann) and fol. 50 (1843) are NOT Martin Doležal × Marianna Kolaříková — that marriage was probably in Uherský Ostroh (bride's parish). T: Tihlařík Ignatz at fol. 1?, 18 and 40, but fol. 40 (1836) holds Ignatz BLATECKÝ, not Tihlařík — the Ignác Tihlařík × Františka Doležalová marriage is still unidentified (try fol. 28 'Tihlařík Johann' and fol. 18). N: several Nygrschlab/Nejezchleba grooms (fol. 29, 31, 35, 42, 50–52, 60) not yet opened."
     }
   ]
 }
