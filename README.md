@@ -6,9 +6,12 @@ Project layout:
 - `data/` - canonical data: `genealogy.json`, media, backups
 - `sources/` - raw input files to import, such as GEDCOM exports
 - `outputs/` - generated export files: CSV, GEDCOM, reports
-- `docs/` - generated read-only static site for GitHub Pages
+- `docs/` - documentation (data model)
+- `_site/` - generated read-only static site (not committed; see below)
 - `scripts/` - maintenance and build scripts:
-  `genealogy_builder.py build` = regenerate `outputs/` and `docs/`
+  `genealogy_builder.py build` = regenerate `outputs/` and the static site in `_site/`
+  `genealogy_builder.py site` = regenerate only the static site in `_site/`
+  `check_static_api.py` = check the static site's in-browser API matches Flask
   `genealogy_builder.py duplicate-report` = write likely duplicate person pairs for review
   `genealogy_builder.py sync-report --file sources/<file>.ged` = preview GEDCOM matches
   `genealogy_builder.py import-gedcom --file sources/<file>.ged --mode merge` = import GEDCOM
@@ -22,8 +25,9 @@ Main files:
 - Flask app: `python3 -m app.flask_app`
 - Streamlit app: `streamlit run app/streamlit_app.py`
 
-Both local apps list every `*.json` file placed directly in `data/`. Choose the
-file from the **Data file** selector to browse it; Flask edits are saved back to
+Both local apps list every family database (a JSON file with a `people` list)
+placed directly in `data/`; other JSON such as `research_log.json` is skipped.
+Choose the file from the **Data file** selector to browse it; Flask edits are saved back to
 the selected file. The default `genealogy.json` remains the canonical file used
 by the builder and static-site export.
 
@@ -39,11 +43,22 @@ JSON guard rails:
 - `python3 scripts/genealogy_guardrails.py check`
 - `python3 scripts/genealogy_guardrails.py fix`
 
-Local docs preview:
+Read-only static site (GitHub Pages):
 
-- do not open `docs/index.html` directly as `file://`
-- use `python3 scripts/serve_docs.py`
-- then open `http://127.0.0.1:8000`
+- It is the Flask frontend in read-only mode: `app/static/static_api.js`
+  answers the read-only `/api/*` requests in the browser from the published
+  JSON, so there is no server. Editing and the review queue are hidden.
+- Only `data/genealogy.json` is published (`STATIC_DATA_FILES` in
+  `scripts/genealogy_builder.py`), with source scans (images/PDF) it links to.
+  Raw exports such as GEDCOM files are not published.
+- `.github/workflows/pages.yml` checks the JS API against Flask, builds `_site/`
+  and deploys it on every push to `main` that touches the app, scripts or
+  canonical data. Pages must be set to Settings -> Pages -> Source: GitHub Actions.
+- When you change graph or payload logic in `app/genealogy_core.py` or
+  `app/flask_app.py`, mirror it in `static_api.js`; the check fails otherwise.
+- Local preview: `python3 scripts/genealogy_builder.py site`, then
+  `python3 scripts/serve_docs.py` and open `http://127.0.0.1:8000`
+  (not `file://`).
 
 Install and run:
 
