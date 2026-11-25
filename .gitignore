@@ -211,3 +211,6 @@ __marimo__/
 
 # no backups
 data/backups
+
+# Static site build output (deployed by .github/workflows/pages.yml)
+_site/
