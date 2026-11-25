@@ -449,7 +449,8 @@
       "confidence": "possible",
       "notes": "From the MyHeritage import only; not yet checked against records.",
       "provenance": "myheritage",
-      "birth_surname": "Li\u0161kov\u00e1"
+      "birth_surname": "Li\u0161kov\u00e1",
+      "married_surname": "Slov\u00e1\u010dkov\u00e1"
     },
     {
       "id": "P0032",
@@ -2731,6 +2732,272 @@
       "provenance": "primary",
       "notes": "Farmer (rusticus) in Kostelec, dead by 1756; father of Thomas. Surname obscured in the record (S0082) \u2014 Wajda via the index.",
       "facts": []
+    },
+    {
+      "id": "P0189",
+      "name": "Johann",
+      "sex": "M",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1786-06-18",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0183",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and his first wife Veronika Zame\u010dn\u00edk; baptised 1786-06-18 at Kostelec no. 16 (S0084). Later life not yet traced.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised Joannes Bapt. at Kostelec no. 16, son/daughter of Franz Wajda, Bauer, and Veronika (Zame\u010dn\u00edk)",
+          "date": "1786-06-18",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0084",
+          "evidence": "Kostelec births book 7857, fol. 207"
+        }
+      ]
+    },
+    {
+      "id": "P0190",
+      "name": "Anna",
+      "sex": "F",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1789-07-07",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0183",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and his first wife Veronika Zame\u010dn\u00edk; baptised 1789-07-07 at Kostelec no. 16 (S0085). Later life not yet traced.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised Anna at Kostelec no. 16, son/daughter of Franz Wajda, Bauer, and Veronika (Zame\u010dn\u00edk)",
+          "date": "1789-07-07",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0085",
+          "evidence": "Kostelec births book 7857, fol. 219"
+        }
+      ]
+    },
+    {
+      "id": "P0191",
+      "name": "Franz",
+      "sex": "M",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1791-10-20",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0183",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and his first wife Veronika Zame\u010dn\u00edk; baptised 1791-10-20 at Kostelec no. 16 (S0086). Later life not yet traced.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised Franz at Kostelec no. 16, son/daughter of Franz Wajda, Bauer, and Veronika (Zame\u010dn\u00edk)",
+          "date": "1791-10-20",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0086",
+          "evidence": "Kostelec births book 7857, fol. 228"
+        }
+      ]
+    },
+    {
+      "id": "P0192",
+      "name": "Johanna",
+      "sex": "F",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1793-03-30",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0183",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and his first wife Veronika Zame\u010dn\u00edk; baptised 1793-03-30 at Kostelec no. 16 (S0087). Later life not yet traced.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised Johanna at Kostelec no. 16, son/daughter of Franz Wajda, Bauer, and Veronika (Zame\u010dn\u00edk)",
+          "date": "1793-03-30",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0087",
+          "evidence": "Kostelec births book 7857, fol. 235"
+        }
+      ]
+    },
+    {
+      "id": "P0193",
+      "name": "Paul",
+      "sex": "M",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "1795-08-05",
+      "death_date": "",
+      "birth_place": "Kostelec u Hole\u0161ova no. 16",
+      "death_place": "",
+      "father": "P0152",
+      "mother": "P0183",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Child of Franz Wajda and his first wife Veronika Zame\u010dn\u00edk; baptised 1795-08-05 at Kostelec no. 16 (S0088). Later life not yet traced.",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "baptised Paul at Kostelec no. 16, son/daughter of Franz Wajda, Bauer, and Veronika (Zame\u010dn\u00edk)",
+          "date": "1795-08-05",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0088",
+          "evidence": "Kostelec births book 7857, fol. 248"
+        }
+      ]
+    },
+    {
+      "id": "P0194",
+      "name": "Anna",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "Buchta (?)",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda (mother not named in the entries; probably Catharina, m. 1756). Wife of Paul Buchta(?), Bauer at Kostelec no. 57. Sister of Franz (P0152).",
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Polycarp, at Kostelec no. 57; 'Anna, Tochter des Thomas Wajda von da'",
+          "date": "1786-07-23",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0089",
+          "evidence": "Kostelec births book 7857, fol. 207"
+        },
+        {
+          "type": "family",
+          "value": "mother of Rosina, at Kostelec no. 57",
+          "date": "1791-10-14",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0091",
+          "evidence": "Kostelec births book 7857, fol. 228"
+        }
+      ]
+    },
+    {
+      "id": "P0195",
+      "name": "Paul",
+      "sex": "M",
+      "birth_surname": "Buchta (?)",
+      "married_surname": "",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Bauer at Kostelec no. 57; husband of Anna Wajda (P0194). Surname reading uncertain (Buchta/B\u016fchta).",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "Bauer at Kostelec no. 57; father of Polycarp",
+          "date": "1786-07-23",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0089",
+          "evidence": "Kostelec births book 7857, fol. 207"
+        },
+        {
+          "type": "occupation",
+          "value": "Bauer at Kostelec no. 57; father of Rosina",
+          "date": "1791-10-14",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0091",
+          "evidence": "Kostelec births book 7857, fol. 228"
+        }
+      ]
+    },
+    {
+      "id": "P0196",
+      "name": "Barbara",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "Bla\u017eek",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda (mother not named; probably Catharina). Wife of Anton Bla\u017eek, Inmann (lodger) at Kostelec no. 2. Sister of Franz (P0152). Probably also the 'Barbara, wife of Anton Bla\u017eek' who was godmother in Aug 1795 (fol. 248).",
+      "facts": [
+        {
+          "type": "family",
+          "value": "mother of Johanna, at Kostelec no. 2; 'Barbara nach dem Thomas Wajda von da'",
+          "date": "1791-08-14",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0090",
+          "evidence": "Kostelec births book 7857, fol. 227"
+        },
+        {
+          "type": "family",
+          "value": "mother of Polexina, at Kostelec no. 2",
+          "date": "1795-07-02",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0092",
+          "evidence": "Kostelec births book 7857, fol. 247"
+        }
+      ]
+    },
+    {
+      "id": "P0197",
+      "name": "Anton",
+      "sex": "M",
+      "birth_surname": "Bla\u017eek",
+      "married_surname": "",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Inmann (lodger) at Kostelec no. 2; husband of Barbara Wajda (P0196).",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "Inmann at Kostelec no. 2; father of Johanna",
+          "date": "1791-08-14",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0090",
+          "evidence": "Kostelec births book 7857, fol. 227"
+        },
+        {
+          "type": "occupation",
+          "value": "Inmann at Kostelec no. 2; father of Polexina",
+          "date": "1795-07-02",
+          "place": "Kostelec u Hole\u0161ova",
+          "source_id": "S0092",
+          "evidence": "Kostelec births book 7857, fol. 247"
+        }
+      ]
     }
   ],
   "events": [
@@ -3723,6 +3990,101 @@
       ],
       "provenance": "primary",
       "notes": "Inmann, poor man; age illegible."
+    },
+    {
+      "id": "E1786-06-18-baptism-joannes-wajda",
+      "event_type": "Birth",
+      "date": "1786-06-18",
+      "place": "Kostelec u Hole\u0161ova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0189",
+      "source_ids": [
+        "S0084"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E1789-07-07-baptism-anna-wajda",
+      "event_type": "Birth",
+      "date": "1789-07-07",
+      "place": "Kostelec u Hole\u0161ova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0190",
+      "source_ids": [
+        "S0085"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E1791-10-20-baptism-franz-wajda",
+      "event_type": "Birth",
+      "date": "1791-10-20",
+      "place": "Kostelec u Hole\u0161ova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0191",
+      "source_ids": [
+        "S0086"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E1793-03-30-baptism-johanna-wajda",
+      "event_type": "Birth",
+      "date": "1793-03-30",
+      "place": "Kostelec u Hole\u0161ova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0192",
+      "source_ids": [
+        "S0087"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E1795-08-05-baptism-paul-wajda",
+      "event_type": "Birth",
+      "date": "1795-08-05",
+      "place": "Kostelec u Hole\u0161ova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0193",
+      "source_ids": [
+        "S0088"
+      ],
+      "provenance": "primary",
+      "notes": "Baptism date."
+    },
+    {
+      "id": "E-marriage-paul-buchta-anna-wajda",
+      "event_type": "Marriage",
+      "date": "before 1786-07-23",
+      "place": "Kostelec u Hole\u0161ova",
+      "confidence": "probable",
+      "groom_id": "P0195",
+      "bride_id": "P0194",
+      "source_ids": [
+        "S0089",
+        "S0091"
+      ],
+      "provenance": "primary",
+      "notes": "Inferred from joint children; marriage record not yet read."
+    },
+    {
+      "id": "E-marriage-anton-blazek-barbara-wajda",
+      "event_type": "Marriage",
+      "date": "before 1791-08-14",
+      "place": "Kostelec u Hole\u0161ova",
+      "confidence": "probable",
+      "groom_id": "P0197",
+      "bride_id": "P0196",
+      "source_ids": [
+        "S0090",
+        "S0092"
+      ],
+      "provenance": "primary",
+      "notes": "Inferred from joint children; marriage record not yet read."
     }
   ],
   "sources": [
@@ -4693,6 +5055,114 @@
       "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B04902-00780.jp2",
       "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B04902-00780.jp2",
       "local_image": "media/vajda/mza_7883_078_thomas_wajda_death_1790.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0084",
+      "title": "Joannes Bapt. Wajda baptism 1786-06-18, Kostelec no. 16 (births 1755\u20131837, book 7857, fol. 207, scan 105): father Franz Wajda, Bauer; mother Veronika, daughter of Paul Zame\u010dn\u00edk von da; godparents Johann Ru\u0161ikvas(?) + Christina, Bauer von da. No death cross. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1786-06-18",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01050.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01050.jp2",
+      "local_image": "media/vajda/mza_7857_105_franz_veronika_child.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0085",
+      "title": "Anna Wajda baptism 1789-07-07, Kostelec no. 16 (births 1755\u20131837, book 7857, fol. 219, scan 111): father Franz Wajda, Bauer; mother Veronika, daughter of Paul Zame\u010dn\u00edk von da; godparents Johann Ru\u0161ikvas(?) + Christina, Bauer von da. No death cross. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1789-07-07",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01110.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01110.jp2",
+      "local_image": "media/vajda/mza_7857_111_franz_veronika_child.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0086",
+      "title": "Franz Wajda baptism 1791-10-20, Kostelec no. 16 (births 1755\u20131837, book 7857, fol. 228, scan 115): father Franz Wajda, Bauer; mother Veronika, daughter of Paul Zame\u010dn\u00edk von da; godparents Johann Ru\u0161ikvas(?) + Christina, Bauer von da. No death cross. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1791-10-20",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01150.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01150.jp2",
+      "local_image": "media/vajda/mza_7857_115_franz_veronika_child.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0087",
+      "title": "Johanna Wajda baptism 1793-03-30, Kostelec no. 16 (births 1755\u20131837, book 7857, fol. 235, scan 119): father Franz Wajda, Bauer; mother Veronika, daughter of Paul Zame\u010dn\u00edk von da; godparents Johann Ru\u0161ikvas(?) + Christina, Bauer von da. No death cross. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1793-03-30",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01190.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01190.jp2",
+      "local_image": "media/vajda/mza_7857_119_franz_veronika_child.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0088",
+      "title": "Paul Wajda baptism 1795-08-05, Kostelec no. 16 (births 1755\u20131837, book 7857, fol. 248, scan 125): father Franz Wajda, Bauer; mother Veronika, daughter of Paul Zame\u010dn\u00edk von da; godparents Johann Ru\u0161ikvas(?) + Christina, Bauer von da. No death cross. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1795-08-05",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01250.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01250.jp2",
+      "local_image": "media/vajda/mza_7857_125_franz_veronika_child.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0089",
+      "title": "Polycarp Buchta(?) baptism 1786-07-23, Kostelec no. 57 (births book 7857, fol. 207, scan 105): father Paul Buchta(?), Bauer; mother Anna, daughter of Thomas Wajda von da; godparent Franz Zawral, Bauer. Margin: \u2020 13 April [18]53. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1786-07-23",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01050.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01050.jp2",
+      "local_image": "media/vajda/mza_7857_105_polycarp_buchta_1786.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0090",
+      "title": "Johanna Bla\u017eek baptism 1791-08-14, Kostelec no. 2 (book 7857, fol. 227, scan 115): father Anton Bla\u017eek, Inmann; mother Barbara, daughter of Thomas Wajda von da; godparents Anton \u0160i\u0161ka + Johanna, daughter of Fabian Wagner(?). Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1791-08-14",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01150.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01150.jp2",
+      "local_image": "media/vajda/mza_7857_115_johanna_blazek_1791.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0091",
+      "title": "Rosina Buchta(?) baptism 1791-10-14, Kostelec no. 57 (book 7857, fol. 228, scan 115): father Paul Buchta(?), Bauer; mother Anna, daughter of Thomas Wajda von da; godparents Franz Zawral + Rosina. Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1791-10-14",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01150.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01150.jp2",
+      "local_image": "media/vajda/mza_7857_115_rosina_buchta_1791.jpg",
+      "reliability": "high",
+      "priority": "primary"
+    },
+    {
+      "id": "S0092",
+      "title": "Polexina Bla\u017eek baptism 1795-07-02, Kostelec no. 2 (book 7857, fol. 247, scan 125): father Anton Bla\u017eek, Inmann; mother Barbara, daughter of Thomas Wajda von da; godparents Anton \u0160i\u0161ka + Johanna, daughter of Fabian Wagner(?). Read 2026-11-20.",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Hole\u0161ova",
+      "date": "1795-07-02",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01250.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01250.jp2",
+      "local_image": "media/vajda/mza_7857_125_polexina_blazek_1795.jpg",
       "reliability": "high",
       "priority": "primary"
     }

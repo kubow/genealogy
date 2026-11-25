@@ -227,5 +227,51 @@
       "Continue Holešov births from scan 367 (Jan 1730) to ~520 (1736), and 1724–1727 (~300–325)",
       "Spellings to watch: Wajda, Waida, Wayda, Vajda, Weida"
     ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Lovecký — parents from the Moravský Písek marriage index 1784–1851",
+    "summary": "Added 18 named parents as persons (P0292–P0312). From the 1784–1851 marriage index (book 5674, scans 61–63): Cyrill Kmínek × Elisabeth Pešíková 17 Nov 1836 (S0156) → new P0313–P0315; Georg Dobřický × Katharina Blažková 6 Feb 1839 (S0157) → new P0316–P0318 (the Dobřický family came from the Ostroh suburb). Klobouky Helvetic marriages 1902–c.1906 searched, no Svoboda × Ravasová.",
+    "negative_searches": [
+      "Klobouky Helvetic marriages 1902–c.1906 (book 3718, scans 2–32): no Svoboda × Ravasová",
+      "Martin Doležal × Marianna Kolaříková not at fol. 48/50 (probably Uherský Ostroh)",
+      "fol. 40 (1836) has Ignatz Blatecký, not Tihlařík"
+    ],
+    "open_questions": [
+      "Ignác Tihlařík marriage: try index folios 18 and 28",
+      "Jan Blatecký × Rozina Běhavková (probably Polešovice)",
+      "Jan Žádník, František Nejezchleba (index N folios), Martin Lovecký before 1784 (Bzenec)",
+      "Svoboda × Ravasová: Klobouky Helvetic 1878–1902 (MZA 3630)"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — children of Franz × Veronika Zamečník",
+    "summary": "Five baptisms verified (S0084–S0088): Johann 18 Jun 1786, Anna 7 Jul 1789, Franz 20 Oct 1791, Johanna 30 Mar 1793, Paul 5 Aug 1795 — all Kostelec no. 16, godparents Johann Rušikvas(?) + Christina. Side finds on the same pages: Thomas Wajda's daughters Anna (wife of Paul Buchta(?), Bauer — children Polycarp 1786 †, Rosina 1791) and Barbara (wife of Anton Blažek, Inmann — Johanna 1791, Polexina 1795).",
+    "open_questions": [
+      "Enter Thomas's daughters Anna (× Paul Buchta?) and Barbara (× Anton Blažek)",
+      "Later lives/deaths of Franz's children by Veronika"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — daughters of Thomas Wajda",
+    "summary": "Entered Thomas Wajda's daughters from saved scans (no new archive views): Anna (P0194) × Paul Buchta(?), Bauer, Kostelec no. 57 — Polycarp 23 Jul 1786 (margin: † 13 Apr [18]53, so he lived; the earlier '†' note was wrong), Rosina 14 Oct 1791; Barbara (P0196) × Anton Blažek, Inmann, Kostelec no. 2 — Johanna 14 Aug 1791, Polexina 2 Jul 1795. Sources S0089–S0092.",
+    "open_questions": [
+      "Marriages of Anna × Paul Buchta and Barbara × Anton Blažek (Kostelec marriages, c. 1775–1790)",
+      "Thomas Wajda's baptism: Holešov births id 8685 from scan 367 (Jan 1730)"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "branch": "Vajda/Waida — fate of Franz's 16 children (plausibility)",
+    "summary": "Re-read saved index pages (no new archive views). Kostelec deaths index W (book 7883, scans 184–185), Kostelec section after Thomas (fol. 153, 1790): Wajda Johanna 'Kind' fol. 168; Wajda Veronika fol. 176 + Wajda Josef fol. 176 (same folio — probably Franz's first wife and infant Josef, c. 1797–98); Wajda Paul fol. 178; Wajda Rosina(?) fol. 179; later only Wajda Franziska 1820 fol. 220. (Waynha/Wawrcha entries are another family.) Kostelec groom index (book 7871, scan 126): after Athanas p. 97 the only Wajda groom is Joseph 1832 p. 127 — so none of Franz's sons married in Kostelec 1808–1865. Ludslavice deaths index 1785–1836 has only Josefa, Lucia 1814, Barbara 1821 and Franz 1827. Ludslavice births index has no Barbara 1821 (known only from her death, mother not named).",
+    "open_questions": [
+      "Open Kostelec deaths fol. 168, 176, 178, 179 (book 7883) to confirm which children died and date Veronika's death",
+      "Kostelec bride index (book 7871) for Anna 1789, Johanna 1793, Rosina 1799 marriages",
+      "Kostelec groom 1832 Joseph Wajda p. 127 — Athanasius's son?",
+      "Ludslavice deaths 1837+ and marriages (bride index) for Veronika 1807, Lucia 1816; Karl 1800, Ignatz 1803, Johann 1786, Franz 1791 — likely married out (bride's parish)",
+      "Kostelec land book / 1798–1840 house no. 16/18 for Athanasius and his heirs"
+    ]
   }
 ]
