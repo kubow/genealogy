@@ -49,16 +49,14 @@
             <span id="treeTitle" class="eyebrow">Family tree</span>
             <strong id="focusContextName">Loading…</strong>
           </div>
-          <section id="treeNavigation" class="tree-navigation person-view-only" aria-label="Tree navigation">
+          <section id="treeNavigation" class="tree-navigation person-view-only" aria-label="What the canvas shows">
             <input id="displayAllToggle" class="hidden" type="checkbox" />
-            <label class="inline-field"><span>Tree centre</span><select id="focusSelect"></select></label>
-            <label class="inline-field"><span>Branch</span><select id="branchSelect"></select></label>
-            <label class="inline-field"><span>Trace to</span><select id="traceSelect"></select></label>
             <select id="viewModeSelect" class="hidden" tabindex="-1" aria-hidden="true"><option value="tree">Tree</option><option value="couple-star">Couple star</option><option value="two-way-fan">Fan</option></select>
-            <label class="inline-toggle"><input id="branchOnlyToggle" type="checkbox" /><span>Only route</span></label>
-            <p id="branchHint" class="hint"></p>
-          </section>
-          <div id="graphControls" class="graph-controls" aria-label="Tree controls">
+            <label class="centre-picker" title="The person the view is built around. Double-click anyone on the canvas to re-centre.">
+              <span class="eyebrow">Centred on</span>
+              <select id="focusSelect"></select>
+            </label>
+            <span class="tb-divider" aria-hidden="true"></span>
             <div class="control-group view-switch" role="group" aria-label="View">
               <button class="view-btn active" type="button" data-view="tree" aria-pressed="true" title="Tree – generations with couples side by side">
                 <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="2" width="6" height="4" rx="1"/><rect x="2" y="14" width="6" height="4" rx="1"/><rect x="12" y="14" width="6" height="4" rx="1"/><path d="M10 6v4M5 14v-4h10v4"/></svg><span>Tree</span>
@@ -70,20 +68,76 @@
                 <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="5.5"/><circle cx="10" cy="10" r="8.5"/><path d="M10 1.5v17M1.5 10h17"/></svg><span>Fan</span>
               </button>
             </div>
+            <div id="scopeSwitch" class="control-group scope-switch" role="group" aria-label="Tree scope">
+              <button class="scope-btn active" type="button" data-scope="family" aria-pressed="true" title="Ancestors and descendants around the centre person">Family</button>
+              <button class="scope-btn" type="button" data-scope="all" aria-pressed="false" title="Every connected person in this file">Whole tree</button>
+            </div>
+          </section>
+          <div id="graphControls" class="graph-controls" aria-label="Canvas controls">
             <div class="control-group zoom-group" role="group" aria-label="Zoom">
               <button id="zoomOutBtn" class="group-btn" type="button" aria-label="Zoom out" title="Zoom out">−</button>
               <button id="zoomInBtn" class="group-btn" type="button" aria-label="Zoom in" title="Zoom in">+</button>
               <button id="fitGraphBtn" class="group-btn" type="button" title="Fit to screen">Fit</button>
             </div>
-            <button id="fullTreeBtn" class="toolbar-btn" type="button" title="Toggle the full connected tree">Overview</button>
             <button id="layoutSettingsBtn" class="toolbar-btn settings-btn" type="button" aria-label="Layout settings" title="Layout settings" aria-expanded="false" aria-controls="layoutSettings">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
             </button>
           </div>
           <button id="rightExpand" class="edge-toggle right-expand hidden" type="button" aria-label="Open details" title="Open details">Details</button>
+          <section id="routeBar" class="route-bar person-view-only" aria-label="Tree options and route highlighting">
+            <div id="familyTools" class="family-tools" role="group" aria-label="Which relatives the family tree shows">
+              <label class="route-field" title="Which ancestral lines to follow upwards from the centre person">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="16" r="2"/><circle cx="4" cy="4" r="2"/><circle cx="16" cy="4" r="2"/><path d="M10 14v-3M4 6v2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V6"/></svg>
+                <span>Ancestors</span>
+                <select id="ancestorSideSelect" aria-label="Which ancestral lines to show">
+                  <option value="both">Both sides</option>
+                  <option value="father">Father's side</option>
+                  <option value="mother">Mother's side</option>
+                  <option value="patriline">Direct male line</option>
+                  <option value="matriline">Direct female line</option>
+                </select>
+              </label>
+              <div class="stepper" role="group" aria-label="Generations of ancestors" title="Generations of ancestors shown above the centre person">
+                <span class="stepper-label">Up</span>
+                <button type="button" data-step="ancestorDepth" data-delta="-1" aria-label="Fewer ancestor generations">−</button>
+                <output id="ancestorDepthValue">2</output>
+                <button type="button" data-step="ancestorDepth" data-delta="1" aria-label="More ancestor generations">+</button>
+              </div>
+              <div class="stepper" role="group" aria-label="Generations of descendants" title="Generations of descendants shown below the centre person">
+                <span class="stepper-label">Down</span>
+                <button type="button" data-step="descendantDepth" data-delta="-1" aria-label="Fewer descendant generations">−</button>
+                <output id="descendantDepthValue">1</output>
+                <button type="button" data-step="descendantDepth" data-delta="1" aria-label="More descendant generations">+</button>
+              </div>
+              <label class="route-switch" title="Also show the brothers and sisters of every ancestor">
+                <input id="ancestorSiblingsToggle" type="checkbox" role="switch" />
+                <span class="switch-track" aria-hidden="true"></span>
+                <span>Aunts &amp; uncles</span>
+              </label>
+              <span class="tb-divider" aria-hidden="true"></span>
+            </div>
+            <div id="routeTools" class="route-tools">
+              <label class="route-field">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="4" r="2"/><circle cx="16" cy="16" r="2"/><path d="M4 6v4a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3"/></svg>
+                <span>Highlight route to</span>
+                <select id="routeSelect" aria-label="Highlight the relationship route to a person"></select>
+              </label>
+              <label id="routeOnlyLabel" class="route-switch hidden" title="Hide everyone who is not on the highlighted route">
+                <input id="branchOnlyToggle" type="checkbox" role="switch" />
+                <span class="switch-track" aria-hidden="true"></span>
+                <span>Hide everyone else</span>
+              </label>
+              <button id="routeClearBtn" class="chip-btn hidden" type="button" title="Remove the route highlight">Clear</button>
+              <span id="branchHint" class="route-status" role="status"></span>
+            </div>
+            <p id="viewCaption" class="view-caption"></p>
+          </section>
         </div>
-        <div id="cy" role="img" aria-label="Interactive family tree. Use the navigator for keyboard-accessible person selection."></div>
-        <svg id="fanChart" class="fan-chart hidden" role="img" aria-label="Fan chart of ancestors"></svg>
+        <div class="graph-surface">
+          <div id="cy" role="img" aria-label="Interactive family tree. Use the navigator for keyboard-accessible person selection."></div>
+          <svg id="treeConnectors" class="tree-connectors hidden" aria-hidden="true"></svg>
+          <svg id="fanChart" class="fan-chart hidden" role="img" aria-label="Fan chart of ancestors"></svg>
+        </div>
         <section id="layoutSettings" class="layout-popover hidden" role="dialog" aria-label="Layout settings"></section>
         <section id="reviewQueuePanel" class="linked-events-panel hidden" aria-labelledby="reviewQueueHeading">
           <div class="linked-events-head">
@@ -285,8 +339,6 @@
       </div>
     </div>
     <script src="https://unpkg.com/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
-    <script src="https://unpkg.com/dagre@0.8.5/dist/dagre.min.js"></script>
-    <script src="https://unpkg.com/cytoscape-dagre@2.5.0/cytoscape-dagre.js"></script>
     <script src="{{ url_for('static', filename='app.js') }}"></script>
   </body>
 </html>

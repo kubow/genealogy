@@ -376,10 +376,10 @@ button {
   letter-spacing: 0.01em;
 }
 
-#cy,
-.fan-chart {
-  width: calc(100% - 1rem);
-  height: calc(100% - 1rem);
+.graph-surface {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
   margin: 0 0.5rem 0.5rem;
   border: 1px solid var(--line);
   border-radius: 22px;
@@ -389,7 +389,43 @@ button {
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.75),
     0 18px 34px rgba(74, 45, 15, 0.08);
+  overflow: hidden;
 }
+
+#cy,
+.fan-chart,
+.tree-connectors {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#cy,
+.fan-chart {
+  background: transparent;
+}
+
+#cy { z-index: 2; }
+.fan-chart { z-index: 3; }
+
+.tree-connectors {
+  z-index: 1;
+  overflow: visible;
+  pointer-events: none;
+}
+.tree-connectors path {
+  fill: none;
+  stroke: #a08f73;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.tree-connectors .family-union { stroke: #b89a6e; stroke-width: 2.5; }
+.tree-connectors .family-trunk { stroke: #a08f73; }
+.tree-connectors .family-rail { stroke: #a08f73; }
+.tree-connectors .family-backlink { stroke: #8c7aa8; stroke-width: 2; stroke-dasharray: 7 5; }
+.tree-connectors .path-connector { stroke: #dd6b20; stroke-width: 4; }
 
 .linked-events-panel {
   display: grid;
@@ -1323,22 +1359,6 @@ button:disabled {
     grid-template-columns: auto minmax(0, 1fr);
   }
 
-  .tree-navigation {
-    position: absolute;
-    left: .65rem;
-    right: .65rem;
-    bottom: 4.6rem;
-    z-index: 6;
-    align-items: center;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding: .45rem;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    background: rgba(255, 251, 243, .94);
-    box-shadow: var(--shadow-card);
-  }
-
   .inline-field { flex: 0 0 auto; width: auto; min-width: 0; }
   .inline-toggle { flex: 0 0 auto; }
 
@@ -1540,9 +1560,138 @@ button:disabled {
   .layout-popover { top: auto; bottom: 5rem; right: .65rem; left: .65rem; width: auto; max-height: 60vh; }
 }
 
-@media (min-width: 981px) {
-  .canvas-toolbar { display: flex; flex-wrap: wrap; align-items: center; column-gap: .55rem; row-gap: .5rem; }
-  .canvas-context { flex: 0 1 190px; min-width: 110px; }
-  .tree-navigation { flex: 1 1 360px; flex-wrap: wrap; row-gap: .4rem; }
-  .graph-controls { margin-left: auto; flex-wrap: nowrap; }
+/* --- Canvas toolbar --------------------------------------------------------
+   Row 1 answers "who" (centre person) and "how" (view, scope), with canvas
+   tools on the right.  Row 2 is the route bar: what to emphasise, plus a
+   one-line explanation of the current view. */
+.canvas-toolbar {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  grid-template-areas: "left main tools right" "route route route route";
+  align-items: center;
+  gap: .55rem .75rem;
+  padding: .85rem 1rem .55rem;
+  container-type: inline-size;
 }
+.left-expand { grid-area: left; }
+.canvas-context,
+.tree-navigation { grid-area: main; }
+.graph-controls { grid-area: tools; display: flex; align-items: center; gap: .4rem; }
+.right-expand { grid-area: right; }
+.route-bar { grid-area: route; }
+.workspace[data-mode="explore"] .canvas-context { display: none; }
+
+.tree-navigation.person-view-only { display: flex; align-items: center; gap: .7rem; min-width: 0; white-space: nowrap; }
+.centre-picker { display: grid; gap: 0; flex: 0 1 360px; min-width: 150px; cursor: pointer; }
+.centre-picker .eyebrow { font-size: .66rem; }
+.centre-picker select {
+  width: 100%;
+  margin-left: -.4rem;
+  padding: .12rem .4rem;
+  border-color: transparent;
+  border-radius: 8px;
+  background-color: transparent;
+  box-shadow: none;
+  color: var(--text);
+  font-size: 1.08rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.centre-picker select:hover { border-color: var(--line); background-color: rgba(255, 255, 255, .75); }
+.tb-divider { flex: none; width: 1px; height: 28px; background: var(--line); }
+.scope-switch { box-shadow: none; background: rgba(255, 255, 255, .6); }
+.scope-switch > button { font-size: .8rem; padding: .3rem .75rem; min-height: 30px; }
+.scope-btn.active,
+.scope-btn.active:hover { background: var(--accent-soft); color: var(--accent-strong); }
+
+.route-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 42px;
+  padding: .3rem .5rem .3rem .75rem;
+  border: 1px solid rgba(210, 193, 166, .7);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .5);
+  transition: background 140ms ease, border-color 140ms ease;
+}
+.route-bar.route-active { border-color: #e7b37c; background: #fff5e8; }
+.route-tools { display: flex; align-items: center; gap: .7rem; min-width: 0; }
+.route-field { display: flex; align-items: center; gap: .45rem; min-width: 0; }
+.route-field svg { flex: none; width: 16px; height: 16px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; }
+.route-field span { color: var(--muted); font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.route-field select { width: clamp(190px, 22vw, 330px); padding: .28rem .5rem; border-radius: 9px; font-size: .86rem; }
+.route-active .route-field select { border-color: #dd6b20; color: var(--accent-strong); font-weight: 600; }
+.route-switch { position: relative; display: inline-flex; align-items: center; gap: .45rem; color: var(--text); font-size: .82rem; white-space: nowrap; cursor: pointer; }
+.route-switch input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.switch-track { position: relative; flex: none; width: 30px; height: 17px; border-radius: 999px; background: #d6c6ab; transition: background 140ms ease; }
+.switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .25); transition: transform 140ms ease; }
+.route-switch input:checked + .switch-track { background: #dd6b20; }
+.route-switch input:checked + .switch-track::after { transform: translateX(13px); }
+.route-switch input:focus-visible + .switch-track { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chip-btn { width: auto; padding: .2rem .7rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--muted); font-size: .78rem; font-weight: 600; cursor: pointer; }
+.chip-btn:hover { border-color: var(--line-strong); color: var(--accent-strong); }
+.route-bar { flex-wrap: wrap; row-gap: .4rem; }
+.route-bar .route-tools { flex: 1 1 auto; }
+.route-tools .route-field { min-width: 0; }
+.route-tools .route-field select { min-width: 0; }
+/* Narrow canvas (sidebars open): icon-only view buttons keep row 1 on one line. */
+@container (max-width: 980px) {
+  .view-switch .view-btn span { display: none; }
+}
+.family-tools { display: flex; align-items: center; gap: .7rem; flex: none; }
+.family-tools .route-field select { width: auto; min-width: 140px; }
+.family-tools .switch-track { background: #d6c6ab; }
+.family-tools .route-switch input:checked + .switch-track { background: var(--accent); }
+.stepper { display: inline-flex; align-items: center; gap: .1rem; padding: .1rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+.stepper-label { padding: 0 .3rem 0 .45rem; color: var(--muted); font-size: .76rem; font-weight: 600; }
+.stepper button { width: 24px; min-height: 24px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--accent-strong); font-size: .95rem; line-height: 1; cursor: pointer; }
+.stepper button:hover:not(:disabled) { background: var(--accent-soft); }
+.stepper button:disabled { color: #cbbda4; cursor: default; }
+.stepper output { min-width: 1.1rem; color: var(--text); font-size: .86rem; font-weight: 700; text-align: center; }
+.route-status { color: #9c4221; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.route-status.route-missing { color: #a33a2a; }
+.view-caption { min-width: 0; margin: 0; overflow: hidden; color: var(--muted); font-size: .8rem; text-align: right; text-overflow: ellipsis; white-space: nowrap; }
+
+/* The family controls already state what the view shows. */
+.family-tools:not(.hidden) ~ .view-caption { display: none; }
+@media (max-width: 1280px) {
+  .view-caption { display: none; }
+  .route-bar { flex-wrap: wrap; }
+}
+
+@media (max-width: 980px) {
+  .canvas-toolbar {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "left main right" "route route route";
+    padding: .55rem .65rem .4rem;
+  }
+  /* Floating canvas pill: an abspos grid child would otherwise be placed
+     inside its (non-existent) grid area instead of the canvas. */
+  .graph-controls { grid-area: auto; }
+  .tree-navigation.person-view-only { flex-wrap: wrap; gap: .45rem .6rem; }
+  .centre-picker { flex: 1 1 100%; }
+  .tb-divider { display: none; }
+  .route-bar { flex-wrap: wrap; padding: .35rem .5rem; }
+  .route-tools { flex-wrap: wrap; row-gap: .4rem; width: 100%; }
+  .route-field { flex: 1 1 100%; }
+  .route-field span { display: none; }
+  .route-field select { flex: 1 1 auto; width: auto; }
+  .family-tools { flex-wrap: wrap; row-gap: .4rem; width: 100%; }
+  .family-tools .route-field { flex: 1 1 100%; }
+  .family-tools .tb-divider { display: none; }
+}
+
+
+/* --- Read-only static build (GitHub Pages) ---------------------------------
+   The page has no server to save to, so editing and review tools are hidden. */
+.read-only #reviewModeBtn,
+.read-only .edit-toggle-btn,
+.read-only .edit-panel-head,
+.read-only .person-save-actions,
+.read-only #reviewPanel,
+.read-only #sourceForm,
+.read-only #editLinkedRecords,
+.read-only .detail-section:has(form) { display: none !important; }

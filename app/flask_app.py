@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import json
 from pathlib import Path
 from typing import Any
 
@@ -34,9 +35,36 @@ app = Flask(__name__, template_folder=str(APP_DIR / "templates"), static_folder=
 MEDIA_UPLOADS_DIR = DATA_DIR / "media" / "uploads"
 
 
+_DATABASE_CHECKS: dict[Path, tuple[float, bool]] = {}
+
+
+def is_genealogy_database(path: Path) -> bool:
+    """Whether a JSON file is a family database (an object with a people list).
+
+    Other JSON kept in data/ (e.g. research_log.json) must not be offered as a
+    tree. The result is cached per file modification time.
+    """
+    try:
+        mtime = path.stat().st_mtime
+    except OSError:
+        return False
+    cached = _DATABASE_CHECKS.get(path)
+    if cached and cached[0] == mtime:
+        return cached[1]
+    try:
+        with path.open(encoding="utf-8") as handle:
+            data = json.load(handle)
+        valid = isinstance(data, dict) and isinstance(data.get("people"), list)
+    except (OSError, ValueError):
+        valid = False
+    _DATABASE_CHECKS[path] = (mtime, valid)
+    return valid
+
+
 def available_data_files() -> list[Path]:
-    """Return only JSON databases stored directly in the project's data directory."""
-    return sorted(DATA_DIR.glob("*.json"), key=lambda path: (path.name != "genealogy.json", path.name.lower()))
+    """Return only genealogy databases stored directly in the project's data directory."""
+    files = [path for path in DATA_DIR.glob("*.json") if is_genealogy_database(path)]
+    return sorted(files, key=lambda path: (path.name != "genealogy.json", path.name.lower()))
 
 
 def selected_data_path() -> Path:
@@ -148,16 +176,21 @@ def api_graph():
         elements = build_all_graph_elements(focus_id, people_by_id, children_by_parent, marriages)
         branch_found = False
     else:
-        descendant_depth = 99 if branch_target_id else DEFAULT_DESCENDANT_DEPTH
+        ancestor_depth = bounded_int_arg("ancestor_depth", DEFAULT_ANCESTOR_DEPTH, 0, 12)
+        descendant_depth = bounded_int_arg("descendant_depth", DEFAULT_DESCENDANT_DEPTH, 0, 12)
+        if branch_target_id:
+            descendant_depth = 99
         elements, branch_found = build_family_graph_elements(
             focus_id,
             people_by_id,
             children_by_parent,
             marriages,
-            DEFAULT_ANCESTOR_DEPTH,
+            ancestor_depth,
             descendant_depth,
             branch_target_id=branch_target_id,
             branch_only=branch_only,
+            ancestor_side=request.args.get("ancestor_side", "both"),
+            ancestor_siblings=request.args.get("ancestor_siblings", "false").lower() == "true",
         )
     return jsonify(
         {
@@ -169,6 +202,14 @@ def api_graph():
             "view_partner_id": partner_id,
         }
     )
+
+
+def bounded_int_arg(name: str, default: int, low: int, high: int) -> int:
+    try:
+        value = int(request.args.get(name, default))
+    except (TypeError, ValueError):
+        return default
+    return max(low, min(high, value))
 
 
 @app.get("/api/person/<person_id>")

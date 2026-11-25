@@ -2,20 +2,39 @@ const SIDEBAR_LIMITS = {
   left: { min: 220, max: 620, default: 320 },
   right: { min: 280, max: 720, default: 380 },
 };
+// The GitHub Pages build answers /api/* in the browser (static_api.js) and is
+// read-only: no editing, no review queue.
+const STATIC_SITE = Boolean(window.GenealogyStaticApi);
+if (STATIC_SITE) document.body.classList.add("read-only");
 const requestedMode = new URLSearchParams(window.location.search).get("mode");
-const initialMode = ["explore", "review", "sources"].includes(requestedMode) ? requestedMode : "explore";
+const allowedModes = STATIC_SITE ? ["explore", "sources"] : ["explore", "review", "sources"];
+const initialMode = allowedModes.includes(requestedMode) ? requestedMode : "explore";
 
 const LAYOUT_STORAGE_KEY = "genealogy.layout.v1";
 const LAYOUT_DEFAULTS = {
-  tree: { engine: "dagre", rankDir: "TB", rankSep: 110, nodeSep: 60, coupleGap: 46, ranker: "network-simplex", edgeStyle: "taxi", repulsion: 12000, edgeLength: 120, gravity: 0.25 },
+  tree: { engine: "dagre", rankDir: "TB", rankSep: 110, nodeSep: 60, coupleGap: 46, repulsion: 12000, edgeLength: 120, gravity: 0.25 },
   star: { generations: 5, spread: 360, ringGap: 220, cardSize: "normal" },
-  fan: { generations: 5, sweep: 360, ringWidth: 95, colorBy: "line", showDates: true, showEmpty: true },
+  fan: { generations: 5, sweep: 360, ringWidth: 95, colorBy: "line", showDates: true, showEmpty: true, partnerSide: "auto" },
 };
 
 function loadLayoutSettings() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(LAYOUT_STORAGE_KEY) || "{}") || {}; } catch { saved = {}; }
   return Object.fromEntries(Object.entries(LAYOUT_DEFAULTS).map(([key, value]) => [key, { ...value, ...(saved[key] || {}) }]));
+}
+
+const FAMILY_STORAGE_KEY = "genealogy.family.v1";
+const FAMILY_DEFAULTS = { ancestorSide: "both", ancestorDepth: 2, descendantDepth: 1, ancestorSiblings: false };
+const FAMILY_DEPTH_LIMITS = { ancestorDepth: [0, 12], descendantDepth: [0, 12] };
+
+function loadFamilySettings() {
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(FAMILY_STORAGE_KEY) || "{}") || {}; } catch { saved = {}; }
+  return { ...FAMILY_DEFAULTS, ...saved };
+}
+
+function saveFamilySettings() {
+  try { localStorage.setItem(FAMILY_STORAGE_KEY, JSON.stringify(state.family)); } catch { /* storage unavailable */ }
 }
 
 const state = {
@@ -34,6 +53,7 @@ const state = {
   viewPartnerId: "",
   branchOnly: false,
   displayAll: false,
+  branchOptions: [],
   reviewOnly: initialMode === "review",
   linkedEventsView: initialMode === "sources",
   mode: initialMode,
@@ -45,6 +65,7 @@ const state = {
   cy: null,
   graphElements: [],
   layout: loadLayoutSettings(),
+  family: loadFamilySettings(),
   fanView: null,
   fanRadius: 0,
 };
@@ -53,11 +74,22 @@ const searchInput = document.getElementById("searchInput");
 const dataFileSelect = document.getElementById("dataFileSelect");
 const linkedEventsViewToggle = document.getElementById("linkedEventsViewToggle");
 const focusSelect = document.getElementById("focusSelect");
-const branchSelect = document.getElementById("branchSelect");
-const traceSelect = document.getElementById("traceSelect");
+const routeSelect = document.getElementById("routeSelect");
+const routeTools = document.getElementById("routeTools");
+const routeOnlyLabel = document.getElementById("routeOnlyLabel");
+const routeClearBtn = document.getElementById("routeClearBtn");
+const routeBar = document.getElementById("routeBar");
+const viewCaption = document.getElementById("viewCaption");
+const familyTools = document.getElementById("familyTools");
+const ancestorSideSelect = document.getElementById("ancestorSideSelect");
+const ancestorSiblingsToggle = document.getElementById("ancestorSiblingsToggle");
+const stepperButtons = [...document.querySelectorAll(".stepper button[data-step]")];
+const scopeSwitch = document.getElementById("scopeSwitch");
+const scopeButtons = [...document.querySelectorAll(".scope-btn")];
 const viewModeSelect = document.getElementById("viewModeSelect");
 const viewButtons = [...document.querySelectorAll(".view-btn")];
 const fanChart = document.getElementById("fanChart");
+const treeConnectors = document.getElementById("treeConnectors");
 const layoutSettings = document.getElementById("layoutSettings");
 const layoutSettingsBtn = document.getElementById("layoutSettingsBtn");
 const branchOnlyToggle = document.getElementById("branchOnlyToggle");
@@ -100,7 +132,6 @@ const linkedEventsCount = document.getElementById("linkedEventsCount");
 const personAdminPanel = document.getElementById("personAdminPanel");
 const personCard = document.getElementById("personCard");
 const couplePanel = document.getElementById("couplePanel");
-const fullTreeBtn = document.getElementById("fullTreeBtn");
 const helpBtn = document.getElementById("helpBtn");
 const helpModal = document.getElementById("helpModal");
 const helpCloseBtn = document.getElementById("helpCloseBtn");
@@ -142,12 +173,15 @@ function setPersonFormClean() {
 
 function mediaUrl(path, available = true) {
   if (!path || !available) return "";
+  // The static build ships media next to the page and rewrites the paths.
+  if (STATIC_SITE) return path;
   return `/media/${path.split("/").map(encodeURIComponent).join("/")}`;
 }
 
 async function fetchJson(url, options) {
   const requestUrl = new URL(url, window.location.origin);
   if (requestUrl.pathname.startsWith("/api/")) requestUrl.searchParams.set("data", state.dataFile);
+  if (STATIC_SITE && requestUrl.pathname.startsWith("/api/")) return window.GenealogyStaticApi.handle(requestUrl, options);
   const response = await fetch(`${requestUrl.pathname}${requestUrl.search}`, options);
   const payload = await response.json().catch(() => ({}));
   return { response, payload };
@@ -410,6 +444,7 @@ function clearCoupleHighlight() {
 }
 
 function showPersonPanel(showEdit = false) {
+  if (STATIC_SITE) showEdit = false;
   personCard.classList.remove("hidden");
   couplePanel.classList.add("hidden");
   const reviewMode = state.mode === "review";
@@ -552,11 +587,13 @@ function renderPersonCard(payload) {
   personCard.querySelectorAll(".branch-btn[data-branch-id]").forEach((btn) => {
     btn.addEventListener("click", async () => {
       if (!canDiscardPersonEdits()) return;
+      // A line of descent is shown within the centred family view.
       state.branchTargetId = btn.dataset.branchId;
       state.traceTargetId = "";
+      state.displayAll = false;
+      displayAllToggle.checked = false;
       state.branchOnly = false;
       branchOnlyToggle.checked = false;
-      if (branchSelect) branchSelect.value = btn.dataset.branchId;
       await refreshGraph();
     });
   });
@@ -1208,10 +1245,11 @@ async function loadEventDetails(eventId) {
 }
 
 // ---------------------------------------------------------------------------
-// Graph views: tree (couple blocks + dagre or force), couple star, fan chart
+// Graph views: tree (family-unit generations or force), couple star, fan chart
 // ---------------------------------------------------------------------------
 
 const CARD = { w: 182, h: 80 };
+const FIT_MAX_ZOOM = 1.25;
 const STAR_CARD = { normal: { w: 160, h: 66, fs: 12 }, compact: { w: 124, h: 52, fs: 10 } };
 const FAN_LINE_COLORS = ["#d9a25b", "#c97b6a", "#5f9c95", "#6f8fb8"];
 const FAN_CONFIDENCE_COLORS = { confirmed: "#8db97a", probable: "#e2bb5e", possible: "#d6c7ae" };
@@ -1225,10 +1263,14 @@ function fitGraphToState() {
   state.cy.resize();
   const pathElements = state.cy.elements('[path = "true"]');
   if (state.viewMode === "tree" && (state.branchTargetId || state.traceTargetId) && pathElements.length) {
-    state.cy.animate({ fit: { eles: pathElements, padding: 90 }, duration: 220 });
-    return;
+    state.cy.fit(pathElements, 90);
+  } else {
+    state.cy.fit(state.cy.elements(), 40);
   }
-  state.cy.fit(state.cy.elements(), 40);
+  // A short route or a tiny family should not be blown up to giant cards.
+  if (state.cy.zoom() > FIT_MAX_ZOOM) {
+    state.cy.zoom({ level: FIT_MAX_ZOOM, renderedPosition: { x: state.cy.width() / 2, y: state.cy.height() / 2 } });
+  }
 }
 
 function syncCanvasSurface() {
@@ -1241,8 +1283,7 @@ function syncCanvasSurface() {
     button.classList.toggle("active", active);
     button.setAttribute("aria-pressed", String(active));
   }
-  fullTreeBtn.disabled = state.viewMode !== "tree";
-  fullTreeBtn.title = state.viewMode === "tree" ? "Toggle the full connected tree" : "Overview is available in the tree view";
+  syncToolbar();
   if (!explore) closeLayoutSettings();
 }
 
@@ -1296,12 +1337,16 @@ function ensureCy() {
       { selector: 'edge[kind = "spouse"]', style: { "curve-style": "straight", width: 2.5, "line-color": "#b89a6e" } },
       { selector: 'edge[kind = "star"]', style: { "curve-style": "straight", width: 1.6, "line-color": "#b8a585" } },
       { selector: 'edge[kind = "order"]', style: { width: 0, opacity: 0, events: "no" } },
+      { selector: "edge.tree-connector-hidden", style: { opacity: 0, events: "no" } },
       { selector: 'edge[path = "true"]', style: { width: 4, "line-color": "#dd6b20" } },
       { selector: 'node[kind = "person"].cy-selected', style: { "background-color": "#fff2cc", "border-color": "#b7791f", "border-width": 3 } },
       { selector: 'node[kind = "person"].cy-couple', style: { "background-color": "#dbeeff", "border-color": "#4a7fa5", "border-width": 3 } },
       { selector: 'node[kind = "family"].cy-couple-family', style: { "background-color": "#4a7fa5", "border-color": "#2d5c7a", width: 28, height: 28 } }
     ],
     layout: { name: "preset" }
+  });
+  state.cy.on("viewport", () => {
+    if (state.viewMode === "tree") requestAnimationFrame(renderTreeConnectors);
   });
   let tapDebounceTimer = null;
   state.cy.on("tap", 'node[kind = "person"]', (event) => {
@@ -1363,59 +1408,135 @@ function setCyElements(elements) {
   });
 }
 
-function renderGraphView() {
-  syncCanvasSurface();
-  if (state.viewMode === "two-way-fan") {
-    renderFan();
-    fanFit();
-    return;
-  }
-  if (state.viewMode === "couple-star") {
-    const { elements, positions } = buildStarElements(state.graphElements);
-    setCyElements(elements);
-    applyEdgeStyle("star");
-    state.cy.resize();
-    state.cy.layout({ name: "preset", positions: (node) => positions[node.id()] || { x: 0, y: 0 }, fit: true, padding: 50, animate: false }).run();
-    return;
-  }
-  setCyElements(state.graphElements);
-  state.cy.resize();
-  runTreeLayout();
+// --- tree: deterministic family-unit layout ----------------------------------
+//
+// The generations view is drawn from canonical parent links (father_id /
+// mother_id), never from incidental routed graph edges.  Every parent pair is
+// one family: parents side by side, a union point between them, one trunk, a
+// sibling rail and one drop per child.  Spouses (and chains of remarriages)
+// form units on a shared generation rank.  Crossings are reduced by ordering
+// units, and every connector is routed from the computed layout, so each
+// recorded relationship has exactly one visible route.
+
+const TREE_TRACK_GAP = 12;
+const TREE_GUTTER_MARGIN = 34;
+const TREE_UNION_DROP = 16;
+const TREE_DUMMY_WIDTH = 14;
+const TREE_OUTER_GAP = 18;
+const TREE_DROP_CLEARANCE = 14;
+
+function pushTo(map, key, value) {
+  const list = map.get(key);
+  if (list) list.push(value);
+  else map.set(key, [value]);
 }
 
-// --- tree -------------------------------------------------------------------
-
-function applyEdgeStyle(view) {
-  if (!state.cy) return;
-  const cfg = state.layout.tree;
-  const horizontal = cfg.rankDir === "LR" || cfg.rankDir === "RL";
-  const childStyle = view === "tree"
-    ? cfg.edgeStyle === "taxi"
-      ? { "curve-style": "taxi", "taxi-direction": horizontal ? "horizontal" : "vertical", "taxi-turn": "50%", "taxi-turn-min-distance": 10 }
-      : cfg.edgeStyle === "bezier"
-        ? { "curve-style": "unbundled-bezier", "control-point-distances": [0], "control-point-weights": [0.5] }
-        : { "curve-style": "straight" }
-    : { "curve-style": "straight" };
-  if (view === "tree" && cfg.engine === "force") Object.assign(childStyle, { "curve-style": "straight" });
-  state.cy.style().selector('edge[kind = "child"]').style(childStyle).update();
+function treeFamilyKey(parentIds) {
+  return [...parentIds].sort().join("|");
 }
 
-function orderUnitMembers(members, spouseLinks, nodeById) {
+// Turn server graph elements into canonical families.  Graph family nodes are
+// kept only as carriers of marriage events, labels and route highlighting.
+function prepareTreeElements(elements) {
+  const persons = new Map();
+  const familyNodes = [];
+  const relationEdges = [];
+  const passthrough = [];
+  for (const element of elements) {
+    const data = element.data;
+    if (data.kind === "person") persons.set(data.id, element);
+    else if (data.kind === "family") familyNodes.push(element);
+    else if ("source" in data && data.kind !== "order") relationEdges.push(element);
+    else passthrough.push(element);
+  }
+  const graphParents = new Map();
+  const graphChildren = new Map();
+  const pathEdges = new Set();
+  for (const edge of relationEdges) {
+    const { source, target, path } = edge.data;
+    if (path === "true") pathEdges.add(`${source}>${target}`);
+    if (String(target).startsWith("family:")) pushTo(graphParents, target, source);
+    else if (String(source).startsWith("family:")) pushTo(graphChildren, source, target);
+  }
+
+  const families = new Map();
+  const ensureFamily = (parentIds) => {
+    const key = treeFamilyKey(parentIds);
+    if (!families.has(key)) families.set(key, { key, parents: [...parentIds], children: [], sources: [] });
+    return families.get(key);
+  };
+  const parentKeyOf = new Map();
+  persons.forEach((element, id) => {
+    const parents = [element.data.father_id, element.data.mother_id]
+      .filter(Boolean)
+      .map((personId) => `person:${personId}`)
+      .filter((parentId) => parentId !== id && persons.has(parentId));
+    if (!parents.length) return;
+    ensureFamily(parents).children.push(id);
+    parentKeyOf.set(id, treeFamilyKey(parents));
+  });
+
+  // A graph edge that contradicts father/mother is reported, not drawn: the
+  // person record is the source of truth for parentage.
+  const unbacked = [];
+  for (const node of familyNodes) {
+    const parents = [...new Set(graphParents.get(node.data.id) || [])].filter((id) => persons.has(id));
+    const key = treeFamilyKey(parents);
+    for (const childId of graphChildren.get(node.data.id) || []) {
+      if (persons.has(childId) && parentKeyOf.get(childId) !== key) unbacked.push(`${node.data.id} -> ${childId}`);
+    }
+    if (!parents.length) continue;
+    // Couples without recorded children still keep their marriage union.
+    const family = families.get(key) || (parents.length > 1 ? ensureFamily(parents) : null);
+    if (family) family.sources.push(node);
+  }
+  if (unbacked.length) console.warn("Tree: graph edges not backed by father/mother fields", unbacked);
+
+  const nodes = [...persons.values()];
+  const edges = [];
+  const outFamilies = [];
+  for (const family of families.values()) {
+    const source = family.sources.find((node) => node.data.event_id) || family.sources[0];
+    const id = source ? source.data.id : `family:canon:${family.key}`;
+    const viaSource = (from, to) => family.sources.some((node) => pathEdges.has(`${from(node)}>${to(node)}`));
+    const parentPath = family.parents.map((parentId) => viaSource(() => parentId, (node) => node.data.id));
+    const childPath = family.children.map((childId) => viaSource((node) => node.data.id, () => childId));
+    const path = family.sources.some((node) => node.data.path === "true") || childPath.some(Boolean);
+    nodes.push({
+      data: {
+        ...(source ? source.data : {}),
+        id,
+        kind: "family",
+        label: source?.data.label || "",
+        event_id: source?.data.event_id || "",
+        path: path ? "true" : "false",
+      },
+    });
+    family.parents.forEach((parentId, index) => edges.push({
+      data: { id: `edge:${parentId}->${id}`, source: parentId, target: id, kind: "spouse", path: parentPath[index] ? "true" : "false" },
+    }));
+    family.children.forEach((childId, index) => edges.push({
+      data: { id: `edge:${id}->${childId}`, source: id, target: childId, kind: "child", path: childPath[index] ? "true" : "false" },
+    }));
+    outFamilies.push({ id, key: family.key, parents: family.parents, children: family.children, parentPath, childPath });
+  }
+  return { elements: [...nodes, ...edges, ...passthrough], families: outFamilies, unbacked };
+}
+
+function orderUnitMembers(members, spouseLinks, sexOf) {
   if (members.length < 2) return members;
   if (members.length === 2) {
     const [a, b] = members;
-    const sexA = nodeById[a].data("sex");
-    const sexB = nodeById[b].data("sex");
-    return sexA !== "M" && sexB === "M" ? [b, a] : [a, b];
+    return sexOf(a) !== "M" && sexOf(b) === "M" ? [b, a] : [a, b];
   }
   // A person with several marriages sits in the middle of a chain of spouses.
-  const degree = (id) => (spouseLinks[id] || new Set()).size;
+  const degree = (id) => (spouseLinks.get(id) || new Set()).size;
   const start = members.find((id) => degree(id) === 1) || members[0];
   const order = [start];
   const seen = new Set(order);
   while (order.length < members.length) {
     const last = order[order.length - 1];
-    const next = [...(spouseLinks[last] || [])].find((id) => !seen.has(id) && members.includes(id))
+    const next = [...(spouseLinks.get(last) || [])].find((id) => !seen.has(id) && members.includes(id))
       || members.find((id) => !seen.has(id));
     order.push(next);
     seen.add(next);
@@ -1423,88 +1544,511 @@ function orderUnitMembers(members, spouseLinks, nodeById) {
   return order;
 }
 
-function coupleTreePositions(cfg) {
-  const cy = state.cy;
+// Least-squares placement of one rank with fixed order: minimise the weighted
+// distance to each block's target subject to minimum spacing (pool adjacent
+// violators on spacing-adjusted targets).
+function placeTreeLayer(layer, targets, weights, minGap) {
+  const offsets = [0];
+  for (let index = 1; index < layer.length; index += 1) {
+    offsets[index] = offsets[index - 1] + (layer[index - 1].width + layer[index].width) / 2 + minGap(layer[index - 1], layer[index]);
+  }
+  const pools = [];
+  layer.forEach((_, index) => {
+    let pool = { weight: weights[index], sum: weights[index] * (targets[index] - offsets[index]), start: index, end: index };
+    while (pools.length && pools[pools.length - 1].sum / pools[pools.length - 1].weight > pool.sum / pool.weight) {
+      const previous = pools.pop();
+      pool = { weight: previous.weight + pool.weight, sum: previous.sum + pool.sum, start: previous.start, end: pool.end };
+    }
+    pools.push(pool);
+  });
+  for (const pool of pools) {
+    const value = pool.sum / pool.weight;
+    for (let index = pool.start; index <= pool.end; index += 1) layer[index].x = value + offsets[index];
+  }
+}
+
+function familyTreeLayout(persons, families, cfg) {
   const horizontal = cfg.rankDir === "LR" || cfg.rankDir === "RL";
-  const cross = horizontal ? CARD.h : CARD.w;
-  const along = horizontal ? CARD.w : CARD.h;
-  const persons = cy.nodes('[kind = "person"]');
-  const families = cy.nodes('[kind = "family"]');
-  const nodeById = {};
-  const root = {};
-  persons.forEach((node) => { nodeById[node.id()] = node; root[node.id()] = node.id(); });
-  const find = (id) => { while (root[id] !== id) { root[id] = root[root[id]]; id = root[id]; } return id; };
-  const famParents = {};
-  const famChildren = {};
-  const spouseLinks = {};
-  families.forEach((family) => {
-    const parents = family.incomers('node[kind = "person"]').map((node) => node.id());
-    famParents[family.id()] = parents;
-    famChildren[family.id()] = family.outgoers('node[kind = "person"]').map((node) => node.id());
-    for (let index = 1; index < parents.length; index += 1) {
-      root[find(parents[index])] = find(parents[0]);
-      (spouseLinks[parents[0]] ||= new Set()).add(parents[index]);
-      (spouseLinks[parents[index]] ||= new Set()).add(parents[0]);
+  const cardCross = horizontal ? CARD.h : CARD.w;
+  const cardAlong = horizontal ? CARD.w : CARD.h;
+  const coupleGap = cfg.coupleGap;
+  const minGap = (a, b) => (a.kind === "dummy" || b.kind === "dummy" ? Math.max(16, cfg.nodeSep / 2) : cfg.nodeSep);
+  const sexOf = (id) => persons.get(id)?.sex || "";
+  const seedOf = (id) => Number(persons.get(id)?.layout_order) || 0;
+
+  // 1. Units: couples and remarriage chains share one rank, side by side.
+  const root = new Map();
+  persons.forEach((_, id) => root.set(id, id));
+  const find = (id) => {
+    while (root.get(id) !== id) {
+      root.set(id, root.get(root.get(id)));
+      id = root.get(id);
     }
-  });
-  const unitMembers = {};
-  persons.forEach((node) => { (unitMembers[find(node.id())] ||= []).push(node.id()); });
-  const unitOf = {};
-  const g = new dagre.graphlib.Graph();
-  g.setGraph({ rankdir: "TB", nodesep: cfg.nodeSep, ranksep: cfg.rankSep, ranker: cfg.ranker, marginx: 20, marginy: 20 });
-  g.setDefaultEdgeLabel(() => ({}));
-  for (const [unitId, members] of Object.entries(unitMembers)) {
-    const ordered = orderUnitMembers(members, spouseLinks, nodeById);
-    unitMembers[unitId] = ordered;
-    for (const id of ordered) unitOf[id] = unitId;
-    g.setNode(unitId, { width: ordered.length * cross + (ordered.length - 1) * cfg.coupleGap, height: along });
+    return id;
+  };
+  const spouseLinks = new Map();
+  for (const family of families) {
+    if (family.parents.length !== 2) continue;
+    const [a, b] = family.parents;
+    root.set(find(b), find(a));
+    if (!spouseLinks.has(a)) spouseLinks.set(a, new Set());
+    if (!spouseLinks.has(b)) spouseLinks.set(b, new Set());
+    spouseLinks.get(a).add(b);
+    spouseLinks.get(b).add(a);
   }
-  families.forEach((family) => {
-    const parents = famParents[family.id()];
-    if (!parents.length) return;
-    const parentUnit = unitOf[parents[0]];
-    for (const childId of famChildren[family.id()]) {
-      const childUnit = unitOf[childId];
-      if (!childUnit || childUnit === parentUnit) continue;
-      const onPath = family.edgesTo(nodeById[childId]).some((edge) => edge.data("path") === "true");
-      const existing = g.edge(parentUnit, childUnit);
-      g.setEdge(parentUnit, childUnit, { minlen: 1, weight: (existing ? existing.weight : 0) + (onPath ? 10 : 1) });
-    }
-  });
-  dagre.layout(g);
-  const raw = {};
-  for (const [unitId, members] of Object.entries(unitMembers)) {
-    const box = g.node(unitId);
-    const start = box.x - box.width / 2 + cross / 2;
-    members.forEach((id, index) => { raw[id] = { x: start + index * (cross + cfg.coupleGap), y: box.y }; });
+  const grouped = new Map();
+  persons.forEach((_, id) => pushTo(grouped, find(id), id));
+  const units = [];
+  const unitOf = new Map();
+  for (const members of grouped.values()) {
+    const unit = { kind: "unit", members: orderUnitMembers(members, spouseLinks, sexOf), seed: Math.min(...members.map(seedOf)), rank: 0, x: 0 };
+    unit.width = unit.members.length * cardCross + (unit.members.length - 1) * coupleGap;
+    unit.members.forEach((id) => unitOf.set(id, unit));
+    units.push(unit);
   }
-  families.forEach((family) => {
-    const parents = famParents[family.id()].filter((id) => raw[id]);
-    const children = famChildren[family.id()].filter((id) => raw[id]);
-    if (parents.length >= 2) {
-      const xs = parents.map((id) => raw[id].x);
-      raw[family.id()] = { x: (Math.min(...xs) + Math.max(...xs)) / 2, y: raw[parents[0]].y };
-    } else if (parents.length === 1) {
-      raw[family.id()] = { x: raw[parents[0]].x, y: raw[parents[0]].y + along / 2 + 22 };
-    } else if (children.length) {
-      raw[family.id()] = { x: children.reduce((sum, id) => sum + raw[id].x, 0) / children.length, y: raw[children[0]].y - along / 2 - 22 };
+  const familyUnit = new Map(families.map((family) => [family, unitOf.get(family.parents[0])]));
+
+  // 2. Parent -> child unit links; cycles (impossible data, or a child that
+  // shares a unit with its parents) become outer links instead of vanishing.
+  const links = [];
+  for (const family of families) {
+    family.children.forEach((child, index) => links.push({ family, child, index, from: familyUnit.get(family), to: unitOf.get(child) }));
+  }
+  const outgoing = new Map(units.map((unit) => [unit, []]));
+  const hasIncoming = new Set();
+  for (const link of links) {
+    if (link.from === link.to) continue;
+    outgoing.get(link.from).push(link);
+    hasIncoming.add(link.to);
+  }
+  const visitState = new Map();
+  const cyclic = new Set();
+  const topo = [];
+  const visit = (unit) => {
+    visitState.set(unit, 1);
+    for (const link of outgoing.get(unit)) {
+      const seen = visitState.get(link.to);
+      if (seen === 1) cyclic.add(link);
+      else if (!seen) visit(link.to);
     }
+    visitState.set(unit, 2);
+    topo.push(unit);
+  };
+  [...units]
+    .sort((a, b) => Number(hasIncoming.has(a)) - Number(hasIncoming.has(b)) || a.seed - b.seed)
+    .forEach((unit) => { if (!visitState.get(unit)) visit(unit); });
+  topo.reverse();
+  const forward = links.filter((link) => link.from !== link.to && !cyclic.has(link));
+  const preds = new Map(units.map((unit) => [unit, []]));
+  const succs = new Map(units.map((unit) => [unit, []]));
+  for (const link of forward) {
+    preds.get(link.to).push(link.from);
+    succs.get(link.from).push(link.to);
+  }
+
+  // 3. Generations: longest path from the top, then pull each unit down
+  // toward its nearest children so married-in lines do not float high above.
+  for (const unit of topo) unit.rank = Math.max(0, ...preds.get(unit).map((pred) => pred.rank + 1));
+  for (const unit of [...topo].reverse()) {
+    const below = succs.get(unit);
+    if (below.length) unit.rank = Math.max(unit.rank, Math.min(...below.map((succ) => succ.rank)) - 1);
+  }
+  const minRank = Math.min(...units.map((unit) => unit.rank));
+  units.forEach((unit) => { unit.rank -= minRank; });
+  const maxRank = Math.max(0, ...units.map((unit) => unit.rank));
+  const layers = Array.from({ length: maxRank + 1 }, () => []);
+  units.forEach((unit) => layers[unit.rank].push(unit));
+
+  // 4. Per family: regular children (strictly lower rank, routed through a
+  // dummy chain when more than one rank away) and outer links.
+  const infos = [];
+  const outerLinks = [];
+  for (const family of families) {
+    const unit = familyUnit.get(family);
+    const info = { family, unit, rank: unit.rank, children: [], dummies: new Map(), deepest: unit.rank };
+    for (const link of links.filter((item) => item.family === family)) {
+      if (link.to !== unit && link.to.rank > unit.rank) {
+        info.children.push(link);
+        info.deepest = Math.max(info.deepest, link.to.rank);
+      } else {
+        outerLinks.push(link);
+      }
+    }
+    for (let rank = info.rank + 1; rank < info.deepest; rank += 1) {
+      const dummy = { kind: "dummy", members: [], family, rank, width: TREE_DUMMY_WIDTH, seed: unit.seed, x: 0 };
+      info.dummies.set(rank, dummy);
+      layers[rank].push(dummy);
+    }
+    infos.push(info);
+  }
+
+  // Connections between adjacent ranks, with ports resolved from the current
+  // member order (a unit may be mirrored while ordering).
+  const memberCenter = (index) => index * (cardCross + coupleGap) + cardCross / 2;
+  const portOffset = (end) => {
+    if (end.block.kind === "dummy") return end.block.width / 2;
+    if (end.person) return memberCenter(end.block.members.indexOf(end.person));
+    const indexes = end.family.parents.map((id) => end.block.members.indexOf(id));
+    return indexes.reduce((sum, index) => sum + memberCenter(index), 0) / indexes.length;
+  };
+  const portX = (end) => end.block.x - end.block.width / 2 + portOffset(end);
+  const connections = Array.from({ length: maxRank }, () => []);
+  const upConnections = new Map();
+  const downConnections = new Map();
+  for (const info of infos) {
+    for (let rank = info.rank; rank < info.deepest; rank += 1) {
+      const upper = rank === info.rank ? { block: info.unit, family: info.family } : { block: info.dummies.get(rank) };
+      const lowers = info.children
+        .filter((link) => link.to.rank === rank + 1)
+        .map((link) => ({ block: link.to, person: link.child }));
+      if (info.dummies.has(rank + 1)) lowers.push({ block: info.dummies.get(rank + 1) });
+      for (const lower of lowers) {
+        const connection = { upper, lower, weight: upper.block.kind === "dummy" || lower.block.kind === "dummy" ? 3 : 1 };
+        connections[rank].push(connection);
+        pushTo(downConnections, upper.block, connection);
+        pushTo(upConnections, lower.block, connection);
+      }
+    }
+  }
+
+  const pack = (layer) => {
+    let cursor = 0;
+    layer.forEach((block, index) => {
+      if (index) cursor += minGap(layer[index - 1], block);
+      block.x = cursor + block.width / 2;
+      cursor += block.width;
+    });
+  };
+  const countCrossings = () => {
+    let total = 0;
+    for (const gutter of connections) {
+      const segments = gutter.map((connection) => [portX(connection.upper), portX(connection.lower)]);
+      for (let i = 0; i < segments.length; i += 1) {
+        for (let j = i + 1; j < segments.length; j += 1) {
+          if ((segments[i][0] - segments[j][0]) * (segments[i][1] - segments[j][1]) < 0) total += 1;
+        }
+      }
+    }
+    return total;
+  };
+  // Mirror a unit when its members' parents sit in the opposite order above.
+  const orientUnit = (block) => {
+    if (block.kind !== "unit" || block.members.length < 2) return;
+    const known = block.members
+      .map((id) => (upConnections.get(block) || []).find((connection) => connection.lower.person === id))
+      .map((connection) => (connection ? portX(connection.upper) : null));
+    let ordered = 0;
+    let inverted = 0;
+    for (let i = 0; i < known.length; i += 1) {
+      for (let j = i + 1; j < known.length; j += 1) {
+        if (known[i] === null || known[j] === null) continue;
+        if (known[i] < known[j]) ordered += 1;
+        else if (known[i] > known[j]) inverted += 1;
+      }
+    }
+    if (inverted > ordered) block.members.reverse();
+  };
+  const desiredCenter = (block, connection, fromAbove) => (fromAbove
+    ? portX(connection.upper) - portOffset(connection.lower)
+    : portX(connection.lower) - portOffset(connection.upper)) + block.width / 2;
+
+  // 5. Order units by barycentre sweeps; keep the ordering with fewest crossings.
+  layers.forEach((layer) => {
+    layer.sort((a, b) => a.seed - b.seed);
+    pack(layer);
   });
+  const snapshot = () => ({ layers: layers.map((layer) => [...layer]), members: units.map((unit) => [...unit.members]) });
+  let best = { crossings: countCrossings(), ...snapshot() };
+  for (let iteration = 0; iteration < 24 && best.crossings > 0; iteration += 1) {
+    const down = iteration % 2 === 0;
+    const ranks = down ? layers.map((_, rank) => rank).slice(1) : layers.map((_, rank) => rank).reverse().slice(1);
+    for (const rank of ranks) {
+      const layer = layers[rank];
+      if (down) layer.forEach(orientUnit);
+      for (const block of layer) {
+        const related = (down ? upConnections : downConnections).get(block) || [];
+        block.bary = related.length
+          ? related.reduce((sum, connection) => sum + desiredCenter(block, connection, down), 0) / related.length
+          : block.x;
+      }
+      layer.sort((a, b) => a.bary - b.bary);
+      pack(layer);
+    }
+    const crossings = countCrossings();
+    if (crossings < best.crossings) best = { crossings, ...snapshot() };
+  }
+  best.layers.forEach((layer, rank) => { layers[rank] = layer; pack(layer); });
+  units.forEach((unit, index) => { unit.members = best.members[index]; });
+
+  // 6. Coordinates: parents centred over children and children under their
+  // union, solved per rank with ordering and spacing preserved.
+  for (let iteration = 0; iteration < 60; iteration += 1) {
+    const ranks = layers.map((_, rank) => rank);
+    if (iteration % 2) ranks.reverse();
+    for (const rank of ranks) {
+      const layer = layers[rank];
+      const targets = [];
+      const weights = [];
+      for (const block of layer) {
+        let sum = 0;
+        let weight = 0;
+        for (const connection of upConnections.get(block) || []) {
+          sum += connection.weight * desiredCenter(block, connection, true);
+          weight += connection.weight;
+        }
+        for (const connection of downConnections.get(block) || []) {
+          sum += connection.weight * desiredCenter(block, connection, false);
+          weight += connection.weight;
+        }
+        targets.push(weight ? sum / weight : block.x);
+        weights.push(weight || 1);
+      }
+      placeTreeLayer(layer, targets, weights, minGap);
+    }
+  }
+  const allBlocks = layers.flat();
+  const minX = Math.min(...allBlocks.map((block) => block.x - block.width / 2));
+  allBlocks.forEach((block) => { block.x -= minX; });
+
+  // 7. Union points and horizontal rails; each rail gets its own track in the
+  // gutter so siblings of different families never share a line.
+  const personX = (id) => {
+    const unit = unitOf.get(id);
+    return unit.x - unit.width / 2 + memberCenter(unit.members.indexOf(id));
+  };
+  const unionOf = (info) => {
+    const indexes = info.family.parents.map((id) => info.unit.members.indexOf(id)).sort((a, b) => a - b);
+    const x = indexes.reduce((sum, index) => sum + personX(info.unit.members[index]), 0) / indexes.length;
+    const besideCards = indexes.length === 2 && indexes[1] - indexes[0] === 1;
+    return { x, besideCards };
+  };
+  const intervals = new Map();
+  const claim = (gutter, lo, hi) => {
+    const interval = { lo: Math.min(lo, hi), hi: Math.max(lo, hi), track: 0 };
+    pushTo(intervals, gutter, interval);
+    return interval;
+  };
+  const segments = [];
+  for (const info of infos) {
+    info.union = unionOf(info);
+    for (let rank = info.rank; rank < info.deepest; rank += 1) {
+      const sourceX = rank === info.rank ? info.union.x : info.dummies.get(rank).x;
+      const targets = info.children
+        .filter((link) => link.to.rank === rank + 1)
+        .map((link) => ({ x: personX(link.child), link }));
+      const next = info.dummies.get(rank + 1);
+      segments.push({ info, rank, sourceX, targets, nextX: next ? next.x : null });
+    }
+  }
+  // A drop may land anywhere along its child's card edge.  Keep each drop
+  // clear of other families' verticals in the same gutter, so a rail never
+  // appears to end on a neighbouring family's trunk; an only child drops
+  // straight from the trunk when the card allows it.
+  const dropReach = cardCross / 2 - 18;
+  const verticals = new Map();
+  for (const segment of segments) {
+    pushTo(verticals, segment.rank, { x: segment.sourceX, owner: segment.info });
+    if (segment.nextX !== null) pushTo(verticals, segment.rank, { x: segment.nextX, owner: segment.info });
+  }
+  const placeDrop = (gutter, owner, center, desired) => {
+    const taken = verticals.get(gutter) || [];
+    const free = (x) => taken.every((item) => item.owner === owner || Math.abs(item.x - x) >= TREE_DROP_CLEARANCE);
+    const start = clamp(desired, center - dropReach, center + dropReach);
+    let x = start;
+    for (let step = 0; step <= (2 * dropReach) / 4; step += 1) {
+      const candidates = [start + step * 4, start - step * 4].filter((value) => Math.abs(value - center) <= dropReach);
+      const found = candidates.find(free);
+      if (found !== undefined) { x = found; break; }
+    }
+    pushTo(verticals, gutter, { x, owner });
+    return x;
+  };
+  for (const segment of segments) {
+    const single = segment.targets.length === 1 && segment.nextX === null;
+    for (const target of segment.targets) target.x = placeDrop(segment.rank, segment.info, target.x, single ? segment.sourceX : target.x);
+    const xs = [segment.sourceX, ...segment.targets.map((target) => target.x), ...(segment.nextX !== null ? [segment.nextX] : [])];
+    segment.interval = claim(segment.rank, Math.min(...xs), Math.max(...xs));
+  }
+  const outerBase = -TREE_OUTER_GAP * 2;
+  outerLinks.forEach((link, index) => {
+    const info = infos.find((item) => item.family === link.family);
+    info.union ||= unionOf(info);
+    link.outerX = outerBase - index * TREE_OUTER_GAP;
+    const center = personX(link.child);
+    link.childX = placeDrop(link.to.rank - 1, info, center, center);
+    link.below = claim(info.rank, link.outerX, info.union.x);
+    link.above = claim(link.to.rank - 1, link.outerX, link.childX);
+  });
+  const trackCount = new Map();
+  for (const [gutter, list] of intervals) {
+    const ends = [];
+    list.sort((a, b) => a.lo - b.lo || a.hi - b.hi);
+    for (const interval of list) {
+      let track = ends.findIndex((end) => end + TREE_TRACK_GAP < interval.lo);
+      if (track < 0) track = ends.length;
+      ends[track] = interval.hi;
+      interval.track = track;
+    }
+    trackCount.set(gutter, ends.length);
+  }
+
+  const gutterHeight = (gutter) => Math.max(cfg.rankSep, 2 * TREE_GUTTER_MARGIN + Math.max(0, (trackCount.get(gutter) || 1) - 1) * TREE_TRACK_GAP);
+  const rowTop = [0];
+  for (let rank = 1; rank <= maxRank; rank += 1) rowTop[rank] = rowTop[rank - 1] + cardAlong + gutterHeight(rank - 1);
+  const trackY = (gutter, track) => {
+    if (gutter < 0) return -TREE_GUTTER_MARGIN - track * TREE_TRACK_GAP;
+    const bottom = rowTop[gutter] + cardAlong;
+    if (gutter >= maxRank) return bottom + TREE_GUTTER_MARGIN + track * TREE_TRACK_GAP;
+    const used = Math.max(0, (trackCount.get(gutter) || 1) - 1) * TREE_TRACK_GAP;
+    return bottom + (gutterHeight(gutter) - used) / 2 + track * TREE_TRACK_GAP;
+  };
+  const rowCenter = (rank) => rowTop[rank] + cardAlong / 2;
+
+  // 8. Positions and routes (in layout space: x across, y down the ranks).
   const transform = {
-    TB: ({ x, y }) => ({ x, y }),
-    BT: ({ x, y }) => ({ x, y: -y }),
-    LR: ({ x, y }) => ({ x: y, y: x }),
-    RL: ({ x, y }) => ({ x: -y, y: x }),
-  }[cfg.rankDir] || ((point) => point);
+    TB: ([x, y]) => ({ x, y }),
+    BT: ([x, y]) => ({ x, y: -y }),
+    LR: ([x, y]) => ({ x: y, y: x }),
+    RL: ([x, y]) => ({ x: -y, y: x }),
+  }[cfg.rankDir] || (([x, y]) => ({ x, y }));
   const positions = {};
-  for (const [id, point] of Object.entries(raw)) positions[id] = transform(point);
-  return positions;
+  units.forEach((unit) => unit.members.forEach((id) => { positions[id] = transform([personX(id), rowCenter(unit.rank)]); }));
+  const routes = [];
+  const route = (points, cls, path = false) => routes.push({ points: points.map(transform), cls, path });
+
+  for (const info of infos) {
+    const { family, union } = info;
+    const cardBottom = rowTop[info.rank] + cardAlong;
+    union.y = union.besideCards ? rowCenter(info.rank) : cardBottom + TREE_UNION_DROP;
+    positions[family.id] = transform([union.x, union.y]);
+    family.parents.forEach((parentId, index) => {
+      const x = personX(parentId);
+      const points = union.besideCards
+        ? [[x + Math.sign(union.x - x) * cardCross / 2, union.y], [union.x, union.y]]
+        : [[x, cardBottom], [x, union.y], [union.x, union.y]];
+      route(points, "family-union", family.parentPath[index]);
+    });
+  }
+  const isPathLink = (link) => Boolean(link.family.childPath[link.index]);
+  const pathBelow = (info, rank) => info.children.some((link) => link.to.rank > rank && isPathLink(link));
+  for (const segment of segments) {
+    const { info, rank, sourceX, targets, nextX } = segment;
+    const y = trackY(rank, segment.interval.track);
+    const sourceY = rank === info.rank ? info.union.y : segment.previousY;
+    const xs = [sourceX, ...targets.map((target) => target.x), ...(nextX !== null ? [nextX] : [])];
+    const pathXs = [
+      ...targets.filter((target) => isPathLink(target.link)).map((target) => target.x),
+      ...(nextX !== null && pathBelow(info, rank + 1) ? [nextX] : []),
+    ];
+    const spans = [[false, xs], ...(pathXs.length ? [[true, [sourceX, ...pathXs]]] : [])];
+    for (const [highlight, spanXs] of spans) {
+      route([[sourceX, sourceY], [sourceX, y]], "family-trunk", highlight);
+      const lo = Math.min(...spanXs);
+      const hi = Math.max(...spanXs);
+      if (hi - lo > 0.5) route([[lo, y], [hi, y]], "family-rail", highlight);
+    }
+    for (const target of targets) route([[target.x, y], [target.x, rowTop[rank + 1]]], "family-trunk", isPathLink(target.link));
+    const following = segments.find((item) => item.info === info && item.rank === rank + 1);
+    if (following) following.previousY = y;
+  }
+  for (const link of outerLinks) {
+    const info = infos.find((item) => item.family === link.family);
+    const belowY = trackY(info.rank, link.below.track);
+    const aboveY = trackY(link.to.rank - 1, link.above.track);
+    route([
+      [info.union.x, info.union.y],
+      [info.union.x, belowY],
+      [link.outerX, belowY],
+      [link.outerX, aboveY],
+      [link.childX, aboveY],
+      [link.childX, rowTop[link.to.rank]],
+    ], "family-backlink", isPathLink(link));
+  }
+  routes.sort((a, b) => Number(a.path) - Number(b.path));
+
+  return {
+    positions,
+    routes,
+    report: {
+      people: persons.size,
+      families: families.length,
+      parentChildLinks: links.length,
+      longLinks: infos.reduce((sum, info) => sum + info.children.filter((link) => link.to.rank - info.rank > 1).length, 0),
+      outerLinks: outerLinks.length,
+      generations: maxRank + 1,
+      crossings: best.crossings,
+    },
+  };
+}
+
+function treeUsesConnectors() {
+  return state.viewMode === "tree" && state.layout.tree.engine !== "force";
+}
+
+function renderTreeConnectors() {
+  if (!treeConnectors || !state.cy || !treeUsesConnectors()) return;
+  const cy = state.cy;
+  const zoom = cy.zoom();
+  const pan = cy.pan();
+  treeConnectors.replaceChildren();
+  treeConnectors.setAttribute("viewBox", `0 0 ${cy.width()} ${cy.height()}`);
+  treeConnectors.classList.remove("hidden");
+  for (const item of state.treeRoutes || []) {
+    const element = document.createElementNS(SVG_NS, "path");
+    element.setAttribute("d", item.points
+      .map((point, index) => `${index ? "L" : "M"}${(point.x * zoom + pan.x).toFixed(1)},${(point.y * zoom + pan.y).toFixed(1)}`)
+      .join(" "));
+    element.setAttribute("class", item.path ? `${item.cls} path-connector` : item.cls);
+    treeConnectors.append(element);
+  }
+}
+
+function syncTreeConnectorLayer() {
+  if (!state.cy || !treeConnectors) return;
+  const connectors = treeUsesConnectors();
+  state.cy.edges().not('[kind = "order"]').toggleClass("tree-connector-hidden", connectors);
+  // Routed connectors belong to the computed layout, so cards stay put; a drag
+  // on a card pans the canvas instead.
+  state.cy.autoungrabify(connectors);
+  treeConnectors.classList.toggle("hidden", !connectors);
+  if (connectors) requestAnimationFrame(renderTreeConnectors);
+  else treeConnectors.replaceChildren();
+}
+
+function renderGraphView() {
+  syncCanvasSurface();
+  if (state.viewMode === "two-way-fan") {
+    syncTreeConnectorLayer();
+    renderFan();
+    fanFit();
+    return;
+  }
+  if (state.viewMode === "couple-star") {
+    const { elements, positions } = buildStarElements(state.graphElements);
+    setCyElements(elements);
+    applyEdgeStyle();
+    state.cy.resize();
+    state.cy.layout({ name: "preset", positions: (node) => positions[node.id()] || { x: 0, y: 0 }, fit: true, padding: 50, animate: false }).run();
+    syncTreeConnectorLayer();
+    return;
+  }
+  state.treeModel = prepareTreeElements(state.graphElements);
+  setCyElements(state.treeModel.elements);
+  state.cy.resize();
+  runTreeLayout();
+}
+
+function applyEdgeStyle() {
+  if (!state.cy) return;
+  // Cytoscape edges are only drawn in the star and force views.
+  state.cy.style().selector('edge[kind = "child"]').style({ "curve-style": "straight" }).update();
 }
 
 function runTreeLayout() {
   if (!state.cy || state.viewMode !== "tree") return;
   const cfg = state.layout.tree;
-  applyEdgeStyle("tree");
+  applyEdgeStyle();
+  state.treeRoutes = [];
   let layout;
   if (cfg.engine === "force") {
     layout = state.cy.elements().not('edge[kind = "order"]').layout({
@@ -1522,10 +2066,18 @@ function runTreeLayout() {
       numIter: 2500,
     });
   } else {
-    const positions = coupleTreePositions(cfg);
-    layout = state.cy.layout({ name: "preset", positions: (node) => positions[node.id()] || { x: 0, y: 0 }, fit: false, animate: false });
+    if (!state.treeModel) state.treeModel = prepareTreeElements(state.graphElements);
+    const persons = new Map();
+    state.cy.nodes('[kind = "person"]').forEach((node) => persons.set(node.id(), node.data()));
+    const result = familyTreeLayout(persons, state.treeModel.families, cfg);
+    state.treeRoutes = result.routes;
+    state.treeReport = { ...result.report, unbackedGraphEdges: state.treeModel.unbacked.length };
+    layout = state.cy.layout({ name: "preset", positions: (node) => result.positions[node.id()] || { x: 0, y: 0 }, fit: false, animate: false });
   }
-  layout.one("layoutstop", fitGraphToState);
+  layout.one("layoutstop", () => {
+    syncTreeConnectorLayer();
+    fitGraphToState();
+  });
   layout.run();
 }
 
@@ -1549,32 +2101,30 @@ function hasKnownParents(people, personId) {
   return Boolean(person && ((person.father_id && people[person.father_id]) || (person.mother_id && people[person.mother_id])));
 }
 
-function ancestorSlots(people, generations, sweep, withEmpty) {
-  const roots = [state.focusId, state.viewPartnerId].filter((id) => id && people[id]);
+function ancestorSlots(people, generations, sweep, withEmpty, partnerSide = "auto") {
+  let roots = [state.focusId, state.viewPartnerId].filter((id) => id && people[id]);
+  if (partnerSide === "never") roots = roots.slice(0, 1);
+  // "auto": a partner without recorded parents would only add a dead-end half
+  // to the centre, so show just the person whose ancestry the chart contains.
+  if (roots.length > 1 && partnerSide === "auto") {
+    const withAncestry = roots.filter((id) => hasKnownParents(people, id));
+    if (withAncestry.length === 1) roots = withAncestry;
+  }
   const couple = roots.length > 1;
   const centreSectors = rootSectors(sweep, couple);
-  let sectors = centreSectors;
+  const sectors = centreSectors;
   let lineGen = 2;
-  if (couple) {
-    const withAncestry = roots.map((id) => hasKnownParents(people, id));
-    // When only one spouse has recorded ancestors, give that line the whole chart.
-    if (withAncestry[0] !== withAncestry[1]) {
-      const full = rootSectors(sweep, false)[0];
-      sectors = withAncestry.map((has) => (has ? full : [270, 270]));
-    } else {
-      lineGen = 1;
-    }
-  }
+  if (couple) lineGen = 1;
   const slots = [];
   const walk = (personId, gen, a, b, line, childId) => {
     const person = people[personId];
-    slots.push({ pid: personId, person, gen, a, b, line, childId, known: true });
+    slots.push({ pid: personId, person, gen, a, b, line, span: lineSpan(gen, lineGen), childId, known: true });
     if (gen >= generations) return;
     const mid = (a + b) / 2;
     [[person.father_id, a, mid, 0], [person.mother_id, mid, b, 1]].forEach(([parentId, start, end, side]) => {
       const nextLine = gen < lineGen ? line * 2 + side : line;
       if (parentId && people[parentId]) walk(parentId, gen + 1, start, end, nextLine, personId);
-      else if (withEmpty) slots.push({ pid: "", person: null, gen: gen + 1, a: start, b: end, line: nextLine, childId: personId, known: false });
+      else if (withEmpty) slots.push({ pid: "", person: null, gen: gen + 1, a: start, b: end, line: nextLine, span: lineSpan(gen + 1, lineGen), childId: personId, known: false });
     });
   };
   roots.forEach((rootId, index) => walk(rootId, 0, sectors[index][0], sectors[index][1], lineGen === 1 ? index : 0, ""));
@@ -1584,6 +2134,21 @@ function ancestorSlots(people, generations, sweep, withEmpty) {
     [slot.a, slot.b] = centreSectors[index];
   }
   return { roots, slots };
+}
+
+// Before the generation where the four colour lines split, a slot sits above
+// several lines (a parent above both of their own parents' lines), so it
+// takes the blend of those lines instead of borrowing one of them.
+function lineSpan(gen, lineGen) {
+  return gen < lineGen ? 2 ** (lineGen - gen) : 1;
+}
+
+function slotLineColor(slot) {
+  const span = slot.span || 1;
+  const colors = Array.from({ length: span }, (_, k) => FAN_LINE_COLORS[(slot.line * span + k) % FAN_LINE_COLORS.length]);
+  if (colors.length === 1) return colors[0];
+  const channel = (shift) => Math.round(colors.reduce((sum, hex) => sum + ((parseInt(hex.slice(1), 16) >> shift) & 255), 0) / colors.length);
+  return `#${[16, 8, 0].map((shift) => channel(shift).toString(16).padStart(2, "0")).join("")}`;
 }
 
 function polar(radius, degrees) {
@@ -1630,7 +2195,7 @@ function starSlots(people, generations, sweep) {
   const bothLines = roots.length > 1 && roots.every((id) => hasKnownParents(people, id));
   const lineGen = bothLines ? 1 : 2;
   const walk = (personId, gen, a, b, line, childId, trail) => {
-    slots.push({ pid: personId, person: people[personId], gen, a, b, line, childId });
+    slots.push({ pid: personId, person: people[personId], gen, a, b, line, span: lineSpan(gen, lineGen), childId });
     if (gen >= generations) return;
     const parents = parentsOf(personId).filter((id) => !trail.has(id));
     const weights = parents.map((id) => weight(id, gen + 1, new Set([...trail, id])));
@@ -1680,7 +2245,7 @@ function buildStarElements(elements) {
     if (placed.has(key)) return;
     placed.add(key);
     positions[key] = point;
-    const lineColor = slot.gen > 0 ? FAN_LINE_COLORS[slot.line % FAN_LINE_COLORS.length] : undefined;
+    const lineColor = slot.gen > 0 ? slotLineColor(slot) : undefined;
     result.push({ data: { ...slot.person, id: key, w: card.w, h: card.h, fs: card.fs, tw: card.w - 18, ...(lineColor ? { line_color: lineColor } : {}),
       display_label: [slot.person.label, shortDates(slot.person.dates)].filter(Boolean).join("\n") } });
   };
@@ -1725,6 +2290,10 @@ function svgEl(name, attrs = {}, parent = null) {
 function wedgePath(inner, outer, a, b) {
   const lo = Math.min(a, b);
   const hi = Math.max(a, b);
+  if (hi - lo >= 359.999 && inner <= 0) {
+    // A whole disc: one circle, not two half-pies with a seam through the middle.
+    return `M${outer} 0 A${outer} ${outer} 0 1 1 ${-outer} 0 A${outer} ${outer} 0 1 1 ${outer} 0 Z`;
+  }
   if (hi - lo >= 359.999) {
     return `${wedgePath(inner, outer, lo, lo + 180)} ${wedgePath(inner, outer, lo + 180, hi)}`;
   }
@@ -1751,13 +2320,60 @@ function fanFill(slot, cfg) {
   if (slot.gen === 0) return "#fff2cc";
   if (cfg.colorBy === "confidence") return FAN_CONFIDENCE_COLORS[slot.person.confidence] || "#e3dccf";
   if (cfg.colorBy === "generation") return slot.gen % 2 ? "#ecd6b0" : "#f6e9d2";
-  return tint(FAN_LINE_COLORS[slot.line % FAN_LINE_COLORS.length], Math.min(0.12 * (slot.gen - 1), 0.66));
+  return tint(slotLineColor(slot), Math.min(0.12 * (slot.gen - 1), 0.66));
+}
+
+let fanMeasureContext = null;
+
+// Wrap a label into whole-word lines and choose the largest font size whose
+// block fits a box of `length` (along the text) by `thickness` (across lines).
+function fitFanLabel(groups, length, thickness, maxFont, minFont = 5) {
+  fanMeasureContext ||= document.createElement("canvas").getContext("2d");
+  const family = getComputedStyle(fanChart).fontFamily || "serif";
+  const lineHeight = 1.12;
+  const width = (text, size, bold) => {
+    fanMeasureContext.font = `${bold ? 700 : 400} ${size}px ${family}`;
+    return fanMeasureContext.measureText(text).width;
+  };
+  const wrap = (size) => {
+    const lines = [];
+    for (const group of groups) {
+      let current = "";
+      for (const word of group.words) {
+        const candidate = current ? `${current} ${word}` : word;
+        if (current && width(candidate, size, group.bold) > length) {
+          lines.push({ text: current, cls: group.cls, bold: group.bold });
+          current = word;
+        } else {
+          current = candidate;
+        }
+      }
+      if (current) lines.push({ text: current, cls: group.cls, bold: group.bold });
+    }
+    return lines;
+  };
+  for (let size = maxFont; size >= minFont; size -= 0.25) {
+    const lines = wrap(size);
+    const fits = lines.length * size * lineHeight <= thickness
+      && lines.every((line) => width(line.text, size, line.bold) <= length);
+    if (fits) return { size, lines, lineHeight };
+  }
+  // Last resort at the smallest size: keep as many lines as fit and shorten
+  // the overflowing ones, so a label is never silently dropped.
+  const size = minFont;
+  const capacity = Math.max(1, Math.floor(thickness / (size * lineHeight)));
+  const lines = wrap(size).slice(0, capacity).map((line) => {
+    let text = line.text;
+    while (text.length > 1 && width(text, size, line.bold) > length) text = `${text.slice(0, -2)}…`;
+    return { ...line, text };
+  });
+  return { size, lines, lineHeight };
 }
 
 function renderFan() {
   const cfg = state.layout.fan;
   const people = ancestorPeople(state.graphElements);
-  const { slots } = ancestorSlots(people, cfg.generations, cfg.sweep, cfg.showEmpty);
+  const { slots } = ancestorSlots(people, cfg.generations, cfg.sweep, cfg.showEmpty, cfg.partnerSide);
   const centre = 112;
   fanChart.replaceChildren();
   const root = svgEl("g", { class: "fan-root" }, fanChart);
@@ -1777,37 +2393,34 @@ function renderFan() {
     let length;
     let thickness;
     if (slot.gen === 0) {
-      anchor = polar(centre * 0.5, mid);
+      // A single centre person gets the whole disc; a couple shares it.
+      const whole = Math.abs(slot.b - slot.a) >= 359;
+      anchor = whole ? { x: 0, y: 0 } : polar(centre * 0.5, mid);
       rotation = 0;
-      length = centre * 0.9;
-      thickness = centre * 1.1;
+      length = whole ? centre * 1.55 : centre * 0.85;
+      thickness = whole ? centre * 1.3 : centre * 1.1;
     } else {
       const radius = (inner + outer) / 2;
       anchor = polar(radius, mid);
       const arc = radius * span;
       const tangential = slot.gen <= 2 && arc > cfg.ringWidth;
       rotation = tangential ? readableRotation(mid + 90) : readableRotation(mid);
-      length = tangential ? arc * 0.88 : cfg.ringWidth - 10;
-      thickness = tangential ? cfg.ringWidth - 10 : arc * 0.86;
+      // Radial labels stack their lines across the wedge, which is narrowest
+      // at its inner edge, so measure the available width there.
+      length = tangential ? arc * 0.88 : cfg.ringWidth - 12;
+      thickness = tangential ? cfg.ringWidth - 12 : (inner + cfg.ringWidth * 0.2) * span * 0.88;
     }
-    const lines = dates ? 2.5 : 1.3;
-    const fontSize = Math.max(5, Math.min(13 - Math.max(0, slot.gen - 2), thickness / lines));
-    if (fontSize < 5.5 || length < 14) continue;
-    const maxChars = Math.max(3, Math.floor(length / (fontSize * 0.56)));
-    const fit = (text) => (text.length > maxChars ? `${text.slice(0, maxChars - 1)}…` : text);
-    const text = svgEl("text", { transform: `translate(${anchor.x} ${anchor.y}) rotate(${rotation})`, "font-size": fontSize.toFixed(1), "text-anchor": "middle" }, group);
-    const label = slot.person.label || "";
-    const nameLines = slot.gen === 0 && label.includes(" ") ? [label.slice(0, label.lastIndexOf(" ")), label.slice(label.lastIndexOf(" ") + 1)] : [label];
-    const totalLines = nameLines.length + (dates ? 1 : 0);
-    nameLines.forEach((line, index) => {
-      const dy = index === 0 ? `${(-(totalLines - 1) * 0.6 + 0.35).toFixed(2)}em` : "1.2em";
-      const name = svgEl("tspan", { x: 0, dy, class: "fan-name" }, text);
-      name.textContent = fit(line);
+    const maxFont = slot.gen === 0 ? 16 : 14;
+    if (length < 14 || thickness < 5) continue;
+    const groups = [{ words: (slot.person.label || "").split(/\s+/).filter(Boolean), cls: "fan-name", bold: true }];
+    if (dates) groups.push({ words: dates.split(/\s+/).filter(Boolean), cls: "fan-dates", bold: false });
+    const label = fitFanLabel(groups, length, thickness, maxFont);
+    const text = svgEl("text", { transform: `translate(${anchor.x} ${anchor.y}) rotate(${rotation})`, "font-size": label.size.toFixed(2), "text-anchor": "middle" }, group);
+    const first = (-(label.lines.length - 1) * label.lineHeight) / 2 + 0.35;
+    label.lines.forEach((line, index) => {
+      const tspan = svgEl("tspan", { x: 0, dy: `${(index ? label.lineHeight : first).toFixed(2)}em`, class: line.cls }, text);
+      tspan.textContent = line.text;
     });
-    if (dates) {
-      const dateLine = svgEl("tspan", { x: 0, dy: "1.2em", class: "fan-dates" }, text);
-      dateLine.textContent = fit(dates);
-    }
   }
   const deepest = slots.reduce((max, slot) => Math.max(max, slot.gen), 0);
   state.fanRadius = centre + Math.max(1, deepest) * cfg.ringWidth + 40;
@@ -1893,8 +2506,6 @@ const LAYOUT_CONTROLS = {
     { key: "rankSep", label: "Generation spacing", type: "range", min: 50, max: 320, step: 10, when: (cfg) => cfg.engine === "dagre" },
     { key: "nodeSep", label: "Family spacing", type: "range", min: 10, max: 220, step: 5, when: (cfg) => cfg.engine === "dagre" },
     { key: "coupleGap", label: "Spouse gap", type: "range", min: 28, max: 140, step: 2, when: (cfg) => cfg.engine === "dagre" },
-    { key: "ranker", label: "Generation ranking", type: "select", when: (cfg) => cfg.engine === "dagre", options: [["network-simplex", "Balanced"], ["tight-tree", "Compact"], ["longest-path", "Longest path"]] },
-    { key: "edgeStyle", label: "Lines", type: "segmented", when: (cfg) => cfg.engine === "dagre", options: [["taxi", "Elbow"], ["bezier", "Curved"], ["straight", "Straight"]] },
     { key: "repulsion", label: "Repelling power", type: "range", min: 1000, max: 60000, step: 1000, when: (cfg) => cfg.engine === "force" },
     { key: "edgeLength", label: "Link length", type: "range", min: 40, max: 400, step: 10, when: (cfg) => cfg.engine === "force" },
     { key: "gravity", label: "Gravity", type: "range", min: 0, max: 1.5, step: 0.05, when: (cfg) => cfg.engine === "force" },
@@ -1911,6 +2522,7 @@ const LAYOUT_CONTROLS = {
     { key: "ringWidth", label: "Ring width", type: "range", min: 50, max: 180, step: 5 },
     { key: "colorBy", label: "Colour by", type: "segmented", options: [["line", "Line"], ["confidence", "Evidence"], ["generation", "Generation"]] },
     { key: "showDates", label: "Show dates", type: "toggle" },
+    { key: "partnerSide", label: "Partner's side", type: "segmented", options: [["auto", "If known"], ["always", "Always"], ["never", "Never"]] },
     { key: "showEmpty", label: "Show missing ancestors", type: "toggle" },
   ],
 };
@@ -2048,6 +2660,86 @@ for (const button of viewButtons) {
   });
 }
 
+function personLabel(personId) {
+  return state.people.find((person) => person.id === personId)?.label || personId;
+}
+
+function personName(personId) {
+  const person = state.people.find((item) => item.id === personId);
+  return person?.name || person?.label || personId;
+}
+
+// One picker for both kinds of route: lines of descent from the centre person
+// (kept inside the family view) and anyone else in the file (whole tree).
+function renderRouteOptions(branchOptions) {
+  state.branchOptions = branchOptions;
+  routeSelect.replaceChildren(new Option(state.displayAll ? "Choose anyone…" : "Choose a person or line…", ""));
+  if (!state.displayAll && branchOptions.length) {
+    const lines = document.createElement("optgroup");
+    lines.label = "Lines of descent";
+    for (const option of branchOptions) {
+      const label = option.root_id === option.target_id
+        ? personLabel(option.target_id)
+        : `${personName(option.root_id)}'s line → ${personLabel(option.target_id)}`;
+      lines.append(new Option(label, `branch:${option.target_id}`));
+    }
+    routeSelect.append(lines);
+  }
+  const everyone = document.createElement("optgroup");
+  everyone.label = "Anyone in this file";
+  for (const person of state.people) {
+    if (person.id !== state.focusId) everyone.append(new Option(person.label, `trace:${person.id}`));
+  }
+  routeSelect.append(everyone);
+  routeSelect.value = state.branchTargetId ? `branch:${state.branchTargetId}` : state.traceTargetId ? `trace:${state.traceTargetId}` : "";
+}
+
+function viewCaptionText() {
+  if (state.viewMode === "couple-star") return "Star: the centred couple in the middle, each ancestral line radiating outward.";
+  if (state.viewMode === "two-way-fan") return "Fan: ancestors of the centred couple as rings, parents innermost.";
+  if (state.displayAll) return "Whole tree: every connected person in this file. Double-click anyone to re-centre.";
+  const side = {
+    both: "both sides", father: "father's side", mother: "mother's side", patriline: "direct male line", matriline: "direct female line",
+  }[state.family.ancestorSide] || "both sides";
+  const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+  return `Family: ${plural(state.family.ancestorDepth, "generation")} up (${side}), ${plural(state.family.descendantDepth, "generation")} down. Double-click anyone to re-centre.`;
+}
+
+function syncToolbar(routeFound = null) {
+  const tree = state.viewMode === "tree";
+  for (const button of scopeButtons) {
+    const active = (button.dataset.scope === "all") === state.displayAll;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+  }
+  scopeSwitch.classList.toggle("hidden", !tree);
+  familyTools.classList.toggle("hidden", !tree || state.displayAll);
+  ancestorSideSelect.value = state.family.ancestorSide;
+  ancestorSiblingsToggle.checked = state.family.ancestorSiblings;
+  for (const key of Object.keys(FAMILY_DEPTH_LIMITS)) document.getElementById(`${key}Value`).textContent = String(state.family[key]);
+  for (const button of stepperButtons) {
+    const [low, high] = FAMILY_DEPTH_LIMITS[button.dataset.step];
+    const next = state.family[button.dataset.step] + Number(button.dataset.delta);
+    button.disabled = next < low || next > high;
+  }
+  routeTools.classList.toggle("hidden", !tree);
+  const targetId = state.branchTargetId || state.traceTargetId;
+  const active = tree && Boolean(targetId);
+  routeBar.classList.toggle("route-active", active);
+  routeOnlyLabel.classList.toggle("hidden", !active);
+  routeClearBtn.classList.toggle("hidden", !active);
+  branchOnlyToggle.disabled = !active;
+  viewCaption.textContent = viewCaptionText();
+  if (!active) {
+    branchHint.textContent = "";
+    branchHint.classList.remove("route-missing");
+  } else if (routeFound !== null) {
+    const steps = state.cy ? state.cy.nodes('[kind = "person"][path = "true"]').length : 0;
+    branchHint.textContent = routeFound ? `${steps} people on the route` : "No relationship route found";
+    branchHint.classList.toggle("route-missing", !routeFound);
+  }
+}
+
 async function refreshGraph() {
   const params = new URLSearchParams({
     focus_id: state.focusId,
@@ -2056,6 +2748,10 @@ async function refreshGraph() {
     view_mode: state.viewMode,
     branch_only: String(state.branchOnly),
     display_all: String(state.displayAll),
+    ancestor_side: state.family.ancestorSide,
+    ancestor_depth: String(state.family.ancestorDepth),
+    descendant_depth: String(state.family.descendantDepth),
+    ancestor_siblings: String(state.family.ancestorSiblings),
   });
   const { payload } = await fetchJson(`/api/graph?${params.toString()}`);
   const elements = payload.elements.map((element) => {
@@ -2064,14 +2760,7 @@ async function refreshGraph() {
   });
   state.viewPartnerId = payload.view_partner_id || "";
 
-  setOptions(branchSelect, payload.branch_options || [], state.branchTargetId, true);
-  setOptions(traceSelect, state.people, state.traceTargetId, true);
-  branchSelect.disabled = state.displayAll;
-  traceSelect.disabled = state.displayAll;
-  branchOnlyToggle.disabled = state.displayAll || !(state.branchTargetId || state.traceTargetId);
-  branchHint.textContent = state.displayAll
-    ? "Display all shows the full connected structure."
-    : (payload.branch_found ? "" : (state.branchTargetId || state.traceTargetId) ? "No relationship route was found." : "");
+  renderRouteOptions(payload.branch_options || []);
 
   clearCoupleHighlight();
   state.graphElements = classifyEdges(elements);
@@ -2084,13 +2773,20 @@ async function refreshGraph() {
   markSelected(state.focusId);
   showPersonPanel(false);
   focusSelect.value = state.focusId;
+  syncToolbar(payload.branch_found);
 }
 
 async function bootstrap(preserveFocus = false) {
   const { payload } = await fetchJson("/api/bootstrap");
   state.people = payload.people;
+  // The server falls back to genealogy.json for a file that is not a family
+  // database; keep the address bar in step with what is actually loaded.
+  if (payload.active_data_file && payload.active_data_file !== state.dataFile) {
+    window.history.replaceState({}, "", `${window.location.pathname}?data=${encodeURIComponent(payload.active_data_file)}`);
+  }
   state.dataFile = payload.active_data_file || state.dataFile;
   setOptions(dataFileSelect, (payload.data_files || []).map((name) => ({ id: name, label: name })), state.dataFile);
+  dataFileSelect.closest("label")?.classList.toggle("hidden", (payload.data_files || []).length < 2);
   state.reviewTotal = payload.review_total || 0;
   reviewModeCount.textContent = state.reviewTotal ? String(state.reviewTotal) : "";
   if (!preserveFocus || !state.people.some((person) => person.id === state.focusId)) {
@@ -2188,29 +2884,68 @@ displayAllToggle.addEventListener("change", async () => {
   await refreshGraph();
 });
 
-branchSelect.addEventListener("change", async () => {
+routeSelect.addEventListener("change", async () => {
   if (state.linkedEventsView) return;
   if (!canDiscardPersonEdits()) {
-    branchSelect.value = state.branchTargetId;
+    renderRouteOptions(state.branchOptions);
     return;
   }
-  state.branchTargetId = branchSelect.value;
-  state.traceTargetId = "";
-  // Choosing a branch highlights its route. Isolation is deliberately a
-  // separate, opt-in action controlled by the checkbox.
+  const [kind, personId = ""] = routeSelect.value.split(":");
+  state.branchTargetId = kind === "branch" ? personId : "";
+  state.traceTargetId = kind === "trace" ? personId : "";
+  // A line of descent extends the centred family view; a route to anyone else
+  // runs through the whole connected tree, so the scope follows the choice.
+  if (kind === "branch") state.displayAll = false;
+  if (kind === "trace") state.displayAll = true;
+  displayAllToggle.checked = state.displayAll;
   state.branchOnly = false;
   branchOnlyToggle.checked = false;
   await refreshGraph();
 });
 
-traceSelect.addEventListener("change", async () => {
-  if (state.linkedEventsView || !canDiscardPersonEdits()) return;
-  state.traceTargetId = traceSelect.value;
+routeClearBtn.addEventListener("click", async () => {
+  if (!canDiscardPersonEdits()) return;
   state.branchTargetId = "";
+  state.traceTargetId = "";
   state.branchOnly = false;
   branchOnlyToggle.checked = false;
   await refreshGraph();
 });
+
+async function updateFamilySettings(patch) {
+  if (!canDiscardPersonEdits()) {
+    syncToolbar();
+    return;
+  }
+  state.family = { ...state.family, ...patch };
+  saveFamilySettings();
+  await refreshGraph();
+}
+
+ancestorSideSelect.addEventListener("change", () => updateFamilySettings({ ancestorSide: ancestorSideSelect.value }));
+ancestorSiblingsToggle.addEventListener("change", () => updateFamilySettings({ ancestorSiblings: ancestorSiblingsToggle.checked }));
+for (const button of stepperButtons) {
+  button.addEventListener("click", () => {
+    const key = button.dataset.step;
+    const [low, high] = FAMILY_DEPTH_LIMITS[key];
+    const value = Math.max(low, Math.min(high, state.family[key] + Number(button.dataset.delta)));
+    if (value !== state.family[key]) updateFamilySettings({ [key]: value });
+  });
+}
+
+for (const button of scopeButtons) {
+  button.addEventListener("click", async () => {
+    const all = button.dataset.scope === "all";
+    if (all === state.displayAll || !canDiscardPersonEdits()) return;
+    state.displayAll = all;
+    displayAllToggle.checked = all;
+    state.branchTargetId = "";
+    state.traceTargetId = "";
+    state.branchOnly = false;
+    branchOnlyToggle.checked = false;
+    await refreshGraph();
+  });
+}
 
 viewModeSelect.addEventListener("change", async () => {
   state.viewMode = viewModeSelect.value;
@@ -2311,21 +3046,6 @@ if (closeEditBtn) {
   });
 }
 
-if (fullTreeBtn) {
-  fullTreeBtn.addEventListener("click", async () => {
-    if (!canDiscardPersonEdits()) return;
-    state.displayAll = !state.displayAll;
-    displayAllToggle.checked = state.displayAll;
-    fullTreeBtn.classList.toggle("active", state.displayAll);
-    if (state.displayAll) {
-      state.branchTargetId = "";
-      state.traceTargetId = "";
-      branchOnlyToggle.checked = false;
-      state.branchOnly = false;
-    }
-    await refreshGraph();
-  });
-}
 leftResizer.addEventListener("pointerdown", () => beginResize("left"));
 rightResizer.addEventListener("pointerdown", () => beginResize("right"));
 for (const [resizer, side, direction] of [[leftResizer, "left", 1], [rightResizer, "right", -1]]) {

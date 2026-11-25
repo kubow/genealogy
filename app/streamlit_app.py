@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import html
+import json
 from pathlib import Path
 import sys
 
@@ -27,6 +28,15 @@ from app.genealogy_core import (
 )
 from scripts.genealogy_builder import DATA_DIR
 
+
+
+def is_genealogy_database(path: Path) -> bool:
+    """Only family databases (an object with a people list) belong in the selector."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return isinstance(data, dict) and isinstance(data.get("people"), list)
 
 def render_streamlit_tree(elements: list[dict], *, height: int = 760) -> None:
     node_map = {}
@@ -166,7 +176,7 @@ def render_streamlit_tree(elements: list[dict], *, height: int = 760) -> None:
 def main() -> None:
     st.set_page_config(page_title="Genealogy Tree", layout="wide")
 
-    data_files = sorted(DATA_DIR.glob("*.json"), key=lambda path: (path.name != "genealogy.json", path.name.lower()))
+    data_files = sorted((path for path in DATA_DIR.glob("*.json") if is_genealogy_database(path)), key=lambda path: (path.name != "genealogy.json", path.name.lower()))
     if not data_files:
         st.error(f"No JSON database found in {DATA_DIR}.")
         return

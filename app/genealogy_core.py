@@ -11,6 +11,7 @@ from scripts.genealogy_builder import DATA_DIR, ROOT, find_person_candidates, lo
 # the branch selector, and the overview mode still exposes the connected graph.
 DEFAULT_ANCESTOR_DEPTH = 2
 DEFAULT_DESCENDANT_DEPTH = 1
+ANCESTOR_SIDES = {"both", "father", "mother", "patriline", "matriline"}
 REVIEW_PROVENANCES = {"myheritage"}
 REVIEW_CONFIDENCES = {"possible", "open"}
 
@@ -408,7 +409,18 @@ def build_family_graph_elements(
     descendant_depth: int,
     branch_target_id: str = "",
     branch_only: bool = False,
+    ancestor_side: str = "both",
+    ancestor_siblings: bool = False,
 ) -> tuple[list[dict[str, Any]], bool]:
+    """Ancestors and descendants around ``person_id``.
+
+    ``ancestor_side`` limits which ancestral lines are followed. Both parents
+    are still drawn at every step, only the recursion is restricted:
+    "both" follows everyone, "father"/"mother" follow only that side of the
+    centre person, "patriline"/"matriline" follow the direct male/female line
+    at every generation. ``ancestor_siblings`` adds the full siblings of every
+    ancestor (aunts, uncles, great-aunts...), not just of the centre person.
+    """
     node_defs: dict[str, dict[str, Any]] = {}
     family_defs: set[str] = set()
     edge_defs: set[tuple[str, str]] = set()
@@ -460,7 +472,7 @@ def build_family_graph_elements(
         left_pid, right_pid = ordered_partner_ids(left_pid, right_pid, people_by_id)
         order_edges.add((f"person:{left_pid}", f"person:{right_pid}"))
 
-    def walk_ancestors(target_id: str, depth: int, include_siblings: bool) -> None:
+    def walk_ancestors(target_id: str, depth: int, include_siblings: bool, side: str) -> None:
         person = people_by_id.get(target_id)
         if not person:
             return
@@ -488,10 +500,15 @@ def build_family_graph_elements(
         for child_id in child_ids:
             add_person(child_id)
             add_edge(family_key, f"person:{child_id}")
-        if father_id:
-            walk_ancestors(father_id, depth - 1, False)
-        if mother_id:
-            walk_ancestors(mother_id, depth - 1, False)
+        follow_father = side in {"both", "father", "patriline"}
+        follow_mother = side in {"both", "mother", "matriline"}
+        # "father"/"mother" only choose a side at the centre person; above
+        # that the chosen parent's whole ancestry is shown.
+        next_side = "both" if side in {"father", "mother"} else side
+        if father_id and follow_father:
+            walk_ancestors(father_id, depth - 1, ancestor_siblings, next_side)
+        if mother_id and follow_mother:
+            walk_ancestors(mother_id, depth - 1, ancestor_siblings, next_side)
 
     def walk_descendants(target_id: str, depth: int) -> None:
         if depth <= 0 or target_id not in people_by_id:
@@ -511,7 +528,7 @@ def build_family_graph_elements(
                 add_edge(family_key, f"person:{child_id}")
                 walk_descendants(child_id, depth - 1)
 
-    walk_ancestors(person_id, ancestor_depth, True)
+    walk_ancestors(person_id, ancestor_depth, True, ancestor_side if ancestor_side in ANCESTOR_SIDES else "both")
     walk_descendants(person_id, descendant_depth)
 
     path_nodes: set[str] = set()
@@ -620,11 +637,16 @@ def build_all_graph_elements(
         order_edges.add((f"person:{left_pid}", f"person:{right_pid}"))
 
     pair_children: dict[tuple[str, str], list[str]] = defaultdict(list)
+    single_parent_children: dict[str, list[str]] = defaultdict(list)
     for child_id, person in people_by_id.items():
         father_id = person.get("father", "")
         mother_id = person.get("mother", "")
         if father_id and mother_id:
             pair_children[(father_id, mother_id)].append(child_id)
+        elif father_id or mother_id:
+            # A child with one recorded parent is still a relationship; the
+            # overview must not drop it just because the other parent is unknown.
+            single_parent_children[father_id or mother_id].append(child_id)
 
     processed_pairs: set[tuple[str, str]] = set()
     for (left_id, right_id), marriage in marriages.items():
@@ -653,6 +675,16 @@ def build_all_graph_elements(
         edge_defs.add((f"person:{father_id}", family_key))
         edge_defs.add((f"person:{mother_id}", family_key))
         add_partner_order(father_id, mother_id)
+        for child_id in child_ids:
+            add_person(child_id)
+            edge_defs.add((family_key, f"person:{child_id}"))
+
+    for parent_id, child_ids in single_parent_children.items():
+        if parent_id not in people_by_id:
+            continue
+        add_person(parent_id)
+        family_key = add_family(f"all_{parent_id}_unknown")
+        edge_defs.add((f"person:{parent_id}", family_key))
         for child_id in child_ids:
             add_person(child_id)
             edge_defs.add((family_key, f"person:{child_id}"))
@@ -689,10 +721,12 @@ def build_trace_graph_elements(
     elements = build_all_graph_elements(focus_id, people_by_id, children_by_parent, marriages)
     start = f"person:{focus_id}"
     target = f"person:{target_id}"
+    # Order edges are layout hints, not relationships: a route through one
+    # would skip the visible marriage union between spouses.
     edges = [
         (element["data"]["source"], element["data"]["target"])
         for element in elements
-        if "source" in element.get("data", {})
+        if "source" in element.get("data", {}) and element["data"].get("kind") != "order"
     ]
     path = shortest_path(start, target, edges)
     if not path:
