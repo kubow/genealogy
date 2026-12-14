@@ -1,27 +1,33 @@
 """Generate a standalone fan-chart HTML file for one person.
 
 Usage: python scripts/fan_chart.py data/lovecky.json P0247 outputs/fan_P0247.html [--generations 6]
-Same layout and colours as the "two-way-fan" view in the web app.
+Same layout and colours as the "two-way-fan" view in the web app. Each label shows the name,
+then "* birth date place" and "† death date place" lines.
 """
 import argparse
 import json
 import re
+import sys
 from pathlib import Path
 
-
-def year(date):
-    m = re.match(r"\s*(\d{4})", date or "")
-    return m.group(1) if m else ""
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from app.genealogy_core import display_name  # noqa: E402
 
 
-def label(p):
-    if p.get("display_name"):
-        return p["display_name"]
-    parts = [p.get("name", "")]
-    for s in (p.get("birth_surname"), p.get("married_surname")):
-        if s and s not in parts:
-            parts.append(s)
-    return " ".join(x for x in parts if x).strip() or p["id"]
+def clean(value):
+    # Estimated dates carry their reasoning in brackets; keep the labels short.
+    return re.sub(r"\s*\([^)]*\)", "", value or "").strip()
+
+
+def life_lines(p):
+    """One line per event: '* date place' and '† date place' (whatever is known)."""
+    lines = []
+    for mark, date_key, place_key in (("*", "birth_date", "birth_place"), ("†", "death_date", "death_place")):
+        place = re.sub(r",?\s+no\.\s*\d+\w*$", "", clean(p.get(place_key)))  # house numbers stay in the data
+        text = " ".join(x for x in (clean(p.get(date_key)), place) if x)
+        if text:
+            lines.append(f"{mark} {text}")
+    return lines
 
 
 def main():
@@ -33,12 +39,11 @@ def main():
     a = ap.parse_args()
 
     data = json.loads(Path(a.data).read_text(encoding="utf-8"))
+    by_id = {p["id"]: p for p in data["people"]}
     people = {}
     for p in data["people"]:
-        b, d = year(p.get("birth_date")), year(p.get("death_date"))
-        dates = f"{b}–{d}" if d else (f"* {b}" if b else "")
         people[p["id"]] = {
-            "label": label(p), "dates": dates, "confidence": p.get("confidence", ""),
+            "label": display_name(p, by_id), "life": life_lines(p), "confidence": p.get("confidence", ""),
             "father_id": p.get("father") or "", "mother_id": p.get("mother") or "",
         }
     if a.person_id not in people:
@@ -128,7 +133,7 @@ for (const s of slots) {
   const g = el("g", { class: "fan-slot" + (s.known ? "" : " fan-empty") }, rootG);
   el("path", { d: wedge(inner, outer, s.a, s.b), fill: fill(s) }, g);
   if (!s.known) continue;
-  el("title", {}, g).textContent = [s.p.label, s.p.dates, s.p.confidence].filter(Boolean).join(" · ");
+  el("title", {}, g).textContent = [s.p.label, ...s.p.life, s.p.confidence].filter(Boolean).join(" · ");
   const mid = (s.a + s.b) / 2, span = Math.abs(s.b - s.a) * Math.PI / 180;
   let anchor, rot, length, thick;
   if (s.gen === 0) { anchor = { x: 0, y: 0 }; rot = 0; length = centre * 1.55; thick = centre * 1.3; }
@@ -140,7 +145,7 @@ for (const s of slots) {
   }
   if (length < 14 || thick < 5) continue;
   const groups = [{ words: s.p.label.split(/\s+/), cls: "fan-name", bold: true }];
-  if (s.p.dates) groups.push({ words: s.p.dates.split(/\s+/), cls: "fan-dates", bold: false });
+  for (const line of s.p.life) groups.push({ words: line.split(/\s+/), cls: "fan-dates", bold: false });
   const lb = fitLabel(groups, length, thick, s.gen === 0 ? 16 : 14);
   const t = el("text", { transform: `translate(${anchor.x} ${anchor.y}) rotate(${rot})`, "font-size": lb.size.toFixed(2), "text-anchor": "middle" }, g);
   const first = -(lb.lines.length - 1) * lb.lh / 2 + 0.35;
