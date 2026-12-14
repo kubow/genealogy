@@ -595,13 +595,13 @@
       "sex": "M",
       "birth_date": "1872-05-05",
       "birth_place": "Moravsk\u00fd P\u00edsek",
-      "death_date": "",
-      "death_place": "",
+      "death_date": "1945-07-10",
+      "death_place": "Uhersk\u00e9 Hradi\u0161t\u011b",
       "father": "P0211",
       "mother": "P0212",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Born 5 May 1872 in Moravsk\u00fd P\u00edsek no. 27, baptised the same day (S0107). Married Kate\u0159ina Tome\u010dkov\u00e1 29 Apr 1896 (date from S0104).",
+      "notes": "Born 5 May 1872 in Moravsk\u00fd P\u00edsek no. 27, baptised the same day (S0107). Married Kate\u0159ina Tome\u010dkov\u00e1 29 Apr 1896 (date from S0104). Farmer (roln\u00edk) at no. 27; died 10 Jul 1945 in the Uhersk\u00e9 Hradi\u0161t\u011b hospital of typhoid fever, aged 73 (S0163).",
       "birth_surname": "Tihla\u0159\u00edk",
       "married_surname": "",
       "display_name": "",
@@ -666,6 +666,14 @@
           "place": "Moravsk\u00fd P\u00edsek",
           "source_id": "S0101",
           "evidence": "Marriage Franti\u0161ek Loveck\u00fd \u00d7 Franti\u0161ka Tihla\u0159\u00edkov\u00e1, 8 Nov 1925, Moravsk\u00fd P\u00edsek (book 5676, p. 104, entry 14)"
+        },
+        {
+          "type": "death",
+          "value": "died in the hospital at Uhersk\u00e9 Hradi\u0161t\u011b of typhoid fever (typhus abdominalis), aged 73 y 2 m 5 d, farmer of Moravsk\u00fd P\u00edsek no. 27; buried 15 Jul 1945 (Moravsk\u00fd P\u00edsek)",
+          "date": "1945-07-10",
+          "place": "Uhersk\u00e9 Hradi\u0161t\u011b (hospital)",
+          "source_id": "S0163",
+          "evidence": "Jan Tihla\u0159\u00edk death 10 Jul 1945, Uhersk\u00e9 Hradi\u0161t\u011b hospital (Moravsk\u00fd P\u00edsek deaths, book 5681, Tom. IV p. 212, scan 108)"
         }
       ]
     },
@@ -681,7 +689,7 @@
       "mother": "P0214",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Born 29 Apr 1876 in Vesel\u00ed-P\u0159edm\u011bst\u00ed no. 89, baptised 30 Apr (S0115). Her daughter's 1904 baptism and the 1896 marriage give 28 Apr; the birth register says 29 Apr. Married Jan Tihla\u0159\u00edk 29 Apr 1896 in Vesel\u00ed (S0114). Margin note in the birth register: died 20 Jun 1957 in Moravsk\u00fd P\u00edsek.",
+      "notes": "Born 29 Apr 1876 in Vesel\u00ed-P\u0159edm\u011bst\u00ed no. 89, baptised 30 Apr (S0115). Her daughter's 1904 baptism and the 1896 marriage give 28 Apr; the birth register says 29 Apr. Married Jan Tihla\u0159\u00edk 29 Apr 1896 in Vesel\u00ed (S0114). Margin note in the birth register: died 20 Jun 1957 in Moravsk\u00fd P\u00edsek. Her husband's 1945 death entry also gives her birth as 28 Apr 1876 (S0163).",
       "birth_surname": "Tome\u010dkov\u00e1",
       "married_surname": "Tihla\u0159\u00edkov\u00e1",
       "display_name": "",
@@ -3301,13 +3309,13 @@
       "sex": "M",
       "birth_date": "1874-03-11",
       "birth_place": "Moravsk\u00fd P\u00edsek",
-      "death_date": "",
-      "death_place": "",
+      "death_date": "1915-07-10",
+      "death_place": "Moravsk\u00fd P\u00edsek",
       "father": "P0264",
       "mother": "P0265",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Josef Dob\u0159ick\u00fd, born 11 Mar 1874 in P\u00edsek; innkeeper (hostinsk\u00fd) running the pub at Moravsk\u00fd P\u00edsek no. 90 by 1904 (S0137); dead by 1926 (S0133). Son of Josef Dob\u0159ick\u00fd, cottager in P\u00edsek, and Marianna Nejezchlebov\u00e1 of P\u00edsek. Married Marie Kol\u00e1\u0159ov\u00e1 9 Sep 1902 (date from S0137) \u2014 not in the Moravsk\u00fd P\u00edsek marriage book (1902, images 129\u2013131), probably in the bride's parish (V\u00e1\u017eany/Pole\u0161ovice). Probably the 'Josef Dob\u0159ick\u00fd, innkeeper' who was godfather to \u0160t\u011bp\u00e1nka \u0160ingrov\u00e1 in 1907 (S0127), with 'Jenofefa Dob\u0159ick\u00e1' (relation unknown).",
+      "notes": "Josef Dob\u0159ick\u00fd, born 11 Mar 1874 in P\u00edsek; innkeeper (hostinsk\u00fd) running the pub at Moravsk\u00fd P\u00edsek no. 90 by 1904 (S0137); died 10 Jul 1915 at no. 90 of lung tuberculosis, aged 41, buried 11 Jul in P\u00edsek (S0159; also called 'the late' in 1926, S0133). His death entry confirms his birth (11 Mar 1874, P\u00edsek), his parents and his marriage date (9 Sep 1902). Son of Josef Dob\u0159ick\u00fd, cottager in P\u00edsek, and Marianna Nejezchlebov\u00e1 of P\u00edsek. Married Marie Kol\u00e1\u0159ov\u00e1 9 Sep 1902 (date from S0137) \u2014 not in the Moravsk\u00fd P\u00edsek marriage book (1902, images 129\u2013131), probably in the bride's parish (V\u00e1\u017eany/Pole\u0161ovice). Probably the 'Josef Dob\u0159ick\u00fd, innkeeper' who was godfather to \u0160t\u011bp\u00e1nka \u0160ingrov\u00e1 in 1907 (S0127), with 'Jenofefa Dob\u0159ick\u00e1' (relation unknown). Twin sons Rudolf and Josef, born 16 May 1907 at no. 90, died at 6 and 8 days old (S0161).",
       "birth_surname": "Dob\u0159ick\u00fd",
       "married_surname": "",
       "display_name": "",
@@ -3360,10 +3368,19 @@
         },
         {
           "type": "death",
-          "value": "called 'the late Josef Dob\u0159ick\u00fd, innkeeper' at his daughter's wedding",
-          "date": "before 1926-11-09",
-          "source_id": "S0133",
-          "evidence": "Marriage Jan Form\u00e1nek \u00d7 Marie Dob\u0159ick\u00e1, 9 Nov 1926, Velehrad for Moravsk\u00fd P\u00edsek (book 5676, p. 112)"
+          "value": "died at no. 90 of lung tuberculosis, aged 41 y 3 m 29 d, married innkeeper; buried 11 Jul 1915 in the P\u00edsek cemetery",
+          "date": "1915-07-10",
+          "place": "Moravsk\u00fd P\u00edsek no. 90",
+          "source_id": "S0159",
+          "evidence": "Josef Dob\u0159ick\u00fd death 10 Jul 1915, Moravsk\u00fd P\u00edsek no. 90 (book 5680, Tom. III fol. 444, entry 21, scan 232)"
+        },
+        {
+          "type": "family",
+          "value": "father of twins Rudolf and Josef, born 16 May 1907 at no. 90, who died 22 and 24 May 1907",
+          "date": "1907-05-16",
+          "place": "Moravsk\u00fd P\u00edsek no. 90",
+          "source_id": "S0161",
+          "evidence": "Deaths of Rudolf and Josef Dob\u0159ick\u00fd, 22 and 24 May 1907 (book 5680, Tom. III fol. 368, scan 192)"
         }
       ]
     },
@@ -3373,13 +3390,13 @@
       "sex": "F",
       "birth_date": "1879-09-06",
       "birth_place": "V\u00e1\u017eany",
-      "death_date": "",
-      "death_place": "",
+      "death_date": "1920-10-08",
+      "death_place": "Moravsk\u00fd P\u00edsek",
       "father": "P0266",
       "mother": "P0267",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Born 6 Sep 1879, daughter of Flori\u00e1n Kol\u00e1\u0159, smallholder (\u010dtvrtn\u00edk) from V\u00e1\u017eany, and Terezie Hroba\u0159ov\u00e1? from Pole\u0161ovice (S0137). Married Josef Dob\u0159ick\u00fd 9 Sep 1902.",
+      "notes": "Born 6 Sep 1879, daughter of Flori\u00e1n Kol\u00e1\u0159, smallholder (\u010dtvrtn\u00edk) from V\u00e1\u017eany, and Terezie Hroba\u0159ov\u00e1? from Pole\u0161ovice (S0137). Married Josef Dob\u0159ick\u00fd 9 Sep 1902. Widowed 10 Jul 1915; afterwards a tobacconist (trafikantka) at no. 90. Died there 8 Oct 1920 of a heart defect, aged 41 (S0162) \u2014 her daughter Marie (1904) was left an orphan at 16 and ran the pub herself by 1926.",
       "birth_surname": "Kol\u00e1\u0159ov\u00e1",
       "married_surname": "Dob\u0159ick\u00e1",
       "display_name": "",
@@ -3407,6 +3424,21 @@
           "date": "1926-11-09",
           "source_id": "S0133",
           "evidence": "Marriage Jan Form\u00e1nek \u00d7 Marie Dob\u0159ick\u00e1, 9 Nov 1926, Velehrad for Moravsk\u00fd P\u00edsek (book 5676, p. 112)"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as trafikantka (tobacconist), P\u00edsek",
+          "date": "1920",
+          "source_id": "S0162",
+          "evidence": "Marie Dob\u0159ick\u00e1 death 8 Oct 1920, Moravsk\u00fd P\u00edsek no. 90 (book 5681, Tom. IV p. 43, entry 29, scan 23)"
+        },
+        {
+          "type": "death",
+          "value": "died at no. 90 of a heart defect, aged 41 y 1 m 2 d, widow of Josef Dob\u0159ick\u00fd, innkeeper; buried 10 Oct 1920 in the P\u00edsek cemetery",
+          "date": "1920-10-08",
+          "place": "Moravsk\u00fd P\u00edsek no. 90",
+          "source_id": "S0162",
+          "evidence": "Marie Dob\u0159ick\u00e1 death 8 Oct 1920, Moravsk\u00fd P\u00edsek no. 90 (book 5681, Tom. IV p. 43, entry 29, scan 23)"
         }
       ]
     },
@@ -3535,15 +3567,15 @@
       "id": "P0264",
       "name": "Josef",
       "sex": "M",
-      "birth_date": "",
-      "birth_place": "",
-      "death_date": "",
-      "death_place": "",
+      "birth_date": "1842-03-01",
+      "birth_place": "Moravsk\u00fd P\u00edsek",
+      "death_date": "1904-01-18",
+      "death_place": "Moravsk\u00fd P\u00edsek",
       "father": "P0288",
       "mother": "P0289",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Cottager (domka\u0159) in P\u00edsek; father of the innkeeper Josef (1874) (S0137).\n\nMarried Marianna Nejezchlebov\u00e1 9 Oct 1867 (S0154), aged 25 (b. c. 1842), cottager at no. 187. Son of Ji\u0159\u00ed Dob\u0159ick\u00fd, cottager in P\u00edsek, and Kate\u0159ina Bla\u017ekov\u00e1. His brother Franti\u0161ek (b. c. 1840) married Marianna Tihla\u0159\u00edkov\u00e1, sister of Josef Tihla\u0159\u00edk, in 1869 (S0155) \u2014 so the Dob\u0159ick\u00fd and Tihla\u0159\u00edk families were connected by marriage.",
+      "notes": "Cottager (domka\u0159) in P\u00edsek; father of the innkeeper Josef (1874) (S0137). Later a trader (obchodn\u00edk) at no. 206; born 1 Mar 1842 in P\u00edsek, died suddenly of a stroke 18 Jan 1904, aged 61 (S0160).\n\nMarried Marianna Nejezchlebov\u00e1 9 Oct 1867 (S0154), aged 25 (b. c. 1842), cottager at no. 187. Son of Ji\u0159\u00ed Dob\u0159ick\u00fd, cottager in P\u00edsek, and Kate\u0159ina Bla\u017ekov\u00e1. His brother Franti\u0161ek (b. c. 1840) married Marianna Tihla\u0159\u00edkov\u00e1, sister of Josef Tihla\u0159\u00edk, in 1869 (S0155) \u2014 so the Dob\u0159ick\u00fd and Tihla\u0159\u00edk families were connected by marriage.",
       "birth_surname": "Dob\u0159ick\u00fd",
       "married_surname": "",
       "display_name": "",
@@ -3564,6 +3596,29 @@
           "place": "Moravsk\u00fd P\u00edsek no. 187",
           "source_id": "S0154",
           "evidence": "Marriage Josef Dob\u0159ick\u00fd \u00d7 Marianna Nejezchlebov\u00e1, 9 Oct 1867, Moravsk\u00fd P\u00edsek (book 5675, p. 37)"
+        },
+        {
+          "type": "birth",
+          "value": "born 1 Mar 1842 in P\u00edsek (date from his death entry)",
+          "date": "1842-03-01",
+          "place": "Moravsk\u00fd P\u00edsek",
+          "source_id": "S0160",
+          "evidence": "Josef Dob\u0159ick\u00fd death 18 Jan 1904, Moravsk\u00fd P\u00edsek no. 206 (book 5680, Tom. III fol. 324, entry 1, scan 169)"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as obchodn\u00edk (trader), P\u00edsek",
+          "date": "1904",
+          "source_id": "S0160",
+          "evidence": "Josef Dob\u0159ick\u00fd death 18 Jan 1904, Moravsk\u00fd P\u00edsek no. 206 (book 5680, Tom. III fol. 324, entry 1, scan 169)"
+        },
+        {
+          "type": "death",
+          "value": "died suddenly of a stroke at no. 206, aged 61 y 10 m 17 d, married; buried 19 Jan 1904 in the P\u00edsek cemetery",
+          "date": "1904-01-18",
+          "place": "Moravsk\u00fd P\u00edsek no. 206",
+          "source_id": "S0160",
+          "evidence": "Josef Dob\u0159ick\u00fd death 18 Jan 1904, Moravsk\u00fd P\u00edsek no. 206 (book 5680, Tom. III fol. 324, entry 1, scan 169)"
         }
       ]
     },
@@ -3571,15 +3626,15 @@
       "id": "P0265",
       "name": "Marianna",
       "sex": "F",
-      "birth_date": "",
+      "birth_date": "1843-01-25",
       "birth_place": "Moravsk\u00fd P\u00edsek",
-      "death_date": "",
-      "death_place": "",
+      "death_date": "1914-04-04",
+      "death_place": "Moravsk\u00fd P\u00edsek",
       "father": "P0290",
       "mother": "P0291",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "'Marianna z rodu Nejezchlebov\u00e9ho z P\u00edsku' (S0137).\n\nDaughter of Franti\u0161ek Nejezchleba, smallholder in P\u00edsek, and Juliana n\u00e9e Josef Rudeck\u00fd? (S0154); aged 23\u00be in Oct 1867, so born c. Jan 1844. Married Josef Dob\u0159ick\u00fd 9 Oct 1867.",
+      "notes": "'Marianna z rodu Nejezchlebov\u00e9ho z P\u00edsku' (S0137).\n\nDaughter of Franti\u0161ek Nejezchleba, smallholder in P\u00edsek, and Juliana n\u00e9e Josef Rudeck\u00fd? (S0154); aged 23\u00be in Oct 1867, so born c. Jan 1844. Married Josef Dob\u0159ick\u00fd 9 Oct 1867. Died a widow 4 Apr 1914 at no. 206, aged 71, born 25 Jan 1843 (S0165; the priest first wrote another woman's details and corrected them \u2014 see the source note).",
       "birth_surname": "Nejezchlebov\u00e1",
       "married_surname": "Dob\u0159ick\u00e1",
       "display_name": "",
@@ -3601,6 +3656,22 @@
           "place": "Moravsk\u00fd P\u00edsek no. 17",
           "source_id": "S0154",
           "evidence": "Marriage Josef Dob\u0159ick\u00fd \u00d7 Marianna Nejezchlebov\u00e1, 9 Oct 1867, Moravsk\u00fd P\u00edsek (book 5675, p. 37)"
+        },
+        {
+          "type": "death",
+          "value": "died of old age at no. 206, aged 71 y 2 m 9 d, widow of Josef Dob\u0159ick\u00fd, trader; buried 6 Apr 1914 in the P\u00edsek cemetery",
+          "date": "1914-04-04",
+          "place": "Moravsk\u00fd P\u00edsek no. 206",
+          "source_id": "S0165",
+          "evidence": "Marie Dob\u0159ick\u00e1 death 4 Apr 1914, Moravsk\u00fd P\u00edsek no. 206 (book 5680, Tom. III fol. 433, scan 227)"
+        },
+        {
+          "type": "birth",
+          "value": "born 25 Jan 1843 in P\u00edsek (date from her death entry, written as a correction)",
+          "date": "1843-01-25",
+          "place": "Moravsk\u00fd P\u00edsek",
+          "source_id": "S0165",
+          "evidence": "Marie Dob\u0159ick\u00e1 death 4 Apr 1914, Moravsk\u00fd P\u00edsek no. 206 (book 5680, Tom. III fol. 433, scan 227)"
         }
       ]
     },
@@ -3616,7 +3687,7 @@
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Smallholder (\u010dtvrtn\u00edk) from V\u00e1\u017eany (S0137).",
+      "notes": "Smallholder (\u010dtvrtn\u00edk) from V\u00e1\u017eany (S0137). Called smallholder (\u010dtvrtn\u00edk) in P\u00edsek in his daughter's 1920 death entry (S0162).",
       "birth_surname": "Kol\u00e1\u0159",
       "married_surname": "",
       "display_name": "",
@@ -3629,6 +3700,14 @@
           "date": "1879",
           "source_id": "S0137",
           "evidence": "Birth 1904: Marie Dob\u0159ick\u00e1 (innkeeper's daughter, pub no. 90)"
+        },
+        {
+          "type": "residence",
+          "value": "called \u010dtvrtn\u00edk (smallholder) in P\u00edsek",
+          "date": "1920-10-08",
+          "place": "Moravsk\u00fd P\u00edsek",
+          "source_id": "S0162",
+          "evidence": "Marie Dob\u0159ick\u00e1 death 8 Oct 1920, Moravsk\u00fd P\u00edsek no. 90 (book 5681, Tom. IV p. 43, entry 29, scan 23)"
         }
       ]
     },
@@ -3644,7 +3723,7 @@
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "'Terezie z rodu Hroba\u0159ov\u00e9ho z Pole\u0161ovic' (S0137); surname reading uncertain.",
+      "notes": "'Terezie z rodu Hroba\u0159ov\u00e9ho z Pole\u0161ovic' (S0137); surname reading uncertain. Her daughter's 1920 death entry writes the name clearly as 'Terezie Hroba\u0159ov\u00e1' (S0162).",
       "birth_surname": "Hroba\u0159ov\u00e1",
       "married_surname": "Kol\u00e1\u0159ov\u00e1",
       "display_name": "",
@@ -3658,6 +3737,14 @@
           "place": "Pole\u0161ovice",
           "source_id": "S0137",
           "evidence": "Marie Dob\u0159ick\u00e1 birth 11 Sep 1904, Moravsk\u00fd P\u00edsek no. 90 (book 5671, vol. V p. 256, scan 258)"
+        },
+        {
+          "type": "family",
+          "value": "named as 'Terezie Hroba\u0159ov\u00e1', mother of Marie Dob\u0159ick\u00e1, in her daughter's death entry",
+          "date": "1920-10-08",
+          "place": "Moravsk\u00fd P\u00edsek",
+          "source_id": "S0162",
+          "evidence": "Marie Dob\u0159ick\u00e1 death 8 Oct 1920, Moravsk\u00fd P\u00edsek no. 90 (book 5681, Tom. IV p. 43, entry 29, scan 23)"
         }
       ]
     },
@@ -4449,13 +4536,13 @@
       "sex": "M",
       "birth_date": "",
       "birth_place": "",
-      "death_date": "",
-      "death_place": "",
+      "death_date": "1889-01-11",
+      "death_place": "Moravsk\u00fd P\u00edsek",
       "father": "P0316",
       "mother": "P0317",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Ji\u0159\u00ed Dob\u0159ick\u00fd, cottager in P\u00edsek; father of Josef (b. c. 1842, m. 1867) and Franti\u0161ek (b. c. 1840, m. 1869) (S0154, S0155).\n\nMarried Katharina Bla\u017ekov\u00e1 6 Feb 1839 (S0157): journeyman carpenter, 28 (b. c. 1811), from the suburb of Uhersk\u00fd Ostroh; son of the late Franz Dob\u0159ick\u00fd, Viertler there, and Elisabeth n\u00e9e Wenzl Slowaczek. The Dob\u0159ick\u00fd family came to P\u00edsek from Ostroh.",
+      "notes": "Ji\u0159\u00ed Dob\u0159ick\u00fd, cottager in P\u00edsek; father of Josef (b. c. 1842, m. 1867) and Franti\u0161ek (b. c. 1840, m. 1869) (S0154, S0155).\n\nMarried Katharina Bla\u017ekov\u00e1 6 Feb 1839 (S0157): journeyman carpenter, 28 (b. c. 1811), from the suburb of Uhersk\u00fd Ostroh; son of the late Franz Dob\u0159ick\u00fd, Viertler there, and Elisabeth n\u00e9e Wenzl Slowaczek. The Dob\u0159ick\u00fd family came to P\u00edsek from Ostroh. Later a gamekeeper (hajn\u00fd); died 11 Jan 1889 in P\u00edsek of old age, aged 78, still married (so Kate\u0159ina Bla\u017ekov\u00e1 was alive then) (S0164). The entry repeats his parents: Franti\u0161ek Dob\u0159ick\u00fd, smallholder of the Uhersk\u00fd Ostroh suburb, and Al\u017eb\u011bta, daughter of V\u00e1clav Slov\u00e1\u010dek.",
       "birth_surname": "Dob\u0159ick\u00fd",
       "married_surname": "",
       "display_name": "",
@@ -4485,6 +4572,21 @@
           "place": "Moravsk\u00fd P\u00edsek no. 94",
           "source_id": "S0157",
           "evidence": "Marriage Georg Dob\u0159ick\u00fd \u00d7 Katharina Bla\u017ekov\u00e1, 6 Feb 1839, Moravsk\u00fd P\u00edsek no. 94 (book 5674, fol. 44)"
+        },
+        {
+          "type": "death",
+          "value": "died of old age, aged 78, gamekeeper (hajn\u00fd), married; buried 13 Jan 1889",
+          "date": "1889-01-11",
+          "place": "Moravsk\u00fd P\u00edsek",
+          "source_id": "S0164",
+          "evidence": "Ji\u0159\u00ed Dob\u0159ick\u00fd death 11 Jan 1889, Moravsk\u00fd P\u00edsek (book 5680, Tom. III fol. 172, scan 91)"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as hajn\u00fd (gamekeeper), P\u00edsek",
+          "date": "1889",
+          "source_id": "S0164",
+          "evidence": "Ji\u0159\u00ed Dob\u0159ick\u00fd death 11 Jan 1889, Moravsk\u00fd P\u00edsek (book 5680, Tom. III fol. 172, scan 91)"
         }
       ]
     },
@@ -4500,7 +4602,7 @@
       "mother": "P0318",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "'Kate\u0159ina n\u00e9e Karel Bla\u017eek, cottager in P\u00edsek' (S0154, S0155).\n\nMarried Georg Dob\u0159ick\u00fd 6 Feb 1839 (S0157), aged 21 (b. c. 1818); daughter of the late Karl Bla\u017eek, cottager, and Theresia n\u00e9e Johann Hawlik?; guardian Thomas Bla\u017eek.",
+      "notes": "'Kate\u0159ina n\u00e9e Karel Bla\u017eek, cottager in P\u00edsek' (S0154, S0155).\n\nMarried Georg Dob\u0159ick\u00fd 6 Feb 1839 (S0157), aged 21 (b. c. 1818); daughter of the late Karl Bla\u017eek, cottager, and Theresia n\u00e9e Johann Hawlik?; guardian Thomas Bla\u017eek. Alive in Jan 1889 (her husband died married, S0164).",
       "birth_surname": "Bla\u017ekov\u00e1",
       "married_surname": "",
       "display_name": "",
@@ -5328,7 +5430,7 @@
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "'Elisabeth n\u00e9e Wenzl Slowaczek' (of Hluk?) (S0157).",
+      "notes": "'Elisabeth n\u00e9e Wenzl Slowaczek' (of Hluk?) (S0157). Confirmed independently by her son Ji\u0159\u00ed's 1889 death entry (Al\u017eb\u011bta, daughter of V\u00e1clav Slov\u00e1\u010dek; S0164) \u2014 origin read 'z Ohylic'/'Chylic'? (uncertain), a lodger (podruh).",
       "birth_surname": "Slov\u00e1\u010dkov\u00e1",
       "married_surname": "",
       "display_name": "",
@@ -5473,7 +5575,7 @@
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "'Elisabeth n\u00e9e Wenzl Slowaczek' (S0157); possibly of Hluk.",
+      "notes": "'Elisabeth n\u00e9e Wenzl Slowaczek' (S0157); possibly of Hluk. Named again in his grandson Ji\u0159\u00ed's 1889 death entry ('V\u00e1cl. Slov\u00e1\u010dek', father of Al\u017eb\u011bta, a lodger/podruh, of 'Ohylic'/'Chylic'? \u2014 uncertain) (S0164).",
       "birth_surname": "Slov\u00e1\u010dek",
       "married_surname": "",
       "display_name": "",
@@ -6955,6 +7057,96 @@
         "S0157"
       ],
       "notes": "Groom 28, carpenter from Ostroh suburb; bride 21."
+    },
+    {
+      "id": "E1915-07-10-death-josef-dobricky",
+      "event_type": "Death",
+      "date": "1915-07-10",
+      "place": "Moravsk\u00fd P\u00edsek no. 90",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0258",
+      "groom_id": "",
+      "bride_id": "",
+      "source_ids": [
+        "S0159"
+      ],
+      "notes": "Lung tuberculosis, aged 41; buried 11 Jul 1915 in P\u00edsek."
+    },
+    {
+      "id": "E1904-01-18-death-josef-dobricky",
+      "event_type": "Death",
+      "date": "1904-01-18",
+      "place": "Moravsk\u00fd P\u00edsek no. 206",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0264",
+      "groom_id": "",
+      "bride_id": "",
+      "source_ids": [
+        "S0160"
+      ],
+      "notes": "Stroke, aged 61; buried 19 Jan 1904 in P\u00edsek."
+    },
+    {
+      "id": "E1920-10-08-death-marie-dobricka",
+      "event_type": "Death",
+      "date": "1920-10-08",
+      "place": "Moravsk\u00fd P\u00edsek no. 90",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0259",
+      "groom_id": "",
+      "bride_id": "",
+      "source_ids": [
+        "S0162"
+      ],
+      "notes": "Heart defect, aged 41, widow; buried 10 Oct 1920 in P\u00edsek."
+    },
+    {
+      "id": "E1945-07-10-death-jan-tihlarik",
+      "event_type": "Death",
+      "date": "1945-07-10",
+      "place": "Uhersk\u00e9 Hradi\u0161t\u011b (hospital)",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0205",
+      "groom_id": "",
+      "bride_id": "",
+      "source_ids": [
+        "S0163"
+      ],
+      "notes": "Typhoid fever, aged 73; entered in the Moravsk\u00fd P\u00edsek book."
+    },
+    {
+      "id": "E1889-01-11-death-jiri-dobricky",
+      "event_type": "Death",
+      "date": "1889-01-11",
+      "place": "Moravsk\u00fd P\u00edsek",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0288",
+      "groom_id": "",
+      "bride_id": "",
+      "source_ids": [
+        "S0164"
+      ],
+      "notes": "Old age, aged 78."
+    },
+    {
+      "id": "E1914-04-04-death-marianna-dobricka",
+      "event_type": "Death",
+      "date": "1914-04-04",
+      "place": "Moravsk\u00fd P\u00edsek no. 206",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0265",
+      "groom_id": "",
+      "bride_id": "",
+      "source_ids": [
+        "S0165"
+      ],
+      "notes": "Old age, aged 71, widow; entry corrected by the priest."
     }
   ],
   "sources": [
@@ -7724,6 +7916,97 @@
       "reliability": "high",
       "priority": "primary",
       "notes": "MZA book 5674, index scans 61\u201363 (groom names A\u2013Z with folios). Checked 2026-11-20: fol. 48 (1841 'Dole\u017eal Johann', son of Johann) and fol. 50 (1843) are NOT Martin Dole\u017eal \u00d7 Marianna Kola\u0159\u00edkov\u00e1 \u2014 that marriage was probably in Uhersk\u00fd Ostroh (bride's parish). T: Tihla\u0159\u00edk Ignatz at fol. 1?, 18 and 40, but fol. 40 (1836) holds Ignatz BLATECK\u00dd, not Tihla\u0159\u00edk \u2014 the Ign\u00e1c Tihla\u0159\u00edk \u00d7 Franti\u0161ka Dole\u017ealov\u00e1 marriage is still unidentified (try fol. 28 'Tihla\u0159\u00edk Johann' and fol. 18). N: several Nygrschlab/Nejezchleba grooms (fol. 29, 31, 35, 42, 50\u201352, 60) not yet opened."
+    },
+    {
+      "id": "S0159",
+      "title": "Death 1915: Josef Dob\u0159ick\u00fd",
+      "type": "Parish death register",
+      "parish": "Moravsk\u00fd P\u00edsek",
+      "date": "1915-07-10",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/433?image=216000010-000253-003372-000000-005680-000000-FM-B10083-02320.jp2",
+      "image_url": "",
+      "local_image": "media/lovecky/mza_5680_232_josef_dobricky1915.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5680 (Moravsk\u00fd P\u00edsek deaths 1867\u20131916), scan 232, right page (Tom. III fol. 444), first entry, no. 21 of 1915; found via the death index, letter D (scan 242: 'Dob\u0159ick\u00fd Josef' 1915 p. 444). Died 10 Jul 1915, buried 11 Jul in the P\u00edsek cemetery, house no. 90. Josef Dob\u0159ick\u00fd, married, innkeeper (hostinsk\u00fd) in P\u00edsek, son of Josef Dob\u0159ick\u00fd, cottager (domka\u0159) in P\u00edsek, and his wife Marianna Nejezchlebov\u00e1. Catholic, male, aged 41 y 3 m 29 d. Cause: lung tuberculosis (tuberkulosa plic). Last rites by Alois Vah\u00fd?, cooperator; buried by Franti\u0161ek Hrazil?, cooperator in (Uhersk\u00fd) Ostroh. Notes in the entry: 'Sezd\u00e1n 9. z\u00e1\u0159\u00ed 1902' (married 9 Sep 1902); 'Narozen 11. b\u0159ezna 1874 v P\u00edsku, politick\u00fd okres Uh. Hradi\u0161t\u011b'.  The other 'Dob\u0159ick\u00fd Josef' entries in the index are his father (1904, S0160) and his infant son (1907, S0161)."
+    },
+    {
+      "id": "S0160",
+      "title": "Death 1904: Josef Dob\u0159ick\u00fd (the elder)",
+      "type": "Parish death register",
+      "parish": "Moravsk\u00fd P\u00edsek",
+      "date": "1904-01-18",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/433?image=216000010-000253-003372-000000-005680-000000-FM-B10083-01690.jp2",
+      "image_url": "",
+      "local_image": "media/lovecky/mza_5680_169_josef_dobricky1904.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5680 (Moravsk\u00fd P\u00edsek deaths 1867\u20131916), scan 169, right page (Tom. III fol. 324), entry 1 of 1904; via the deaths index letter D (scan 242). Died 18 Jan 1904, buried 19 Jan in the P\u00edsek cemetery, house no. 206. Josef Dob\u0159ick\u00fd, married, trader (obchodn\u00edk) in P\u00edsek, son of Ji\u0159\u00ed Dob\u0159ick\u00fd, cottager in P\u00edsek, and his wife Kate\u0159ina Bla\u017ekov\u00e1. Catholic, male, aged 61 y 10 m 17 d. Cause: stroke ('ran\u011bn mrtvic\u00ed', haemorrhagia cerebri); died suddenly, anointed afterwards. Buried by Anton\u00edn Sedl\u00e1\u010dek, parish priest. Notes: born 1 Mar 1842 in P\u00edsek; married 9 Oct 1867."
+    },
+    {
+      "id": "S0161",
+      "title": "Deaths 1907: twins Rudolf and Josef Dob\u0159ick\u00fd",
+      "type": "Parish death register",
+      "parish": "Moravsk\u00fd P\u00edsek",
+      "date": "1907-05-22",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/433?image=216000010-000253-003372-000000-005680-000000-FM-B10083-01920.jp2",
+      "image_url": "",
+      "local_image": "media/lovecky/mza_5680_192_dobricky_twins1907.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5680, scan 192, right page (Tom. III fol. 368), entries 15 and 16 of 1907. Rudolf (d. 22 May) and Josef (d. 24 May 1907), legitimate sons of Josef Dob\u0159ick\u00fd, innkeeper in P\u00edsek, and his wife Marie Kol\u00e1\u0159ov\u00e1; both born 16 May 1907 in P\u00edsek (twins), house no. 90; aged 6 and 8 days; cause 'psotn\u00edk' (infant convulsions); buried 25 May; buried by Franti\u0161ek B\u00f6se, cooperator. Brothers of Marie Dob\u0159ick\u00e1 (1904)."
+    },
+    {
+      "id": "S0162",
+      "title": "Death 1920: Marie Dob\u0159ick\u00e1 n\u00e9e Kol\u00e1\u0159ov\u00e1",
+      "type": "Parish death register",
+      "parish": "Moravsk\u00fd P\u00edsek",
+      "date": "1920-10-08",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/13877?image=216000010-000253-003372-000000-005681-000000-00-00230.jp2",
+      "image_url": "",
+      "local_image": "media/lovecky/mza_5681_023_marie_dobricka1920.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5681 (Moravsk\u00fd P\u00edsek deaths 1917\u20131949), scan 23, right page (Tom. IV p. 43), entry 29 of 1920; via the deaths index letter D (scan 123: 'Dob\u0159ick\u00e1 Marie' 1920, no. 90, p. 43 \u2014 the only Marie Dob\u0159ick\u00e1 in 1917\u20131949). Died 8 Oct 1920, buried 10 Oct in the P\u00edsek cemetery, house no. 90. Marie Dob\u0159ick\u00e1, tobacconist (trafikantka) in P\u00edsek, widow of the late Josef Dob\u0159ick\u00fd, innkeeper in P\u00edsek; daughter of Flori\u00e1n Kol\u00e1\u0159, smallholder (\u010dtvrtn\u00edk) in P\u00edsek, and his wife Terezie Hroba\u0159ov\u00e1. Catholic, female, aged 41 y 1 m 2 d. Cause: heart defect (srde\u010dn\u00ed vada). Last rites and burial by Franti\u0161ek Hrazil?, parish priest. Notes: born 6 Sep 1879 in V\u00e1\u017eany, political district Uhersk\u00e9 Hradi\u0161t\u011b; married 9 Sep 1902."
+    },
+    {
+      "id": "S0163",
+      "title": "Death 1945: Jan Tihla\u0159\u00edk",
+      "type": "Parish death register",
+      "parish": "Moravsk\u00fd P\u00edsek",
+      "date": "1945-07-10",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/13877?image=216000010-000253-003372-000000-005681-000000-00-01080.jp2",
+      "image_url": "",
+      "local_image": "media/lovecky/mza_5681_108_jan_tihlarik1945.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5681 (Moravsk\u00fd P\u00edsek deaths 1917\u20131949), scan 108, right page (Tom. IV p. 212), entry 14 of 1945; via the deaths index letter T (scan 139: 'Tihla\u0159\u00edk Jan' 1945, no. 27, p. 212). Died 10 Jul 1945 in the hospital at Uhersk\u00e9 Hradi\u0161t\u011b, buried 15 Jul (Moravsk\u00fd P\u00edsek). Jan Tihla\u0159\u00edk, farmer (roln\u00edk) in Moravsk\u00fd P\u00edsek no. 27, son of Josef Tihla\u0159\u00edk, smallholder (\u010dtvrtn\u00edk) in Mor. P\u00edsek, and his wife Josefa Janou\u0161kov\u00e1. Catholic, male, aged 73 y 2 m 5 d. Cause: typhus abdominalis (typhoid fever). Priest Josef Posp\u00ed\u0161il?, parish priest. Notes: born 5 May 1872 in Mor. P\u00edsek, district Uh. Ostroh; married 29 Apr 1896 (Kate\u0159ina Tome\u010dkov\u00e1, * 28 Apr 1876). Margin: burial permit from the Uhersk\u00e9 Hradi\u0161t\u011b parish office no. 4443 of 13 Aug 1945; death pass from the District National Committee Uhersk\u00e9 Hradi\u0161t\u011b, health dept. 6/276/1-IX, of 13 Aug 1945."
+    },
+    {
+      "id": "S0164",
+      "title": "Death 1889: Ji\u0159\u00ed Dob\u0159ick\u00fd",
+      "type": "Parish death register",
+      "parish": "Moravsk\u00fd P\u00edsek",
+      "date": "1889-01-11",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/433?image=216000010-000253-003372-000000-005680-000000-FM-B10083-00910.jp2",
+      "image_url": "",
+      "local_image": "media/lovecky/mza_5680_091_jiri_dobricky1889.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5680 (Moravsk\u00fd P\u00edsek deaths 1867\u20131916), scan 91, left page (Tom. III fol. 172), second entry of 1889; via the deaths index letter D (scan 242: 'Dob\u0159ick\u00fd Ji\u0159\u00ed' 1889, p. 172). Died 11 Jan 1889, buried 13 Jan, P\u00edsek, house no. 172(?). Ji\u0159\u00ed Dob\u0159ick\u00fd, gamekeeper (hajn\u00fd) in P\u00edsek, married, son of Franti\u0161ek Dob\u0159ick\u00fd, smallholder (\u010dtvrtn\u00edk) from P\u0159edm\u011bst\u00ed (suburb of) Uhersk\u00fd Ostroh, and his wife Al\u017eb\u011bta, daughter of V\u00e1clav Slov\u00e1\u010dek of 'Ohylic'/'Chylic'? (reading uncertain), a lodger (podruh). Catholic, male, aged 78. Cause: old age (se\u0161lost v\u011bkem), per the death inspection of 11 Jan 1889, no. 7. Priest Jan Franti\u0161ek ...? (signature unclear)."
+    },
+    {
+      "id": "S0165",
+      "title": "Death 1914: Marie (Marianna) Dob\u0159ick\u00e1 n\u00e9e Nejezchlebov\u00e1",
+      "type": "Parish death register",
+      "parish": "Moravsk\u00fd P\u00edsek",
+      "date": "1914-04-04",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/433?image=216000010-000253-003372-000000-005680-000000-FM-B10083-02270.jp2",
+      "image_url": "",
+      "local_image": "media/lovecky/mza_5680_227_marianna_dobricka1914.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "MZA book 5680, scan 227, left page (Tom. III fol. 433), entry 11 of 1914; via the deaths index letter D (scan 242: 'Dob\u0159ick\u00e1 Marie' 1914, p. 433). Died 4 Apr 1914, buried 6 Apr in the P\u00edsek cemetery, house no. 206. Marie Dob\u0159ick\u00e1, widow of Josef Dob\u0159ick\u00fd, trader (obchodn\u00edk) in P\u00edsek; daughter of Franti\u0161ek Nejezchleba, smallholder (\u010dtvrtn\u00edk) in P\u00edsek, and his wife Juliana Rudeck\u00e1. Catholic, female, aged 71 y 2 m 9 d. Cause: old age (se\u0161lost v\u011bkem), inspection no. 11. Last rites and burial by Anton\u00edn Sedl\u00e1\u010dek, dean. Born 25 Jan 1843 in P\u00edsek. NOTE: the entry was first written with another woman's details and corrected over them in the same hand: husband 'Franti\u0161ku' \u2192 'Josefu', '\u010dtvrtn\u00edku' \u2192 'obchodn\u00edku'; father 'Matou\u0161e \u017d\u00e1dn\u00edka' \u2192 'Franti\u0161ka Nejezchleby'; mother 'Genovefy Loveck\u00e9' \u2192 'Juliany Rudeck\u00e9'; age 66 y 9 m 4 d \u2192 71 y 2 m 9 d; born '30 Oct 1847' \u2192 '25 Jan 1843'. The corrected readings match everything known (house 206 where Josef died 1904, S0160; parents S0154)."
     }
   ]
 }

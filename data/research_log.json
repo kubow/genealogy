@@ -273,5 +273,23 @@
       "Ludslavice deaths 1837+ and marriages (bride index) for Veronika 1807, Lucia 1816; Karl 1800, Ignatz 1803, Johann 1786, Franz 1791 — likely married out (bride's parish)",
       "Kostelec land book / 1798–1840 house no. 16/18 for Athanasius and his heirs"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "branch": "Lovecký (lovecky.json) — death dates",
+    "summary": "Started searching missing death dates (list: outputs/missing_death_dates.md). Josef Dobřický (P0258), innkeeper at Moravský Písek no. 90: died 10 Jul 1915 of lung tuberculosis, aged 41 (S0159; book 5680 fol. 444, scan 232), found via the deaths index letter D (scan 242). The entry also confirms his birth 11 Mar 1874, parents and marriage 9 Sep 1902. Same index: his father Josef Dobřický (P0264), trader, died 18 Jan 1904 of a stroke, aged 61, born 1 Mar 1842 (S0160); infant twins Rudolf and Josef (b. 16 May 1907, d. 22/24 May) of the no. 90 household (S0161). Marie Dobřická née Kolářová (P0259), widow and tobacconist at no. 90, died 8 Oct 1920 of a heart defect, aged 41 (S0162; book 5681 p. 43, scan 23), via the 1917–1949 deaths index letter D (scan 123); the entry confirms her birth (6 Sep 1879, Vážany), parents and marriage, and spells her mother's name clearly as Terezie Hrobařová. Second round: Jan Tihlařík (P0205) d. 10 Jul 1945, Uherské Hradiště hospital, typhoid, aged 73 (S0163); Jiří Dobřický (P0288) d. 11 Jan 1889, gamekeeper, aged 78 (S0164; repeats his parents, supporting Alžběta Slováčková/Václav Slováček); Marianna Dobřická née Nejezchlebová (P0265) d. 4 Apr 1914 at no. 206, aged 71, b. 25 Jan 1843 (S0165; entry corrected by the priest).",
+    "negative_searches": [
+      "Deaths index 1917–1949 (book 5681, scan 123), letter D: no other Marie Dobřická 1917–1949; 'Dobřická Anna, vdova' 1927 (no. 281, p. 91) is someone else",
+      "Deaths 1917–1949 (book 5681) index L (saved image, scan 131): the only Kateřina Lovecká is 1931, no. 131, p. 124 — opened (scan 64): born 1853 Tvarožná Lhota, widow of Josef Lovecký (d. 1925), daughter of Matouš Chmelař — NOT Kateřina née Kmínková (P0204). P0204 did not die in Moravský Písek 1917–1949 under the name Lovecká (remarried? moved? died after 1949?)",
+      "Deaths 1917–1949 (book 5681) index Š (scan 138): no Šingr/Šingrová — František Šingr (P0241) and Anděla Večeřová (P0242) did not die in Moravský Písek 1917–1949"
+    ],
+    "open_questions": [
+      "Terezie Hrobařová (P0267): surname now read clearly — confidence could be raised from 'probable'",
+      "Kateřina Lovecká née Kmínková (P0204): after 1949 (registry office Uherský Ostroh/Veselí) or remarried",
+      "Šingr couple (P0241/P0242): where did they live after 1907? (their daughter Štěpánka b. 1907 at no. 293)",
+      "Kateřina Blažková (P0289): alive 1889 — deaths 1889–1916, index D (book 5680, scan 242, left/middle columns not yet zoomed)",
+      "Alžběta Slováčková's origin read 'z Ohylic/Chylic?' in S0164 — compare with 'Hluk?' guess"
+    ],
+    "method_notes": "Visible Playwright Chromium on Acta Publica, paged inside the open viewer (no reloads), 6 s+ between steps. About 46 views today (scans + zooms) — at MZA's daily limit; next session no earlier than tomorrow, start with one scan."
   }
 ]
