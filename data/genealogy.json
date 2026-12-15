@@ -314,11 +314,11 @@
       "death_date": "2012",
       "birth_place": "Zlín, Česko",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0234",
+      "mother": "P0233",
       "sex": "M",
       "confidence": "confirmed",
-      "notes": "From the MyHeritage import only; not yet checked against records.",
+      "notes": "From the MyHeritage import only; not yet checked against records. Parents P0234 (Leopold b. 1901) + P0233 (Ludmila Vrlová) linked 2026-12-15 by inference from the family tree S0101 — not documented yet. Parents' marriage 23 Nov 1927 (S0103) fits a 1932 birth; link still not documented.",
       "provenance": "myheritage",
       "birth_surname": "Tureček",
       "married_surname": ""
@@ -3389,6 +3389,512 @@
       "provenance": "primary",
       "notes": "Died aged 18 days according to S0096; annotation appears 19 Jan 1900 but obtain birth entry to confirm. Buried 9 Feb 1900. Parents Jan Vajda and Františka, daughter of Nepomucena Rypka.",
       "review_status": "reviewed"
+    },
+    {
+      "id": "P0224",
+      "name": "František",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868): domkař in Zlín.",
+      "review_status": "imported",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as domkař (cottager)",
+          "date": "1868",
+          "place": "Zlín",
+          "source_id": "S0106",
+          "evidence": "František Tureček birth 27 Feb 1868, Zlín no. 330 (book 4158, scan 117, Tom. p. 230); † 28 Dec 1936 Zlín (annotation)"
+        }
+      ]
+    },
+    {
+      "id": "P0225",
+      "name": "Anna",
+      "sex": "F",
+      "birth_surname": "Baroňová",
+      "married_surname": "Turečková",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868) gives 'Anna roz. Baroň(?) z Zlína' — not Novotná as in the family tree S0101. Reading of the surname uncertain (Baroň/Baran/Barař); Novotná kept as alias.",
+      "review_status": "imported",
+      "aliases": [
+        "Novotná",
+        "Baranová"
+      ]
+    },
+    {
+      "id": "P0226",
+      "name": "František",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0224",
+      "mother": "P0225",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. II. Lived in Zlín. Married Rozálie c. 1862 (?). Source S0101 (family tree transcription), not yet checked in registers. S0103: domkař in Zlín, husband of Rosalie Hutař. S0106 (1868): domkař in Zlín, son of František Tureček, domkař in Zlín, and Anna roz. Baroň(?). S0108 (1945) calls him punčochář (stocking-maker) in Zlín; elder son Josef b. 25 Nov 1863 — so the marriage with Rozálie was before 1864 (tree: c. 1862).",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as domkař (cottager)",
+          "date": "1901",
+          "source_id": "S0103",
+          "evidence": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353)",
+          "place": "Zlín"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as domkař (cottager)",
+          "date": "1868",
+          "place": "Zlín",
+          "source_id": "S0106",
+          "evidence": "František Tureček birth 27 Feb 1868, Zlín no. 330 (book 4158, scan 117, Tom. p. 230); † 28 Dec 1936 Zlín (annotation)"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as punčochář (stocking-maker)",
+          "date": "",
+          "place": "Zlín",
+          "source_id": "S0108",
+          "evidence": "Josef Tureček death 15 Jun 1945, Zlín no. 564 (book 4204, scan 86, no. 169)"
+        }
+      ]
+    },
+    {
+      "id": "P0227",
+      "name": "Rozálie",
+      "sex": "F",
+      "birth_surname": "Hutařová",
+      "married_surname": "Turečková",
+      "birth_date": "1832",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0241",
+      "mother": "P0244",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. II. Maiden name uncertain (Hutová / Hůtová?). Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0103 names her 'Rosalie, daughter of Jan Hutař, weaver in Zlín' — maiden name Hutařová, not Hutová as read from the tree. Birth 1832 still unverified. S0106: 'Rozalia, daughter of Jan Hutař, weaver in Zlín, and his wife Kateřina roz. Pohl(?)'. Godfather 1868 Josef Hutař, domkař — possibly her brother.",
+      "review_status": "reviewed",
+      "aliases": [
+        "Rosalie",
+        "Hutová"
+      ]
+    },
+    {
+      "id": "P0228",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Zedník",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Father of Marie Zedníková. Source S0101 (family tree transcription), not yet checked in registers. Dead by Aug 1896: '† Josef Zedník' in S0104 (his widow Antonie was godmother). Died between 1874 and Aug 1896.",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as domkař (cottager)",
+          "date": "1901",
+          "source_id": "S0103",
+          "evidence": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353)",
+          "place": "Zlín"
+        }
+      ]
+    },
+    {
+      "id": "P0229",
+      "name": "Antonie",
+      "sex": "F",
+      "birth_surname": "Minaříková",
+      "married_surname": "Zedníková",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0242",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Maiden name uncertain (?). Source S0101 (family tree transcription), not yet checked in registers. S0103 confirms maiden name Minaříková (daughter of František Minařík, butcher in Zlín). S0104: widow of Josef Zedník by Aug 1896; godmother of grandson František. Still living Oct 1913, widow (godmother of Jaroslav, S0111).",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "P0230",
+      "name": "František",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1868-02-27",
+      "birth_place": "Zlín no. 330",
+      "death_date": "1936-12-28",
+      "death_place": "Zlín, Baťa hospital",
+      "father": "P0226",
+      "mother": "P0227",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. III. Lived in Zlín. Married Marie Zedníková c. 1899 (?). The 1890–1913 Tureček births in the index (S0102) are candidate children. Source S0101 (family tree transcription), not yet checked in registers. S0103 gives birth 22 Feb 1868 and marriage Nov 1895 (tree said c. 1899). Death 28 Dec 1936 at the Baťa hospital, Zlín, confirmed by the death register (S0109): married, shoemaker, aged 68, adynamia cordis. Married 2 Nov 1895 (S0104, S0105 agree; my 7/11 reading of S0103 was probably a misread 2). Own birth entry S0106: born 27 Feb 1868 (baptised 28 Feb), Zlín no. 330 — children's entries say 22/2 1868; original preferred, and his death entry S0109 also says 27 Feb.",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as obuvník (shoemaker)",
+          "date": "1901",
+          "source_id": "S0103",
+          "evidence": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353)",
+          "place": "Zlín"
+        },
+        {
+          "type": "birth",
+          "value": "born 27 Feb, baptised 28 Feb 1868",
+          "date": "1868-02-27",
+          "place": "Zlín no. 330",
+          "source_id": "S0106",
+          "evidence": "František Tureček birth 27 Feb 1868, Zlín no. 330 (book 4158, scan 117, Tom. p. 230); † 28 Dec 1936 Zlín (annotation)"
+        }
+      ]
+    },
+    {
+      "id": "P0231",
+      "name": "Marie",
+      "sex": "F",
+      "birth_surname": "Zedníková",
+      "married_surname": "Turečková",
+      "birth_date": "1874-08-29",
+      "birth_place": "Zlín",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0228",
+      "mother": "P0229",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. III. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0103: Maria, daughter of Josef Zedník, domkař in Zlín, and Antonie Minařík; b. 29 Aug 1874. Alive and married on 28 Dec 1936 (husband's death S0109). Not found in Zlín deaths 1935–1943 (book 4203, per user) or 1944–1949 (book 4204) — so died after 1949 or outside Zlín parish.",
+      "review_status": "reviewed",
+      "aliases": [
+        "Maria"
+      ]
+    },
+    {
+      "id": "P0232",
+      "name": "(unknown)",
+      "sex": "M",
+      "birth_surname": "Vrla",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "Březnice",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "possible",
+      "provenance": "manual",
+      "notes": "Presumed father of Ludmila Vrlová; from Březnice (near Zlín). Source S0101 (family tree transcription), not yet checked in registers.",
+      "review_status": "imported"
+    },
+    {
+      "id": "P0233",
+      "name": "Ludmila",
+      "sex": "F",
+      "birth_surname": "Vrlová",
+      "married_surname": "Turečková",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0232",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Wife of Leopold Tureček (b. 1901?). Family from Březnice; lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0103 margin: married Leopold Tureček 23 Nov 1927 in Březnice; 'Ludmila Vrlová, Březnice'.",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "P0234",
+      "name": "Leopold",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1901-03-07",
+      "birth_place": "Zlín no. 239",
+      "death_date": "1984",
+      "death_place": "",
+      "father": "P0230",
+      "mother": "P0231",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. IV; tree gives birth 1901 (?). Births index S0102: 'Tureček Josef / Tureček Leopold — dvojčata', 1901, p. 351. Death 1984 from the user's family knowledge (not in tree). Presumed father of Leopold (P0018, b. 1932) — link inferred, verify. Source S0101 (family tree transcription), not yet checked in registers. S0103: born 7 Mar 1901, Zlín no. 239, twin of Josef; marginal note of marriage 23 Nov 1927 in Březnice to Ludmila Vrlová. Death 1984 still from family knowledge.",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "twin, born 7 Mar 1901, baptised 9 Mar",
+          "date": "1901-03-07",
+          "source_id": "S0103",
+          "evidence": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353)",
+          "place": "Zlín no. 239"
+        }
+      ]
+    },
+    {
+      "id": "P0235",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1901-03-07",
+      "birth_place": "Zlín no. 239",
+      "death_date": "1901-04-17",
+      "death_place": "Zlín",
+      "father": "P0230",
+      "mother": "P0231",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. IV, born and died 1901. Probably Leopold's twin (index S0102, p. 351) — verify. Kept separate from the other Josef b. 1901 as in the tree. Source S0101 (family tree transcription), not yet checked in registers. S0103: twin of Leopold, born 7 Mar 1901; annotation '† 17/4. 1901'.",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "P0236",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1901",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0230",
+      "mother": "P0231",
+      "confidence": "possible",
+      "provenance": "manual",
+      "notes": "Gen. IV, second Josef b. 1901 in the tree, with an unidentified event in 1926. Possibly the same person as the Josef who died 1901, or a misreading — kept separate on purpose. Source S0101 (family tree transcription), not yet checked in registers. The 1901 register (S0103) has only one Josef in this family, who died 17 Apr 1901, so this second Josef is doubtful. Perhaps the tree meant the godfather Josef Tureček, locksmith in Zlín (probably a relative). Kept as entered. Possibly a confusion with uncle Josef Tureček (b. 1863, d. 1945, P0245).",
+      "review_status": "imported"
+    },
+    {
+      "id": "P0237",
+      "name": "František",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1896-08-12",
+      "birth_place": "Zlín no. 343",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0230",
+      "mother": "P0231",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. IV, birth unknown. Index S0102 has Tureček František/Františka born 1890, 1896 — but those predate the c.1899 marriage; check. Source S0101 (family tree transcription), not yet checked in registers. S0104: eldest known child, b. 12 Aug 1896, no. 343. Civil marriage to Maria Schindlerová, validated in church (sanatio in radice) 2 May 1950, Gottwaldov-Zlín. Not the František Tureček who died 15 May 1947 in Zlín (S0107: b. 1902 Zvole, son of Anna Turečková).",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 12 Aug, baptised 14 Aug 1896",
+          "date": "1896-08-12",
+          "place": "Zlín no. 343",
+          "source_id": "S0104",
+          "evidence": "František Tureček birth 12 Aug 1896, Zlín no. 343 (book 4159, p. 284, scan 286)"
+        }
+      ]
+    },
+    {
+      "id": "P0238",
+      "name": "Anna",
+      "sex": "F",
+      "birth_surname": "Turečková",
+      "married_surname": "",
+      "birth_date": "1898-07-23",
+      "birth_place": "Zlín no. 239",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0230",
+      "mother": "P0231",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. IV, birth unknown. Index S0102 has Anna born 1898 (no. 239) — check. Source S0101 (family tree transcription), not yet checked in registers. S0105: born 23 Jul 1898, no. 239, baptised 24 Jul. Godparents Josef Tureček (locksmith) and Maria.",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "P0239",
+      "name": "Marie",
+      "sex": "F",
+      "birth_surname": "Turečková",
+      "married_surname": "",
+      "birth_date": "1905-03-05",
+      "birth_place": "Zlín no. 239",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0230",
+      "mother": "P0231",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. IV (Marie/Maria). Tree has an unclear annotation 'Cookie (?)'. Index S0102: Turečková Marie 1905, p. 415. Source S0101 (family tree transcription), not yet checked in registers. S0110: born 5 Mar 1905, baptised 6 Mar, no. 239; godmother grandmother Antonie Zedníková. The tree's 'Cookie (?)' annotation remains unexplained.",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "P0240",
+      "name": "Jaroslav",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1913-09-29",
+      "birth_place": "Zlín no. 229",
+      "death_date": "1924",
+      "death_place": "",
+      "father": "P0230",
+      "mother": "P0231",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Gen. IV. Index S0102: Tureček Jaroslav 1913, p. 567. Source S0101 (family tree transcription), not yet checked in registers. S0111: born 29 Sep 1913, baptised 21 Oct, no. 229 (family had moved from no. 239). No death note in the birth register — death 1924 still from the tree only.",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "P0241",
+      "name": "Jan",
+      "sex": "M",
+      "birth_surname": "Hutař",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Weaver (tkalec) in Zlín; father of Rosalie Turečková, named in S0103.",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as tkalec (weaver)",
+          "date": "1901",
+          "source_id": "S0103",
+          "evidence": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353)",
+          "place": "Zlín"
+        }
+      ]
+    },
+    {
+      "id": "P0242",
+      "name": "František",
+      "sex": "M",
+      "birth_surname": "Minařík",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Butcher (řezník) in Zlín; father of Antonie Zedníková, named in S0103.",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as řezník (butcher)",
+          "date": "1901",
+          "source_id": "S0103",
+          "evidence": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353)",
+          "place": "Zlín"
+        }
+      ]
+    },
+    {
+      "id": "P0243",
+      "name": "Maria",
+      "sex": "F",
+      "birth_surname": "Schindlerová",
+      "married_surname": "Turečková",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [
+        "Marie"
+      ],
+      "notes": "Wife of František Tureček (b. 1896, P0237); civil marriage, sanated in church 2 May 1950 in Gottwaldov-Zlín (margin of S0104). Spelling 'Schindlerová' from the Latin note."
+    },
+    {
+      "id": "P0244",
+      "name": "Kateřina",
+      "sex": "F",
+      "birth_surname": "Pohlová",
+      "married_surname": "Hutařová",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [
+        "Pohl"
+      ],
+      "notes": "Wife of Jan Hutař, weaver in Zlín; mother of Rozálie Turečková. S0106: 'Kateřiny roz. Pohl(?)' — surname reading uncertain."
+    },
+    {
+      "id": "P0245",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1863-11-25",
+      "birth_place": "Zlín",
+      "death_date": "1945-06-15",
+      "death_place": "Zlín no. 564",
+      "father": "P0226",
+      "mother": "P0227",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "Elder brother of František (b. 1868). S0108: retired, widower, died 15 Jun 1945 at Zlín no. 564, aged 81. Probably the godfather 'Josef Tureček, zámečník (locksmith) in Zlín, and his wife Maria' of his nephews and nieces in 1898 and 1901 (S0105, S0103) — identity inferred, not stated. Birth entry (1863, book 4158) not yet read.",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "soukromník (retired)",
+          "date": "1945",
+          "place": "Zlín no. 564",
+          "source_id": "S0108",
+          "evidence": "Josef Tureček death 15 Jun 1945, Zlín no. 564 (book 4204, scan 86, no. 169)"
+        }
+      ]
     }
   ],
   "events": [
@@ -4694,6 +5200,218 @@
         "S0100"
       ],
       "notes": "Birth and baptism dates appear as 17/17 March; son of Athanasius and Anastasia."
+    },
+    {
+      "id": "E1901-birth-leopold-josef-turecek-twins-index",
+      "event_type": "Birth",
+      "date": "1901-03-07",
+      "place": "Zlín no. 239",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0234",
+      "source_ids": [
+        "S0103",
+        "S0102"
+      ],
+      "notes": "Born 7 Mar, baptised 9 Mar 1901; twin of Josef (P0235). Book 4159, p. 351, scan 353."
+    },
+    {
+      "id": "E1901-03-07-birth-josef-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1901-03-07",
+      "place": "Zlín no. 239",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0235",
+      "source_ids": [
+        "S0103"
+      ],
+      "notes": "Twin of Leopold; died 17 Apr 1901."
+    },
+    {
+      "id": "E1901-04-17-death-josef-turecek-zlin",
+      "event_type": "Death",
+      "date": "1901-04-17",
+      "place": "Zlín",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "P0235",
+      "source_ids": [
+        "S0103"
+      ],
+      "notes": "From annotation in the birth register only; death entry not yet read."
+    },
+    {
+      "id": "E1895-11-02-marriage-frantisek-turecek-maria-zednikova",
+      "event_type": "Marriage",
+      "date": "1895-11-02",
+      "place": "Zlín (presumed)",
+      "confidence": "probable",
+      "provenance": "primary",
+      "groom_id": "P0230",
+      "bride_id": "P0231",
+      "source_ids": [
+        "S0104",
+        "S0105",
+        "S0103",
+        "S0109",
+        "S0110",
+        "S0111"
+      ],
+      "notes": "2/11 1895 stated in S0104, S0105, S0110 and S0111; S0103 read as 7/11 (likely a misread 2). Marriage entry not yet read. S0109 (1936 death) reads 'Sezdán 2./10. 1895' — month conflict (Oct vs Nov); 2 Nov kept (two sources)."
+    },
+    {
+      "id": "E1927-11-23-marriage-leopold-turecek-ludmila-vrlova",
+      "event_type": "Marriage",
+      "date": "1927-11-23",
+      "place": "Březnice",
+      "confidence": "probable",
+      "provenance": "primary",
+      "groom_id": "P0234",
+      "bride_id": "P0233",
+      "source_ids": [
+        "S0103"
+      ],
+      "notes": "Marginal note on Leopold's baptism entry; marriage entry not yet read."
+    },
+    {
+      "id": "E1868-02-27-birth-frantisek-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1868-02-27",
+      "place": "Zlín no. 330",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0230",
+      "source_ids": [
+        "S0106",
+        "S0103",
+        "S0104",
+        "S0105",
+        "S0109"
+      ],
+      "notes": "Own birth entry: born 27, baptised 28 Feb 1868. Children's entries give 22/2 1868."
+    },
+    {
+      "id": "E1874-08-29-birth-maria-zednikova-zlin",
+      "event_type": "Birth",
+      "date": "1874-08-29",
+      "place": "Zlín",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "P0231",
+      "source_ids": [
+        "S0103",
+        "S0104",
+        "S0105"
+      ],
+      "notes": "Stated in her children's baptism; own birth entry not yet read."
+    },
+    {
+      "id": "E1896-08-12-birth-frantisek-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1896-08-12",
+      "place": "Zlín no. 343",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0237",
+      "source_ids": [
+        "S0104"
+      ],
+      "notes": "Baptised 14 Aug 1896."
+    },
+    {
+      "id": "E1950-05-02-marriage-validation-frantisek-turecek-maria-schindlerova",
+      "event_type": "Marriage",
+      "date": "1950-05-02",
+      "place": "Gottwaldov (Zlín)",
+      "confidence": "probable",
+      "provenance": "primary",
+      "groom_id": "P0237",
+      "bride_id": "P0243",
+      "source_ids": [
+        "S0104"
+      ],
+      "notes": "Church validation (sanatio in radice) of an earlier civil marriage; civil marriage date unknown."
+    },
+    {
+      "id": "E1898-07-23-birth-anna-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1898-07-23",
+      "place": "Zlín no. 239",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0238",
+      "source_ids": [
+        "S0105"
+      ],
+      "notes": "Baptised 24 Jul 1898."
+    },
+    {
+      "id": "E1936-12-28-death-frantisek-turecek-zlin",
+      "event_type": "Death",
+      "date": "1936-12-28",
+      "place": "Zlín, Baťa hospital",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0230",
+      "source_ids": [
+        "S0109",
+        "S0106",
+        "S0101"
+      ],
+      "notes": "Buried 30 Dec 1936; adynamia cordis; aged 68 y 10 m 1 d; married."
+    },
+    {
+      "id": "E1863-11-25-birth-josef-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1863-11-25",
+      "place": "Zlín",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "P0245",
+      "source_ids": [
+        "S0108"
+      ],
+      "notes": "From his death entry; birth entry not yet read."
+    },
+    {
+      "id": "E1945-06-15-death-josef-turecek-zlin",
+      "event_type": "Death",
+      "date": "1945-06-15",
+      "place": "Zlín no. 564",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0245",
+      "source_ids": [
+        "S0108"
+      ],
+      "notes": "Buried 18 Jun 1945; marasmus senilis; aged 81 y 6 m 20 d; widower."
+    },
+    {
+      "id": "E1905-03-05-birth-maria-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1905-03-05",
+      "place": "Zlín no. 239",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0239",
+      "source_ids": [
+        "S0110"
+      ],
+      "notes": "Baptised 6 Mar 1905."
+    },
+    {
+      "id": "E1913-09-29-birth-jaroslav-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1913-09-29",
+      "place": "Zlín no. 229",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0240",
+      "source_ids": [
+        "S0111"
+      ],
+      "notes": "Baptised 21 Oct 1913."
     }
   ],
   "sources": [
@@ -5886,6 +6604,149 @@
       "reliability": "high",
       "priority": "primary",
       "notes": "User supplied entry image and direct URL: book 7857, scan 144, folio 285. 17/17 March appears in date column. Mother Anastasia, daughter of late Johann Tomanek; transcription needs confirmation."
+    },
+    {
+      "id": "S0101",
+      "title": "Handwritten Tureček family tree (photo), transcribed by the user — 4 generations, Zlín",
+      "type": "User-supplied transcription of handwritten family tree",
+      "parish": "Zlín",
+      "date": "",
+      "archive_url": "",
+      "image_url": "",
+      "local_image": "",
+      "reliability": "unverified",
+      "priority": "secondary",
+      "notes": "Transcription pasted 2026-12-15. '(?)' marks uncertain readings. Dates and relationships not checked against registers. Lower-left part of the tree is outside the photo. Two Josef Tureček b. 1901 deliberately kept apart."
+    },
+    {
+      "id": "S0102",
+      "title": "Zlín births 1880–1915 (book 4159), index letter T (user screenshot) — Tureček entries incl. twins Josef + Leopold 1901, p. 351",
+      "type": "Parish birth register index",
+      "parish": "Zlín",
+      "date": "",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10705",
+      "image_url": "",
+      "local_image": "media/turecek/zlin_births_index_T_1880-1914.png",
+      "reliability": "medium",
+      "priority": "primary",
+      "notes": "Low-res screenshot of the index in book 4159 (MZA detail 10705); index scan number not recorded. Page p. = scan − 2 (p. 351 = scan 353). Tureček entries (year, page): 1890 František 183; 1893 Františka 220; 1895 Marie ~25?; 1896 František/Františka no. 243, 284; 1898 Antonín(?) no. 226, 317; 1898 Anna no. 239; 1901 Josef + Leopold (dvojčata) 351; 1905 Marie 415; 1906 Stanislav 440; 1909 Leopold(?) II/505 surname unclear; 1913 Jaroslav 567; 1913 Františka(?) 569."
+    },
+    {
+      "id": "S0103",
+      "title": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353); father František son of František and Rosalie Hutař; mother Maria Zedník daughter of Josef and Antonie Minařík",
+      "type": "Parish birth/baptism register",
+      "parish": "Zlín",
+      "date": "1901-03-07",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-03520.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-03520.jp2",
+      "local_image": "media/turecek/zlin_4159_scan353_1901_twins_left_father.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 in a visible Playwright Chromium (zoomed viewer screenshots; second crop media/turecek/zlin_4159_scan353_1901_twins_right_mother.png). Born 7 Mar, baptised 9 Mar 1901, no. 239. Josef: '† 17/4. 1901'. Leopold, margin: 'Byl oddán 23/11. 1927 v Březnici s Ludmilou Vrlovou, Březnice'. Father František Tureček, obuvník (shoemaker) in Zlín, b. 22/2 1868, son of František Tureček, domkař in Zlín, and Rosalie, daughter of Jan Hutař, tkalec (weaver) in Zlín. Mother Maria, daughter of Josef Zedník, domkař in Zlín, and Antonie, daughter of František Minařík, řezník (butcher) in Zlín; b. 29/8 1874; parents married 7/11 1895. Godparents Josef Tureček, zámečník (locksmith) in Zlín, and his wife Maria; midwife Antonia Svobodová no. 516; priest Ignát Nepustil."
+    },
+    {
+      "id": "S0104",
+      "title": "František Tureček birth 12 Aug 1896, Zlín no. 343 (book 4159, p. 284, scan 286); son of František Tureček, shoemaker, and Maria Zedník; parents married 2 Nov 1895",
+      "type": "Parish birth/baptism register",
+      "parish": "Zlín",
+      "date": "1896-08-12",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-02850.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-02850.jp2",
+      "local_image": "media/turecek/zlin_4159_scan286_1896_frantisek_page.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15, page opened by the user in the Playwright Chromium; zoom crops ..._margin.png and ..._mother.png. Born 12 Aug, baptised 14 Aug 1896, no. 343. Father František Tureček, obuvník in Zlín, son of František Tureček, domkař, and Rosalie née Jan Hutař, tkadlec in Zlín; b. 22/2 1868. Mother Maria, daughter of † Josef Zedník, domkař in Zlín, and Antonie née František Minařík, řezník in Zlín; b. 29/8 1874; married 2/11 1895 (clear here; the 1901 entry S0103 was read as 7/11). Godparents Martin Meřička(?), obuvník in Zlín, and Antonie Zedník, widow of † Josef Zedník in Zlín (the child's grandmother). Priest František Úlehla, kooperátor; midwife Antonia Svobodová no. 516. Margin (Latin): 'Matrimonium civile cum Maria Schindlerová in radice sanatum est die 2/5 1950 in Gottw.-Zlín'."
+    },
+    {
+      "id": "S0105",
+      "title": "Anna Turečková birth 23 Jul 1898, Zlín no. 239 (book 4159, p. 316, scan 318); daughter of František Tureček, shoemaker, and Maria Zedník; parents married 2 Nov 1895",
+      "type": "Parish birth/baptism register",
+      "parish": "Zlín",
+      "date": "1898-07-23",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-03170.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-03170.jp2",
+      "local_image": "media/turecek/zlin_4159_scan318_1898_anna_page.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15, page opened by the user; zoom crop ..._mother_godparents.png. Born 23 Jul, baptised 24 Jul 1898 (červenec), no. 239. Parents and grandparents as in S0103/S0104 (father b. 22/2 1868; mother b. 29/8 1874; married 2/11 1895; Josef Zedník marked †). Godparents Josef Tureček, zámečník (locksmith) in Zlín, and Maria his wife; midwife Antonia Svobodová no. 516. No marginal note seen. Same page: row above (no. 84, Pavlína Anna, b. 19 Jul 1898) has father Vincenc Juříček(?)/Tureček(?), miller in Zlín — surname not checked, probably not this family."
+    },
+    {
+      "id": "S0106",
+      "title": "František Tureček birth 27 Feb 1868, Zlín no. 330 (book 4158, scan 117, Tom. p. 230); † 28 Dec 1936 Zlín (annotation); son of František Tureček, domkař, and Rozalia Hutař; grandparents František Tureček + Anna Baroň(?), Jan Hutař + Kateřina Pohl(?)",
+      "type": "Parish birth/baptism register",
+      "parish": "Zlín",
+      "date": "1868-02-27",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3967?image=216000010-000253-003371-000000-004158-000000-FM-B09737-01170.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3967?image=216000010-000253-003371-000000-004158-000000-FM-B09737-01170.jp2",
+      "local_image": "media/turecek/zlin_4158_scan117_1868_frantisek_page.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15, page found and zoomed by the user; my zoom crops ..._date.png and ..._parents.png. Book 4158 = Zlín births 1857–1879 (MZA detail 3967). 'naroz. 27, křtěn 28' Únor 1868, no. 330 — the children's entries (S0103–S0105) give 22/2 1868; the original is preferred. Father František Tureček, domkař v Zlíně, son of František Tureček, domkař v Zlíně, and his wife Anna roz. Baroň(?) [reading uncertain: Baroň/Baran/Barař] z Zlína. Mother Rozalia, daughter of Jan Hutař, tkadlec v Zlíně, and his wife Kateřina roz. Pohl(?). Godparents (†† = proxies) Josef Hutař, domkař v K…(?) [Kvasice?], and Františka his wife; name-writer Marcell Surkánek (cooperator). Midwife Anna Hay(ová) no. 44 v Zlíně; baptised by Jan Sauček, farář. Annotation in a later hand: '+28. 12. 1936 ve Zlíně'."
+    },
+    {
+      "id": "S0107",
+      "title": "František Tureček death 15 May 1947, Zlín no. 1590 (book 4204, scan 182, no. 106) — b. 28 May 1902 Zvole, son of Anna Turečková; NOT P0237",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1947-05-15",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/12257?image=216000010-000253-003371-000000-004204-000000-00-01820.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/12257?image=216000010-000253-003371-000000-004204-000000-00-01820.jp2",
+      "local_image": "media/turecek/zlin_4204_scan182_1947_frantisek_death_other.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 (page opened by the user). Book 4204 = Zlín deaths 1944–1949 (MZA detail 12257). Entry 106, vol. VII p. 340: Tureček František, obchodník (merchant) ve Zlíně, ženatý, son of Anna Turečková, dělnice ve Zvoli, daughter of Pavel Tureček, domkař v Lužné, and Marie Válková. Born 28.5.1902 ve Zvoli; married 25.10.'1905' (sic — impossible, probably 1925/1935) Zlín. Died 15 May, buried 17 May 1947 (Horní Mlýnská cemetery), Zlín no. 1590, aged 44 y 11 m 17 d, cause Tbc pulm. (death certificate no. 116); priest Bernard Březovský, kaplan; buried by Viktor Ruppert, katecheta. Negative result for this family: born 1902 to an unmarried mother from Zvole, grandfather Pavel Tureček of Lužná — not František b. 1896 (P0237), who was alive in May 1950 (S0104 margin). Kept as a separate Tureček line; not added to the tree."
+    },
+    {
+      "id": "S0108",
+      "title": "Josef Tureček death 15 Jun 1945, Zlín no. 564 (book 4204, scan 86, no. 169); b. 25 Nov 1863 Zlín, son of František Tureček, stocking-maker, and Rozalie Hutařová",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1945-06-15",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/12257?image=216000010-000253-003371-000000-004204-000000-00-00860.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/12257?image=216000010-000253-003371-000000-004204-000000-00-00860.jp2",
+      "local_image": "media/turecek/zlin_4204_scan86_1945_josef_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the user's zoomed view of book 4204 (Zlín deaths 1944–1949), scan 86. Entry 169, vol. VII p. 161: Tureček Josef, soukromník (retired, of private means) ve Zlíně, vdovec (widower), son of František Tureček, punčochář (stocking-maker) ve Zlíně, and Rozalie Hutařová. Born 25/11 1863 Zlín. Died 15 June, buried 18 June 1945 (Zlín, Školská cemetery), house no. 564, aged 81 y 6 m 20 d; cause marasmus senilis (doctor Josef Zavadil, Zlín, certificate no. 197); buried by Msgre František Úlehla, Zlín."
+    },
+    {
+      "id": "S0109",
+      "title": "František Tureček death 28 Dec 1936, Zlín Baťa hospital (book 4203, p. 86, scan 45, no. 188); married; b. 27 Feb 1868 Zlín; son of František Tureček, domkař, and Rozalie Hutařová",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1936-12-28",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/11609?image=216000010-000253-003371-000000-004203-000000-00-B07909-00440.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/11609?image=216000010-000253-003371-000000-004203-000000-00-B07909-00440.jp2",
+      "local_image": "media/turecek/zlin_4203_scan45_1936_frantisek_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15, page opened by the user. Book 4203 = Zlín deaths 1935–1943 (MZA detail 11609), vol. VI, p. 86, entry 188. Tureček František, obuvník ve Zlíně, ženatý (married — wife still living), son of František Tureček, domkař ve Zlíně, and his wife Rozalie Hutařová. Born 27 února 1868 ve Zlíně, p. o. Zlín. 'Sezdán 2./10. 1895' as read (Oct) — S0104/S0105 give 2/11 1895. Died 28 Dec 1936 at Zlín, Baťova nemocnice; buried 30 Dec; aged 68 y 10 m 1 d; cause adynamia cordis (certificate no. 224). Certified by Msgre … Vavrušek(?), farář; buried by P. Josef Vrdlík(?), katecheta. User: the only Tureček entry in this book (1935–1943), so Marie née Zedníková did not die in Zlín parish 1935–1949."
+    },
+    {
+      "id": "S0110",
+      "title": "Maria Turečková birth 5 Mar 1905, Zlín no. 239 (book 4159, p. 415, scan 417); daughter of František Tureček, shoemaker, and Maria Zedník; parents married 2 Nov 1895",
+      "type": "Parish birth/baptism register",
+      "parish": "Zlín",
+      "date": "1905-03-05",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-04160.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-04160.jp2",
+      "local_image": "media/turecek/zlin_4159_scan417_1905_marie_page.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (scan 417; URL in the address bar still showed the earlier image id 04160, the viewer showed 417). First row of p. 415: born 5 Mar (březen), baptised 6 Mar 1905, no. 239, 'Maria'. Father František Tureček, obuvník ve Zlíně, son of František Tureček, domkař, and Rosalie daughter of Jan Hutař, tkadlec; b. 22/2 1868 (sic — his own entry says 27/2). Mother Maria, daughter of Josef Zedník, domkař ve Zlíně, and Antonie daughter of František Minařík, řezník; b. 29/8 1874; married 2/11 1895. Baptised by František Úlehla, katecheta; midwife Maria Fibrychová no. 66. Godmother Antonie Zedník(ová) (grandmother; status column cut off at right). No marginal note seen. Not zoomed."
+    },
+    {
+      "id": "S0111",
+      "title": "Jaroslav Tureček birth 29 Sep 1913, Zlín no. 229 (book 4159, vol. IV p. 567, scan 572); son of František Tureček, shoemaker, and Maria Zedník; parents married 2 Nov 1895",
+      "type": "Parish birth/baptism register",
+      "parish": "Zlín",
+      "date": "1913-09-29",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-05710.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10705?image=216000010-000253-003371-000000-004159-000000-00-B01109-05710.jp2",
+      "local_image": "media/turecek/zlin_4159_scan572_1913_jaroslav_row.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 572; address bar image id 05710) and one zoom; full page crop ..._page.png. Born 29 Sep (září), baptised 21 Oct (říjen) 1913, no. 229 (not 239). Father František Tureček, obuvník ve Zlíně, son of František Tureček, domkař, and Rosalie daughter of Jan Hutař, tkadlec; b. 22/2 1868 (sic). Mother Maria, daughter of Josef Zedník, domkař, and Antonie daughter of František Minařík, řezník; b. 29/8 1874; married 2/11 1895. Baptised by Ignát Nepustil, farář; midwife Marie Fibrychová no. 145. Godmother Antonie Zedníková, 'vdova po † Josefu Zedníkovi, domkaři ve Zlíně' — still living in Oct 1913. No marginal note (no death annotation)."
     }
   ]
 }
