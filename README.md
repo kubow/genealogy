@@ -42,6 +42,8 @@ JSON guard rails:
 
 - `python3 scripts/genealogy_guardrails.py check`
 - `python3 scripts/genealogy_guardrails.py fix`
+- JSON is stored as readable UTF-8 (`š`, not `\u0161`). Scripts that edit a database should
+  write it with `save_db()` from `scripts/genealogy_builder.py`, so diffs stay small.
 
 Read-only static site (GitHub Pages):
 

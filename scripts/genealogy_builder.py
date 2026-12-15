@@ -132,7 +132,7 @@ def save_db(db: Dict[str, List[Dict[str, str]]], data_path: Path | None = None) 
     """Save a database. The static site is rebuilt separately (`site` command)."""
     path = data_path or DATA_PATH
     path.parent.mkdir(parents=True, exist_ok=True)
-    payload = json.dumps(db, indent=2, ensure_ascii=True) + "\n"
+    payload = json.dumps(db, indent=2, ensure_ascii=False) + "\n"
     path.write_text(payload, encoding="utf-8")
 
 
@@ -666,7 +666,7 @@ def write_duplicate_report(min_score: int = 45) -> Dict[str, Any]:
     report = build_duplicate_report(min_score=min_score)
     pairs = report["pairs"]
 
-    write_text(EXPORTS_DIR / "duplicate-report.json", json.dumps(report, indent=2, ensure_ascii=True) + "\n")
+    write_text(EXPORTS_DIR / "duplicate-report.json", json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     write_csv(EXPORTS_DIR / "duplicate-report.csv", pairs)
 
     lines = [
@@ -882,7 +882,7 @@ def build_sync_report(path: Path) -> Dict[str, Any]:
 
 def write_sync_report(path: Path) -> Dict[str, Any]:
     report = build_sync_report(path)
-    write_text(EXPORTS_DIR / "sync-report.json", json.dumps(report, indent=2, ensure_ascii=True) + "\n")
+    write_text(EXPORTS_DIR / "sync-report.json", json.dumps(report, indent=2, ensure_ascii=False) + "\n")
 
     lines = [
         "# GEDCOM Sync Report",
@@ -1223,7 +1223,7 @@ def build_static_site(db: Dict[str, List[Dict[str, str]]]) -> None:
             safe_name = f"{Path(name).stem}-{source.get('id', 'source')}-{src_path.name}"
             shutil.copy2(src_path, assets_dir / safe_name)
             source["local_image"] = f"./assets/media/{safe_name}"
-        write_text(SITE_DIR / "data" / name, json.dumps(static_db, indent=2, ensure_ascii=True) + "\n")
+        write_text(SITE_DIR / "data" / name, json.dumps(static_db, indent=2, ensure_ascii=False) + "\n")
 
 
 def build_exports() -> Tuple[int, int, int]:
