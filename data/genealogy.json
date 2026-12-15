@@ -318,7 +318,7 @@
       "mother": "P0233",
       "sex": "M",
       "confidence": "confirmed",
-      "notes": "From the MyHeritage import only; not yet checked against records. Parents P0234 (Leopold b. 1901) + P0233 (Ludmila Vrlová) linked 2026-12-15 by inference from the family tree S0101 — not documented yet. Parents' marriage 23 Nov 1927 (S0103) fits a 1932 birth; link still not documented.",
+      "notes": "From the MyHeritage import only; not yet checked against records. Parents P0234 (Leopold b. 1901) + P0233 (Ludmila Vrlová) linked 2026-12-15 by inference from the family tree S0101 — not documented yet. Parents' marriage 23 Nov 1927 (S0103) fits a 1932 birth; link still not documented. Leopold + Ludmila had an earlier son Miroslav (1927, S0114), so the couple was having children in Zlín — consistent with a 1932 son, still undocumented.",
       "provenance": "myheritage",
       "birth_surname": "Tureček",
       "married_surname": ""
@@ -3630,9 +3630,9 @@
       "death_place": "",
       "father": "P0232",
       "mother": "",
-      "confidence": "probable",
+      "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Wife of Leopold Tureček (b. 1901?). Family from Březnice; lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0103 margin: married Leopold Tureček 23 Nov 1927 in Březnice; 'Ludmila Vrlová, Březnice'.",
+      "notes": "Wife of Leopold Tureček (b. 1901?). Family from Březnice; lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0103 margin: married Leopold Tureček 23 Nov 1927 in Březnice; 'Ludmila Vrlová, Březnice'. S0114 (Dec 1927) names her as Leopold's wife, Ludmila Vrlová — confirms the marriage; son Miroslav b. 29 Nov 1927.",
       "review_status": "reviewed"
     },
     {
@@ -3649,7 +3649,7 @@
       "mother": "P0231",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. IV; tree gives birth 1901 (?). Births index S0102: 'Tureček Josef / Tureček Leopold — dvojčata', 1901, p. 351. Death 1984 from the user's family knowledge (not in tree). Presumed father of Leopold (P0018, b. 1932) — link inferred, verify. Source S0101 (family tree transcription), not yet checked in registers. S0103: born 7 Mar 1901, Zlín no. 239, twin of Josef; marginal note of marriage 23 Nov 1927 in Březnice to Ludmila Vrlová. Death 1984 still from family knowledge.",
+      "notes": "Gen. IV; tree gives birth 1901 (?). Births index S0102: 'Tureček Josef / Tureček Leopold — dvojčata', 1901, p. 351. Death 1984 from the user's family knowledge (not in tree). Presumed father of Leopold (P0018, b. 1932) — link inferred, verify. Source S0101 (family tree transcription), not yet checked in registers. S0103: born 7 Mar 1901, Zlín no. 239, twin of Josef; marginal note of marriage 23 Nov 1927 in Březnice to Ludmila Vrlová. Death 1984 still from family knowledge. S0114 (Dec 1927): shoemaker (obuvník) in Zlín, living at no. 239; son Miroslav b. 29 Nov 1927.",
       "review_status": "reviewed",
       "facts": [
         {
@@ -3659,6 +3659,14 @@
           "source_id": "S0103",
           "evidence": "Tureček twins Josef + Leopold birth 7 Mar 1901, Zlín no. 239 (book 4159, p. 351, scan 353)",
           "place": "Zlín no. 239"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as obuvník (shoemaker)",
+          "date": "1927",
+          "place": "Zlín no. 239",
+          "source_id": "S0114",
+          "evidence": "Miroslav Tureček death 24 Dec 1927, Zlín no. 239 (book 4202, vol. V p. 368, scan 189)"
         }
       ]
     },
@@ -3710,7 +3718,7 @@
       "mother": "P0231",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. IV, birth unknown. Index S0102 has Tureček František/Františka born 1890, 1896 — but those predate the c.1899 marriage; check. Source S0101 (family tree transcription), not yet checked in registers. S0104: eldest known child, b. 12 Aug 1896, no. 343. Civil marriage to Maria Schindlerová, validated in church (sanatio in radice) 2 May 1950, Gottwaldov-Zlín. Not the František Tureček who died 15 May 1947 in Zlín (S0107: b. 1902 Zvole, son of Anna Turečková).",
+      "notes": "Gen. IV, birth unknown. Index S0102 has Tureček František/Františka born 1890, 1896 — but those predate the c.1899 marriage; check. Source S0101 (family tree transcription), not yet checked in registers. S0104: eldest known child, b. 12 Aug 1896, no. 343. Civil marriage to Maria Schindlerová, validated in church (sanatio in radice) 2 May 1950, Gottwaldov-Zlín. Not the František Tureček who died 15 May 1947 in Zlín (S0107: b. 1902 Zvole, son of Anna Turečková). Possible first wife: a František Tureček, shoemaker in Zlín, + Marie Pelíšková had son Ladislav (b. 2 Aug 1925 Bučovice, d. 3 Mar 1927 Zlín, S0113) — could be him or the František b. 1902 (S0107); not linked.",
       "review_status": "reviewed",
       "facts": [
         {
@@ -3737,7 +3745,7 @@
       "mother": "P0231",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. IV, birth unknown. Index S0102 has Anna born 1898 (no. 239) — check. Source S0101 (family tree transcription), not yet checked in registers. S0105: born 23 Jul 1898, no. 239, baptised 24 Jul. Godparents Josef Tureček (locksmith) and Maria.",
+      "notes": "Gen. IV, birth unknown. Index S0102 has Anna born 1898 (no. 239) — check. Source S0101 (family tree transcription), not yet checked in registers. S0105: born 23 Jul 1898, no. 239, baptised 24 Jul. Godparents Josef Tureček (locksmith) and Maria. Not the Anna Turečková who died 9 Mar 1934 in Zlín (S0116: b. 1866 Lužná, daughter of Pavel Tureček).",
       "review_status": "reviewed"
     },
     {
@@ -3765,13 +3773,13 @@
       "married_surname": "",
       "birth_date": "1913-09-29",
       "birth_place": "Zlín no. 229",
-      "death_date": "1924",
-      "death_place": "",
+      "death_date": "1924-09-15",
+      "death_place": "Zlín no. 239 (last rites in Uherské Hradiště hospital)",
       "father": "P0230",
       "mother": "P0231",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. IV. Index S0102: Tureček Jaroslav 1913, p. 567. Source S0101 (family tree transcription), not yet checked in registers. S0111: born 29 Sep 1913, baptised 21 Oct, no. 229 (family had moved from no. 239). No death note in the birth register — death 1924 still from the tree only.",
+      "notes": "Gen. IV. Index S0102: Tureček Jaroslav 1913, p. 567. Source S0101 (family tree transcription), not yet checked in registers. S0111: born 29 Sep 1913, baptised 21 Oct, no. 229 (family had moved from no. 239). Death 15 Sep 1924 confirmed (S0112): aged 10, peritonitis(?); last rites in hospital at Uherské Hradiště; buried 17 Sep in Zlín.",
       "review_status": "reviewed"
     },
     {
@@ -3884,7 +3892,7 @@
       "provenance": "primary",
       "review_status": "reviewed",
       "aliases": [],
-      "notes": "Elder brother of František (b. 1868). S0108: retired, widower, died 15 Jun 1945 at Zlín no. 564, aged 81. Probably the godfather 'Josef Tureček, zámečník (locksmith) in Zlín, and his wife Maria' of his nephews and nieces in 1898 and 1901 (S0105, S0103) — identity inferred, not stated. Birth entry (1863, book 4158) not yet read.",
+      "notes": "Elder brother of František (b. 1868). S0108: retired, widower, died 15 Jun 1945 at Zlín no. 564, aged 81. Godfather (with wife Maria) of his nephews and nieces in 1898 and 1901 (S0105, S0103) — confirmed by his wife's death entry S0115 (locksmith, house no. 564). Birth entry (1863, book 4158) not yet read.",
       "facts": [
         {
           "type": "occupation",
@@ -3893,8 +3901,55 @@
           "place": "Zlín no. 564",
           "source_id": "S0108",
           "evidence": "Josef Tureček death 15 Jun 1945, Zlín no. 564 (book 4204, scan 86, no. 169)"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as zámečník (locksmith)",
+          "date": "1932",
+          "place": "Zlín, Sokolská no. 564",
+          "source_id": "S0115",
+          "evidence": "Marie Turečková (wife of Josef, locksmith) death 27 Jan 1932, Zlín, Sokolská no. 564 (book 4202, vol. V p. 524, scan 267)"
         }
       ]
+    },
+    {
+      "id": "P0246",
+      "name": "Miroslav",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1927-11-29",
+      "birth_place": "Zlín",
+      "death_date": "1927-12-24",
+      "death_place": "Zlín no. 239",
+      "father": "P0234",
+      "mother": "P0233",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "S0114: son of Leopold Tureček, shoemaker in Zlín, and Ludmila Vrlová; born 29 Nov 1927, died aged 25 days of congenital weakness (debilitas adnata). Elder brother of Leopold (P0018, b. 1932) if that link holds."
+    },
+    {
+      "id": "P0247",
+      "name": "Marie",
+      "sex": "F",
+      "birth_surname": "Reková",
+      "married_surname": "Turečková",
+      "birth_date": "1866-05-04",
+      "birth_place": "Černotín (Hranice)",
+      "death_date": "1932-01-27",
+      "death_place": "Zlín, Sokolská no. 564",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [
+        "Maria",
+        "Řeková"
+      ],
+      "notes": "Wife of Josef Tureček, locksmith (P0245); married 17 May 1889. S0115: daughter of František Reka (Řeka?), farmer in Černotín, and Rosalie L…ová (Lišmanová?, uncertain). Died of liver cancer, aged 65. Godmother (with Josef) of Anna 1898 and the twins 1901."
     }
   ],
   "events": [
@@ -5270,9 +5325,10 @@
       "groom_id": "P0234",
       "bride_id": "P0233",
       "source_ids": [
-        "S0103"
+        "S0103",
+        "S0114"
       ],
-      "notes": "Marginal note on Leopold's baptism entry; marriage entry not yet read."
+      "notes": "Marginal note on Leopold's baptism entry; marriage entry not yet read. S0114 (Dec 1927) calls them husband and wife."
     },
     {
       "id": "E1868-02-27-birth-frantisek-turecek-zlin",
@@ -5412,6 +5468,86 @@
         "S0111"
       ],
       "notes": "Baptised 21 Oct 1913."
+    },
+    {
+      "id": "E1924-09-15-death-jaroslav-turecek-zlin",
+      "event_type": "Death",
+      "date": "1924-09-15",
+      "place": "Zlín no. 239",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0240",
+      "source_ids": [
+        "S0112",
+        "S0101"
+      ],
+      "notes": "Buried 17 Sep 1924; aged 10 y 11 m 16 d; peritonitis(?); last rites in Uherské Hradiště hospital."
+    },
+    {
+      "id": "E1927-11-29-birth-miroslav-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1927-11-29",
+      "place": "Zlín",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "P0246",
+      "source_ids": [
+        "S0114"
+      ],
+      "notes": "From his death entry; baptism entry not read."
+    },
+    {
+      "id": "E1927-12-24-death-miroslav-turecek-zlin",
+      "event_type": "Death",
+      "date": "1927-12-24",
+      "place": "Zlín no. 239",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0246",
+      "source_ids": [
+        "S0114"
+      ],
+      "notes": "Buried 26 Dec 1927; aged 25 days; debilitas adnata."
+    },
+    {
+      "id": "E1889-05-17-marriage-josef-turecek-marie-rekova",
+      "event_type": "Marriage",
+      "date": "1889-05-17",
+      "place": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "groom_id": "P0245",
+      "bride_id": "P0247",
+      "source_ids": [
+        "S0115"
+      ],
+      "notes": "Date from the bride's death entry; place not stated (Zlín or Černotín); marriage entry not read."
+    },
+    {
+      "id": "E1932-01-27-death-marie-turecek-rekova-zlin",
+      "event_type": "Death",
+      "date": "1932-01-27",
+      "place": "Zlín, Sokolská no. 564",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0247",
+      "source_ids": [
+        "S0115"
+      ],
+      "notes": "Buried 29 Jan 1932; carcinoma hepatis; aged 65 y 8 m 23 d."
+    },
+    {
+      "id": "E1866-05-04-birth-marie-rekova-cernotin",
+      "event_type": "Birth",
+      "date": "1866-05-04",
+      "place": "Černotín (Hranice)",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "P0247",
+      "source_ids": [
+        "S0115"
+      ],
+      "notes": "From her death entry."
     }
   ],
   "sources": [
@@ -6747,6 +6883,71 @@
       "reliability": "high",
       "priority": "primary",
       "notes": "Read 2026-12-15 from the page the user opened (viewer scan 572; address bar image id 05710) and one zoom; full page crop ..._page.png. Born 29 Sep (září), baptised 21 Oct (říjen) 1913, no. 229 (not 239). Father František Tureček, obuvník ve Zlíně, son of František Tureček, domkař, and Rosalie daughter of Jan Hutař, tkadlec; b. 22/2 1868 (sic). Mother Maria, daughter of Josef Zedník, domkař, and Antonie daughter of František Minařík, řezník; b. 29/8 1874; married 2/11 1895. Baptised by Ignát Nepustil, farář; midwife Marie Fibrychová no. 145. Godmother Antonie Zedníková, 'vdova po † Josefu Zedníkovi, domkaři ve Zlíně' — still living in Oct 1913. No marginal note (no death annotation)."
+    },
+    {
+      "id": "S0112",
+      "title": "Jaroslav Tureček death 15 Sep 1924, Zlín no. 239 (book 4202, vol. V p. 316, scan 162, no. 31); son of František Tureček, shoemaker, and Marie Zedník; b. 29 Sep 1913",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1924-09-15",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01610.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01610.jp2",
+      "local_image": "media/turecek/zlin_4202_scan162_1924_jaroslav_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 162; address bar image id 01610). Book 4202 = Zlín deaths 1896–1934 (MZA detail 10014). Entry 31, vol. V p. 316: Tureček Jaroslav, son of František Tureček, obuvník ve Zlíně, and his wife Marie, daughter of Josef Zedník, domkař ve Zlíně; born 29 září 1913 ve Zlíně. Died 15 Sep, buried 17 Sep 1924; house no. 239; aged 10 y 11 m 16 d. Cause: 'zánět pobřišnice …' (peritonitis; rest of the cause uncertain — possibly from the appendix), certificate no. 49. Last rites column: 'zaopatřen v nemocnici v Uh. Hradišti' (in hospital at Uherské Hradiště). Buried by František Úlehla, katecheta. Not zoomed."
+    },
+    {
+      "id": "S0113",
+      "title": "Ladislav Tureček death 3 Mar 1927, Zlín no. 876 (book 4202, vol. V p. 353, scan 181, no. 12) — son of František Tureček, shoemaker in Zlín, and Marie Pelíšková; father not yet identified",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1927-03-03",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01780.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01780.jp2",
+      "local_image": "media/turecek/zlin_4202_scan181_1927_ladislav_death_zoom.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 181; address bar image id 01780) + 1 zoom; page crop ..._page.png. Entry 12, vol. V p. 353: Tureček Ladislav, manželský syn of František Tureček, obuvník ve Zlíně, and his wife Marie Pelíšková; born 2 srpna 1925 v Bučovicích, p. o. Bučovice. Died 3 Mar, buried 5 Mar 1927, Zlín no. 876, aged 1 y 7 m 1 d; pneumonia morbillosa (measles pneumonia), certificate no. 24; buried by Dr. … Vavruša(?), farář. Not linked: the father is either František b. 1896 (P0237, son of František + Maria Zedníková; later civil marriage to Maria Schindlerová) or the František b. 1902 in Zvole (S0107; 'married 25.10.19?5 Zlín'). Both are possible; a Marie Pelíšková marriage entry (c. 1924–1925, Zlín or Bučovice) would settle it."
+    },
+    {
+      "id": "S0114",
+      "title": "Miroslav Tureček death 24 Dec 1927, Zlín no. 239 (book 4202, vol. V p. 368, scan 189); b. 29 Nov 1927 Zlín, son of Leopold Tureček, shoemaker, and Ludmila Vrlová",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1927-12-24",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01870.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01870.jp2",
+      "local_image": "media/turecek/zlin_4202_scan189_1927_miroslav_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 189; address bar image id 01870); not zoomed. Vol. V p. 368, č.p. column 65(?): Tureček Miroslav, manželský syn of Leopold Tureček, obuvník ve Zlíně, and his wife Ludmila Vrlová; born 29 listopadu 1927 ve Zlíně. Died 24 Dec, buried 26 Dec 1927; house no. 239; aged 25 days; debilitas adnata (congenital weakness), certificate no. 98; buried by František Nerad, kaplan. First known child of Leopold + Ludmila (married 23 Nov 1927, S0103 margin); the family lived in Leopold's parents' house no. 239."
+    },
+    {
+      "id": "S0115",
+      "title": "Marie Turečková (wife of Josef, locksmith) death 27 Jan 1932, Zlín, Sokolská no. 564 (book 4202, vol. V p. 524, scan 267); b. 4 May 1866 Černotín, daughter of František Reka, farmer, and Rosalie L…ová; married 17 May 1889",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1932-01-27",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-02650.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-02650.jp2",
+      "local_image": "media/turecek/zlin_4202_scan267_1932_marie_wife_of_josef_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 267; address bar image id 02650) + 1 zoom (..._parents.png). Vol. V p. 524, entry 11: Turečková Marie, manželka Josefa Turečka, zámečníka ve Zlíně, daughter of František Reka (Řeka?), rolník v Černotíně, and his wife Rosalie L…ová (Lišmanová?/Lušmanová?, reading uncertain). Born 4 May 1866 v Černotíně, p. o. Hranice; married 17 May 1889. Died 27 Jan, buried 29 Jan 1932, Sokolská ulice no. 564 (same house where Josef died in 1945, S0108); aged 65 y 8 m 23 d; carcinoma hepatis, certificate no. 13. Last rites Antonín Marek, kaplan; buried by Theodor Vavruša, farář. Confirms that the locksmith godfather 'Josef Tureček and his wife Maria' (S0103, S0105) is Josef b. 1863 (P0245)."
+    },
+    {
+      "id": "S0116",
+      "title": "Anna Turečková death 9 Mar 1934, Zlín no. 574 (book 4202, vol. V p. 603, scan 307) — b. 12 Feb 1866 Lužná, daughter of Pavel Tureček + Marianna Válková; NOT P0238",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1934-03-09",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-03110.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-03110.jp2",
+      "local_image": "media/turecek/zlin_4202_scan307_1934_anna_lužná_death_other.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 307; address bar image id 03110); not zoomed. Vol. V p. 603, entry 28: Turečková Anna, svobodná dělnice ve Zlíně ('vdova po †' struck through), daughter of Pavel Tureček, domkař v Lužné, and Marianna Válková; born 12 Feb 1866 in Lužná, p. o. Vsetín. Died 9 Mar, buried 11 Mar 1934, Zlín (Paseky?) no. 574; aged 68 y 25 d; carcinoma uteri, certificate no. 44; received the sacraments; buried by Antonín Marek, kaplan. Different family: this is the unmarried mother of František Tureček b. 1902 Zvole, d. 1947 (S0107, same grandparents Pavel Tureček + Marie Válková). Not our Anna b. 1898 (P0238). Not added to the tree."
     }
   ]
 }
