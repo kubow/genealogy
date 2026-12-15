@@ -3396,15 +3396,15 @@
       "sex": "M",
       "birth_surname": "Tureček",
       "married_surname": "",
-      "birth_date": "",
+      "birth_date": "1798",
       "birth_place": "",
-      "death_date": "",
-      "death_place": "",
-      "father": "",
-      "mother": "",
-      "confidence": "probable",
+      "death_date": "1880-06-30",
+      "death_place": "Zlín no. 330",
+      "father": "P0250",
+      "mother": "P0251",
+      "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868): domkař in Zlín. A Marianna Turečková née Turečková (b. 1826, d. 1900, widow of a František Tureček, stocking-maker; S0119) may be related — unresolved.",
+      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868): domkař in Zlín. A Marianna Turečková née Turečková (b. 1826, d. 1900, widow of a František Tureček, stocking-maker; S0119) may be related — unresolved. S0120 (1889): punčochář (stocking-maker) in Zlín. Death entry S0121: died 30 Jun 1880 at no. 330, stocking-maker, aged 82 (born c. 1798); son of † David(?) Tureček, stocking-maker, and Rosina Š…ová(?) of Zlín. The widow Marianna née Turečková (1826–1900, S0119) could have been his second wife after Anna Barvířová — unproven. Marriage S0123: 6 Nov 1839, Zlín no. 330, to Anna Barvířová — he was single (ledig), c. 41, stocking-maker; parents † David Tureček and † Rosina (daughter of † Johann Škubal?) — both dead by 1839. Their son František (b. 1826) was born before the marriage.",
       "review_status": "imported",
       "facts": [
         {
@@ -3414,6 +3414,14 @@
           "place": "Zlín",
           "source_id": "S0106",
           "evidence": "František Tureček birth 27 Feb 1868, Zlín no. 330 (book 4158, scan 117, Tom. p. 230); † 28 Dec 1936 Zlín (annotation)"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as punčochář (stocking-maker)",
+          "date": "",
+          "place": "Zlín",
+          "source_id": "S0120",
+          "evidence": "František Tureček death 18 Oct 1889, Zlín no. 330 (book 4201, vol. IV p. 399, scan 202)"
         }
       ]
     },
@@ -3421,21 +3429,21 @@
       "id": "P0225",
       "name": "Anna",
       "sex": "F",
-      "birth_surname": "Baroňová",
+      "birth_surname": "Barvířová",
       "married_surname": "Turečková",
-      "birth_date": "",
+      "birth_date": "1803",
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0249",
       "mother": "",
-      "confidence": "probable",
+      "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868) gives 'Anna roz. Baroň(?) z Zlína' — not Novotná as in the family tree S0101. Reading of the surname uncertain (Baroň/Baran/Barař); Novotná kept as alias.",
+      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868) gives 'Anna roz. Baroň(?) z Zlína' — not Novotná as in the family tree S0101. Reading of the surname uncertain (Baroň/Baran/Barař); Novotná kept as alias. RESOLVED by S0120 (1889): 'Anna, daughter of Jan Barvíř of Zlín' — maiden name Barvířová. The 1868 reading Baroň(?) was Barvíř; Novotná (family tree) is not supported. Marriage S0123 (6 Nov 1839): 'Anna, ledige Tochter des + Johann Barw…', c. 36 (b. c. 1803); her father Jan Barvíř dead by 1839.",
       "review_status": "imported",
       "aliases": [
         "Novotná",
-        "Baranová"
+        "Baroň(?)"
       ]
     },
     {
@@ -3444,15 +3452,15 @@
       "sex": "M",
       "birth_surname": "Tureček",
       "married_surname": "",
-      "birth_date": "",
+      "birth_date": "1826",
       "birth_place": "",
-      "death_date": "",
-      "death_place": "",
+      "death_date": "1889-10-18",
+      "death_place": "Zlín no. 330",
       "father": "P0224",
       "mother": "P0225",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. II. Lived in Zlín. Married Rozálie c. 1862 (?). Source S0101 (family tree transcription), not yet checked in registers. S0103: domkař in Zlín, husband of Rosalie Hutař. S0106 (1868): domkař in Zlín, son of František Tureček, domkař in Zlín, and Anna roz. Baroň(?). S0108 (1945) calls him punčochář (stocking-maker) in Zlín; elder son Josef b. 25 Nov 1863 — so the marriage with Rozálie was before 1864 (tree: c. 1862). Dead by 29 Dec 1919 (wife a widow, S0117); called punčochář (stocking-maker) there too. A Marianna Turečková née Turečková (b. 1826, d. 1900, widow of a František Tureček, stocking-maker; S0119) may be related — unresolved. Not in Zlín deaths 1896–1934 (book 4202, user checked all Tureček entries) — so he died between 1868 and 1895.",
+      "notes": "Gen. II. Lived in Zlín. Married Rozálie c. 1862 (?). Source S0101 (family tree transcription), not yet checked in registers. S0103: domkař in Zlín, husband of Rosalie Hutař. S0106 (1868): domkař in Zlín, son of František Tureček, domkař in Zlín, and Anna roz. Baroň(?). S0108 (1945) calls him punčochář (stocking-maker) in Zlín; elder son Josef b. 25 Nov 1863 — so the marriage with Rozálie was before 1864 (tree: c. 1862). Dead by 29 Dec 1919 (wife a widow, S0117); called punčochář (stocking-maker) there too. A Marianna Turečková née Turečková (b. 1826, d. 1900, widow of a František Tureček, stocking-maker; S0119) may be related — unresolved. Death entry S0120: died 18 Oct 1889 at Zlín no. 330, cottager, of asthma, aged 63 y 9 m 12 d (born c. 6 Jan 1826 — birth year estimated). Parents František Tureček, stocking-maker, and Anna née Barvířová. Born c. Jan 1826, about 14 years before his parents' marriage (6 Nov 1839, S0123) — born illegitimate, legitimated by the marriage (his 1889 death entry calls him 'son of the spouses'). Baptism Jan 1826 would show his original status.",
       "review_status": "reviewed",
       "facts": [
         {
@@ -3478,6 +3486,14 @@
           "place": "Zlín",
           "source_id": "S0108",
           "evidence": "Josef Tureček death 15 Jun 1945, Zlín no. 564 (book 4204, scan 86, no. 169)"
+        },
+        {
+          "type": "occupation",
+          "value": "worked as domkař (cottager)",
+          "date": "1889",
+          "place": "Zlín no. 330",
+          "source_id": "S0120",
+          "evidence": "František Tureček death 18 Oct 1889, Zlín no. 330 (book 4201, vol. IV p. 399, scan 202)"
         }
       ]
     },
@@ -3978,6 +3994,72 @@
           "evidence": "Rosalie Turečková née Hutařová death 29 Dec 1919, Zlín no. 564 (book 4202, vol. V p. 250, scan 129)"
         }
       ]
+    },
+    {
+      "id": "P0249",
+      "name": "Jan",
+      "sex": "M",
+      "birth_surname": "Barvíř",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "Of Zlín; father of Anna Turečková née Barvířová (P0225). Named in his grandson František's death entry (S0120). Dead by Nov 1839 (S0123)."
+    },
+    {
+      "id": "P0250",
+      "name": "David",
+      "sex": "M",
+      "birth_surname": "Tureček",
+      "married_surname": "",
+      "birth_date": "1760",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "Stocking-maker (punčochář) in Zlín; dead by 1880. Father of František Tureček (c. 1798–1880). Given name read as 'David' in S0121 — check. Marriage S0122 (Zlín, p. 3, probably 9 Feb 1784, no. 77): groom David, aged 24 (b. c. 1760), son of (Lorenz?) Tureček(?), stocking-maker(?) of Zlín — father's name very uncertain, not added as a person. Name 'David' now supported by the index and the entry. Dead by Nov 1839 (son's marriage S0123).",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as punčochář (stocking-maker)",
+          "date": "",
+          "place": "Zlín",
+          "source_id": "S0121",
+          "evidence": "František Tureček, stocking-maker, death 30 Jun 1880, Zlín no. 330 (book 4201, vol. IV p. 249, scan 127)"
+        }
+      ]
+    },
+    {
+      "id": "P0251",
+      "name": "Rosina",
+      "sex": "F",
+      "birth_surname": "Škubalová",
+      "married_surname": "Turečková",
+      "birth_date": "1766",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [
+        "Okubalová"
+      ],
+      "notes": "Of Zlín; wife of David Tureček, mother of František (c. 1798–1880). Maiden name read 'Škubalová(?)' in S0121 — uncertain. Marriage S0122: bride Rosina, aged 18 (b. c. 1766), daughter of Joseph Škubal(?) of Zlín; index has 'Rosina Sch(k)ubelin' — maiden name Škubalová now supported by two readings, still not certain. Dead by Nov 1839 (son's marriage S0123). Her father: 'Johann Schubel(?)' in S0123 vs 'Joseph(?)' in the faded 1784 entry S0122 — conflict."
     }
   ],
   "events": [
@@ -5603,6 +5685,87 @@
         "S0117"
       ],
       "notes": "Buried 31 Dec 1919; widow; old age; aged 80 y 4 m 11 d."
+    },
+    {
+      "id": "E1889-10-18-death-frantisek-turecek-zlin",
+      "event_type": "Death",
+      "date": "1889-10-18",
+      "place": "Zlín no. 330",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0226",
+      "source_ids": [
+        "S0120"
+      ],
+      "notes": "Buried 20 Oct 1889; asthma (záduch); aged 63 y 9 m 12 d."
+    },
+    {
+      "id": "E1826-birth-frantisek-turecek-zlin",
+      "event_type": "Birth",
+      "date": "1826",
+      "place": "Zlín (presumed)",
+      "confidence": "possible",
+      "provenance": "primary",
+      "person_id": "P0226",
+      "source_ids": [
+        "S0120"
+      ],
+      "notes": "Calculated from age at death 63 y 9 m 12 d → c. 6 Jan 1826; baptism not read."
+    },
+    {
+      "id": "E1880-06-30-death-frantisek-turecek-sr-zlin",
+      "event_type": "Death",
+      "date": "1880-06-30",
+      "place": "Zlín no. 330",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0224",
+      "source_ids": [
+        "S0121"
+      ],
+      "notes": "Buried 2 Jul 1880; old age; aged 82."
+    },
+    {
+      "id": "E1798-birth-frantisek-turecek-sr",
+      "event_type": "Birth",
+      "date": "1798",
+      "place": "Zlín (presumed)",
+      "confidence": "possible",
+      "provenance": "primary",
+      "person_id": "P0224",
+      "source_ids": [
+        "S0121"
+      ],
+      "notes": "Calculated from age 82 at death."
+    },
+    {
+      "id": "E1784-02-09-marriage-david-turecek-rosina-skubalova",
+      "event_type": "Marriage",
+      "date": "1784-02-09",
+      "place": "Zlín no. 77",
+      "confidence": "possible",
+      "provenance": "primary",
+      "groom_id": "P0250",
+      "bride_id": "P0251",
+      "source_ids": [
+        "S0122",
+        "S0121"
+      ],
+      "notes": "Faded kurrent; day/month '9 Feb(?)', year inferred from p. 3 of the 1784–1861 book. Groom 24, bride 18."
+    },
+    {
+      "id": "E1839-11-06-marriage-frantisek-turecek-anna-barvirova",
+      "event_type": "Marriage",
+      "date": "1839-11-06",
+      "place": "Zlín no. 330",
+      "confidence": "probable",
+      "provenance": "primary",
+      "groom_id": "P0224",
+      "bride_id": "P0225",
+      "source_ids": [
+        "S0123"
+      ],
+      "notes": "Kurrent entry, p. 141 of book 4184. Groom single, c. 41; bride single, c. 36. Their son František was born c. Jan 1826, before the marriage."
     }
   ],
   "sources": [
@@ -7042,6 +7205,58 @@
       "reliability": "high",
       "priority": "primary",
       "notes": "Read 2026-12-15 from the page the user opened (viewer scan 23; address bar image id 00220); not zoomed. Vol. V p. 43, entry 20: Marianna Turečková, vdova po † Františku Turečkovi, punčocháři ve Zlíně, daughter of František Tureček, punčochář ve Zlíně, and his wife Marianna, daughter of Filip Slavík, krejčí(?)/hrnčíř(?) ve Zlíně; born 24/3 1826. Died 30 Mar, buried 1 Apr 1900; house no. 485; aged 74 y 6 d; zánět plic (pneumonia), certificate no. 28; last rites Ignát Nepustil, farář; buried by František Úlehla, kooperátor. Not added to the tree: she is a Tureček by birth who married a František Tureček, stocking-maker — the same trade as our František (P0226, husband of Rozálie, 'punčochář' in S0108/S0117). Our František's widow in 1919 was Rozálie, so this husband is a different František, or P0226 had an earlier marriage — or he is our Gen I František (P0224) remarried after Anna. Stocking-making (punčochářství) looks like a Tureček family trade in Zlín. User reports this is the last Tureček entry in book 4202."
+    },
+    {
+      "id": "S0120",
+      "title": "František Tureček death 18 Oct 1889, Zlín no. 330 (book 4201, vol. IV p. 399, scan 202); cottager, son of František Tureček, stocking-maker, and Anna daughter of Jan Barvíř of Zlín",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1889-10-18",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3976?image=216000010-000253-003371-000000-004201-000000-FM-B09747-02020.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3976?image=216000010-000253-003371-000000-004201-000000-FM-B09747-02020.jp2",
+      "local_image": "media/turecek/zlin_4201_scan202_1889_frantisek_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the user's zoomed view of book 4201 (Zlín deaths 1861–1895, MZA detail 3976), viewer scan 202 (address bar image id 02020). Vol. IV p. 399: František Tureček, domkař ve Zlíně; son of the spouses František Tureček, punčochář ve Zlíně, and Anna, daughter of Jan Barvíř ze Zlína. Died 18 Oct, buried 20 Oct 1889; house no. 330 (birthplace of son František 1868, S0106); aged 63 y 9 m 12 d (→ born c. 6 Jan 1826); záduch (asthma), certificate no. 114, Zlín 19/10 1889; last rites Jan Čechák, kooperátor; buried by Jan Soušek, farář. Resolves Anna's maiden name: Barvířová (the 1868 entry's 'Baroň(?)' was Barvíř; the tree's 'Novotná' is not supported). User: one of only two Tureček entries in the 1861–1895 deaths index. Marital status not stated; widow Rozálie outlived him (S0117)."
+    },
+    {
+      "id": "S0121",
+      "title": "František Tureček, stocking-maker, death 30 Jun 1880, Zlín no. 330 (book 4201, vol. IV p. 249, scan 127); aged 82; son of † David(?) Tureček, stocking-maker, and Rosina Š…ová(?) of Zlín",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1880-06-30",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3976?image=216000010-000253-003371-000000-004201-000000-FM-B09747-01270.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3976?image=216000010-000253-003371-000000-004201-000000-FM-B09747-01270.jp2",
+      "local_image": "media/turecek/zlin_4201_scan127_1880_frantisek_sr_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (book 4201, viewer scan 127; address bar image id 01270); not zoomed. Vol. IV p. 249: Tureček František, punčochář ve Zlíně, syn po † David(?) Turečkovi, punčocháři ve Zlíně, a jeho manželky Rosiny Škubalové(?) [first letter Š or O; reading uncertain] ze Zlína. Died 30 June (červen), buried 2 July (červenec) 1880; house no. 330 (the family house: son František d. there 1889, grandson b. there 1868); aged 82 (→ born c. 1798); sešlost věkem (old age), certificate no. 72, Zlín 30/6 1880; last rites and burial Jan Soušek, farář. Marital status not stated. User: the second of only two Tureček entries in the 1861–1895 deaths index."
+    },
+    {
+      "id": "S0122",
+      "title": "David Tureček + Rosina Škubal(?) marriage 9 Feb(?) 1784(?), Zlín no. 77 (book 4184, p. 3, scan 3; index scan 163)",
+      "type": "Parish marriage register",
+      "parish": "Zlín",
+      "date": "1784",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3973?image=216000010-000253-003371-000000-004184-000000-FM-B09741-00030.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3973?image=216000010-000253-003371-000000-004184-000000-FM-B09741-00030.jp2",
+      "local_image": "media/turecek/zlin_4184_scan3_1784_david_rosina_marriage_zoom.png",
+      "reliability": "low",
+      "priority": "primary",
+      "notes": "Read 2026-12-15. Book 4184 = Zlín marriages 1784–1861 (MZA detail 3973). Index (scan 163, letter T, kurrent; crop ..._index_T_david_rosina.png, https://www.mza.cz/actapublica/matrika/detail/3973?image=216000010-000253-003371-000000-004184-000000-FM-B09741-01630.jp2): 'Tur(z)eczek David — Rosina Sch(k)ubelin … 3'. Entry on p. 3 (scan 3; page crop ..._page.png), very faded German kurrent, reading largely uncertain: date '9 Feb(?)' [year not on the visible part; p. 3 of a book starting 1784 → probably 1784], house no. 77. Groom 'David, Sohn nach … (Lorenz?) Tur(e)ček(?) … von Zlinn, Strumpf(wirker)(?)' [stocking-maker — fits the family trade], catholic, single, aged 24 (→ b. c. 1760). Bride 'Rosina, Joseph(s) … Sch(k)ubel(?) … ehel. Tochter von Zlinn', aged 18 (→ b. c. 1766). Witnesses (right columns) not read. Re-read with a better view or an experienced kurrent reader before relying on the father's names."
+    },
+    {
+      "id": "S0123",
+      "title": "František Tureček + Anna Barvířová marriage 6 Nov 1839, Zlín no. 330 (book 4184, p. 141, scan 73); groom stocking-maker, single, son of † David Tureček + † Rosina daughter of † Johann Škubal(?); bride single, daughter of † Johann Barvíř",
+      "type": "Parish marriage register",
+      "parish": "Zlín",
+      "date": "1839-11-06",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3973?image=216000010-000253-003371-000000-004184-000000-FM-B09741-00730.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3973?image=216000010-000253-003371-000000-004184-000000-FM-B09741-00730.jp2",
+      "local_image": "media/turecek/zlin_4184_scan73_1839_frantisek_anna_marriage_zoom.png",
+      "reliability": "medium",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 (user opened the page, could not read it). Index (scan 163, letter T, lower left column; crop ..._index_T_lower.png): 'Tu(r)neczek Franz … 141'. Entry: p. 141 (scan 73; year 1839 in the page margin), last entry on the left page, German kurrent: date '6 Nowember', house no. 330. Groom 'Franz Tureczek, Strumpfwirker in Zlin, ledig' [single], son of '+ David Tureczek, Strumpfwirker(meister?) in Zlin' and '+ Rosina, Tochter des + Johann Schubel(?)'; age c. 41 (reading 41/43). Bride 'Anna, ledige Tochter des + Johann Barw[ierz] …' of Zlín; age c. 36 (→ b. c. 1803). Witnesses incl. Paul Halupka(?) of Zlín (not fully read). Implication: son František (P0226, b. c. 6 Jan 1826) was born before this marriage and legitimated by it — consistent with 'syn manželů' in his 1889 death entry (S0120). Rosina's father read 'Johann' here vs 'Joseph(?)' in the faded 1784 entry (S0122) — conflict. Page numbering is not linear in this book (p. 141 = 1839)."
     }
   ]
 }
