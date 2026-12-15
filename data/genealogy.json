@@ -3404,7 +3404,7 @@
       "mother": "",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868): domkař in Zlín.",
+      "notes": "Gen. I. Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0106 (1868): domkař in Zlín. A Marianna Turečková née Turečková (b. 1826, d. 1900, widow of a František Tureček, stocking-maker; S0119) may be related — unresolved.",
       "review_status": "imported",
       "facts": [
         {
@@ -3452,7 +3452,7 @@
       "mother": "P0225",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. II. Lived in Zlín. Married Rozálie c. 1862 (?). Source S0101 (family tree transcription), not yet checked in registers. S0103: domkař in Zlín, husband of Rosalie Hutař. S0106 (1868): domkař in Zlín, son of František Tureček, domkař in Zlín, and Anna roz. Baroň(?). S0108 (1945) calls him punčochář (stocking-maker) in Zlín; elder son Josef b. 25 Nov 1863 — so the marriage with Rozálie was before 1864 (tree: c. 1862).",
+      "notes": "Gen. II. Lived in Zlín. Married Rozálie c. 1862 (?). Source S0101 (family tree transcription), not yet checked in registers. S0103: domkař in Zlín, husband of Rosalie Hutař. S0106 (1868): domkař in Zlín, son of František Tureček, domkař in Zlín, and Anna roz. Baroň(?). S0108 (1945) calls him punčochář (stocking-maker) in Zlín; elder son Josef b. 25 Nov 1863 — so the marriage with Rozálie was before 1864 (tree: c. 1862). Dead by 29 Dec 1919 (wife a widow, S0117); called punčochář (stocking-maker) there too. A Marianna Turečková née Turečková (b. 1826, d. 1900, widow of a František Tureček, stocking-maker; S0119) may be related — unresolved. Not in Zlín deaths 1896–1934 (book 4202, user checked all Tureček entries) — so he died between 1868 and 1895.",
       "review_status": "reviewed",
       "facts": [
         {
@@ -3487,15 +3487,15 @@
       "sex": "F",
       "birth_surname": "Hutařová",
       "married_surname": "Turečková",
-      "birth_date": "1832",
-      "birth_place": "",
-      "death_date": "",
-      "death_place": "",
+      "birth_date": "1839-08-18",
+      "birth_place": "Lubná (Kroměříž)",
+      "death_date": "1919-12-29",
+      "death_place": "Zlín no. 564",
       "father": "P0241",
       "mother": "P0244",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. II. Maiden name uncertain (Hutová / Hůtová?). Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0103 names her 'Rosalie, daughter of Jan Hutař, weaver in Zlín' — maiden name Hutařová, not Hutová as read from the tree. Birth 1832 still unverified. S0106: 'Rozalia, daughter of Jan Hutař, weaver in Zlín, and his wife Kateřina roz. Pohl(?)'. Godfather 1868 Josef Hutař, domkař — possibly her brother.",
+      "notes": "Gen. II. Maiden name uncertain (Hutová / Hůtová?). Lived in Zlín. Source S0101 (family tree transcription), not yet checked in registers. S0103 names her 'Rosalie, daughter of Jan Hutař, weaver in Zlín' — maiden name Hutařová, not Hutová as read from the tree. Born 18 Aug 1839 in Lubná (S0117), not 1832 as in the tree. S0106: 'Rozalia, daughter of Jan Hutař, weaver in Zlín, and his wife Kateřina roz. Pohl(?)'. Godfather 1868 Josef Hutař, domkař — possibly her brother. S0117: died 29 Dec 1919 at Zlín no. 564 (son Josef's house), widow, aged 80.",
       "review_status": "reviewed",
       "aliases": [
         "Rosalie",
@@ -3679,12 +3679,12 @@
       "birth_date": "1901-03-07",
       "birth_place": "Zlín no. 239",
       "death_date": "1901-04-17",
-      "death_place": "Zlín",
+      "death_place": "Zlín no. 239",
       "father": "P0230",
       "mother": "P0231",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Gen. IV, born and died 1901. Probably Leopold's twin (index S0102, p. 351) — verify. Kept separate from the other Josef b. 1901 as in the tree. Source S0101 (family tree transcription), not yet checked in registers. S0103: twin of Leopold, born 7 Mar 1901; annotation '† 17/4. 1901'.",
+      "notes": "Gen. IV, born and died 1901. Probably Leopold's twin (index S0102, p. 351) — verify. Kept separate from the other Josef b. 1901 as in the tree. Source S0101 (family tree transcription), not yet checked in registers. S0103: twin of Leopold, born 7 Mar 1901; annotation '† 17/4. 1901'. Death entry S0118: died 17 Apr 1901 at no. 239 of intestinal catarrh, aged 1 month 10 days; buried 19 Apr.",
       "review_status": "reviewed"
     },
     {
@@ -3866,15 +3866,15 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0248",
       "mother": "",
-      "confidence": "probable",
+      "confidence": "confirmed",
       "provenance": "primary",
       "review_status": "reviewed",
       "aliases": [
         "Pohl"
       ],
-      "notes": "Wife of Jan Hutař, weaver in Zlín; mother of Rozálie Turečková. S0106: 'Kateřiny roz. Pohl(?)' — surname reading uncertain."
+      "notes": "Wife of Jan Hutař, weaver in Zlín; mother of Rozálie Turečková. S0106 'Kateřiny roz. Pohl'; S0117 confirms: daughter of František Pohl, cottager in Lubná (Kroměříž district)."
     },
     {
       "id": "P0245",
@@ -3950,6 +3950,34 @@
         "Řeková"
       ],
       "notes": "Wife of Josef Tureček, locksmith (P0245); married 17 May 1889. S0115: daughter of František Reka (Řeka?), farmer in Černotín, and Rosalie L…ová (Lišmanová?, uncertain). Died of liver cancer, aged 65. Godmother (with Josef) of Anna 1898 and the twins 1901."
+    },
+    {
+      "id": "P0248",
+      "name": "František",
+      "sex": "M",
+      "birth_surname": "Pohl",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "Cottager (domkař) in Lubná, Kroměříž district; father of Kateřina Hutařová née Pohlová (P0244). Named in his granddaughter Rozálie's death entry (S0117).",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as domkař (cottager)",
+          "date": "",
+          "place": "Lubná",
+          "source_id": "S0117",
+          "evidence": "Rosalie Turečková née Hutařová death 29 Dec 1919, Zlín no. 564 (book 4202, vol. V p. 250, scan 129)"
+        }
+      ]
     }
   ],
   "events": [
@@ -5287,14 +5315,15 @@
       "id": "E1901-04-17-death-josef-turecek-zlin",
       "event_type": "Death",
       "date": "1901-04-17",
-      "place": "Zlín",
-      "confidence": "probable",
+      "place": "Zlín no. 239",
+      "confidence": "confirmed",
       "provenance": "primary",
       "person_id": "P0235",
       "source_ids": [
+        "S0118",
         "S0103"
       ],
-      "notes": "From annotation in the birth register only; death entry not yet read."
+      "notes": "Death register entry; buried 19 Apr 1901; intestinal catarrh; aged 1 month 10 days."
     },
     {
       "id": "E1895-11-02-marriage-frantisek-turecek-maria-zednikova",
@@ -5548,6 +5577,32 @@
         "S0115"
       ],
       "notes": "From her death entry."
+    },
+    {
+      "id": "E1839-08-18-birth-rozalie-hutarova-lubna",
+      "event_type": "Birth",
+      "date": "1839-08-18",
+      "place": "Lubná (Kroměříž)",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "P0227",
+      "source_ids": [
+        "S0117"
+      ],
+      "notes": "From her death entry; baptism (Lubná parish) not read."
+    },
+    {
+      "id": "E1919-12-29-death-rozalie-turecek-zlin",
+      "event_type": "Death",
+      "date": "1919-12-29",
+      "place": "Zlín no. 564",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0227",
+      "source_ids": [
+        "S0117"
+      ],
+      "notes": "Buried 31 Dec 1919; widow; old age; aged 80 y 4 m 11 d."
     }
   ],
   "sources": [
@@ -6948,6 +7003,45 @@
       "reliability": "high",
       "priority": "primary",
       "notes": "Read 2026-12-15 from the page the user opened (viewer scan 307; address bar image id 03110); not zoomed. Vol. V p. 603, entry 28: Turečková Anna, svobodná dělnice ve Zlíně ('vdova po †' struck through), daughter of Pavel Tureček, domkař v Lužné, and Marianna Válková; born 12 Feb 1866 in Lužná, p. o. Vsetín. Died 9 Mar, buried 11 Mar 1934, Zlín (Paseky?) no. 574; aged 68 y 25 d; carcinoma uteri, certificate no. 44; received the sacraments; buried by Antonín Marek, kaplan. Different family: this is the unmarried mother of František Tureček b. 1902 Zvole, d. 1947 (S0107, same grandparents Pavel Tureček + Marie Válková). Not our Anna b. 1898 (P0238). Not added to the tree."
+    },
+    {
+      "id": "S0117",
+      "title": "Rosalie Turečková née Hutařová death 29 Dec 1919, Zlín no. 564 (book 4202, vol. V p. 250, scan 129); widow of František Tureček, stocking-maker; b. 18 Aug 1839 Lubná (Kroměříž); daughter of Jan Hutař, weaver, and Kateřina daughter of František Pohl, cottager in Lubná",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1919-12-29",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01280.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-01280.jp2",
+      "local_image": "media/turecek/zlin_4202_scan129_1919_rozalie_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 129; address bar image id 01280); not zoomed. Vol. V p. 250, entry 56: Turečková Rosalie, vdova po † Františku Turečkovi, punčocháři ve Zlíně, daughter of Jan Hutař, tkadlec ve Zlíně, and his wife Kateřina, daughter of František Pohl, domkař v Lubné; born 18 srpna 1839 v Lubné, pol. okres Kroměříž. Died 29 Dec, buried 31 Dec 1919; house no. 564 (son Josef's house); aged 80 y 4 m 11 d; sešlost věkem (old age), certificate no. 82; last rites and burial by František Nerad, kooperátor. Corrects the tree's birth year 1832; confirms the Pohl reading of S0106; her husband was dead by Dec 1919."
+    },
+    {
+      "id": "S0118",
+      "title": "Josef Tureček (twin) death 17 Apr 1901, Zlín no. 239 (book 4202, vol. V p. 55, scan 29)",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1901-04-17",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-00280.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-00280.jp2",
+      "local_image": "media/turecek/zlin_4202_scan29_1901_josef_twin_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 29; address bar image id 00280); not zoomed. Vol. V p. 55, entry 31: Josef Tureček, manželský syn of František Tureček, obuvník ve Zlíně, and his wife Marie, daughter of Josef Zedník, domkař ve Zlíně; born 7/3 1901. Died 17 Apr, buried 19 Apr 1901; house no. 239; aged 1 month 10 days; střevní katarh (intestinal catarrh), certificate no. 47, Zlín 18/4 1901; buried by Ignát Nepustil, farář."
+    },
+    {
+      "id": "S0119",
+      "title": "Marianna Turečková death 30 Mar 1900, Zlín no. 485 (book 4202, vol. V p. 43, scan 23) — widow of František Tureček, stocking-maker; née Turečková, b. 24 Mar 1826; relationship unresolved",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1900-03-30",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-00220.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/10014?image=216000010-000253-003371-000000-004202-000000-00-B02588-00220.jp2",
+      "local_image": "media/turecek/zlin_4202_scan23_1900_marianna_death.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-15 from the page the user opened (viewer scan 23; address bar image id 00220); not zoomed. Vol. V p. 43, entry 20: Marianna Turečková, vdova po † Františku Turečkovi, punčocháři ve Zlíně, daughter of František Tureček, punčochář ve Zlíně, and his wife Marianna, daughter of Filip Slavík, krejčí(?)/hrnčíř(?) ve Zlíně; born 24/3 1826. Died 30 Mar, buried 1 Apr 1900; house no. 485; aged 74 y 6 d; zánět plic (pneumonia), certificate no. 28; last rites Ignát Nepustil, farář; buried by František Úlehla, kooperátor. Not added to the tree: she is a Tureček by birth who married a František Tureček, stocking-maker — the same trade as our František (P0226, husband of Rozálie, 'punčochář' in S0108/S0117). Our František's widow in 1919 was Rozálie, so this husband is a different František, or P0226 had an earlier marriage — or he is our Gen I František (P0224) remarried after Anna. Stocking-making (punčochářství) looks like a Tureček family trade in Zlín. User reports this is the last Tureček entry in book 4202."
     }
   ]
 }
