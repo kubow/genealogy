@@ -12,7 +12,7 @@ const initialMode = allowedModes.includes(requestedMode) ? requestedMode : "expl
 
 const LAYOUT_STORAGE_KEY = "genealogy.layout.v1";
 const LAYOUT_DEFAULTS = {
-  tree: { engine: "dagre", rankDir: "TB", rankSep: 110, nodeSep: 60, coupleGap: 46, repulsion: 12000, edgeLength: 120, gravity: 0.25 },
+  tree: { engine: "generations", rankDir: "TB", rankSep: 110, nodeSep: 60, coupleGap: 46, repulsion: 12000, edgeLength: 120, gravity: 0.25 },
   star: { generations: 5, spread: 360, ringGap: 220, cardSize: "normal" },
   fan: { generations: 5, sweep: 360, ringWidth: 95, colorBy: "line", showDates: true, showEmpty: true, partnerSide: "auto" },
 };
@@ -20,7 +20,10 @@ const LAYOUT_DEFAULTS = {
 function loadLayoutSettings() {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(LAYOUT_STORAGE_KEY) || "{}") || {}; } catch { saved = {}; }
-  return Object.fromEntries(Object.entries(LAYOUT_DEFAULTS).map(([key, value]) => [key, { ...value, ...(saved[key] || {}) }]));
+  const settings = Object.fromEntries(Object.entries(LAYOUT_DEFAULTS).map(([key, value]) => [key, { ...value, ...(saved[key] || {}) }]));
+  // Migrate the old name without losing saved spacing or direction.
+  if (settings.tree.engine !== "force") settings.tree.engine = "generations";
+  return settings;
 }
 
 const FAMILY_STORAGE_KEY = "genealogy.family.v1";
@@ -262,7 +265,12 @@ function visibleLinkedEvents() {
 
 function refreshFocusOptions() {
   const filtered = visiblePeople();
-  setOptions(focusSelect, filtered, filtered.some((person) => person.id === state.focusId) ? state.focusId : (filtered[0]?.id || ""));
+  // Filtering must not make the centre picker claim a different person is
+  // centred before the user has selected a search result.
+  const centre = state.people.find((person) => person.id === state.focusId);
+  const options = centre && !filtered.some((person) => person.id === centre.id)
+    ? [centre, ...filtered] : filtered;
+  setOptions(focusSelect, options, state.focusId);
   reviewQueueHint.textContent = state.mode === "review"
     ? (state.reviewTotal ? `${state.reviewTotal} people still need review.` : "The review queue is clear.")
     : "Select a person to inspect them. Re-centering the tree is always a separate action.";
@@ -464,13 +472,23 @@ function showPersonPanel(showEdit = false) {
 }
 
 function showCouplePanel() {
+  ++personRequestVersion;
+  toggleSidebar(rightSidebar, false);
   couplePanel.classList.remove("hidden");
   personCard.classList.add("hidden");
   personAdminPanel.classList.add("hidden");
 }
 
+let personRequestVersion = 0;
+let graphRequestVersion = 0;
+let renderedFocusId = "";
+
 async function loadPersonCard(personId) {
+  const version = ++personRequestVersion;
+  const dataFile = state.dataFile;
+  const mode = state.mode;
   const { response, payload } = await fetchJson(`/api/person/${encodeURIComponent(personId)}`);
+  if (version !== personRequestVersion || dataFile !== state.dataFile || mode !== state.mode) return;
   if (!response.ok) return;
   renderPersonCard(payload);
   renderDetails(payload);
@@ -534,6 +552,8 @@ function renderPersonCard(payload) {
       <button type="button" class="icon-btn edit-toggle-btn" title="Edit" data-edit-person-id="${escapeHtml(person.id || "")}">&#9998;</button>
     </div>
     ${(birth || death) ? `<div class="person-card-vitals identity-summary">${birth ? `<span><b>Born</b> ${escapeHtml(birth)}</span>` : ""}${death ? `<span><b>Died</b> ${escapeHtml(death)}</span>` : ""}</div>` : ""}
+    <p class="hint selection-context">${person.id === state.focusId ? "Tree centre" : `Inspecting a relative · Tree centred on ${escapeHtml(personName(state.focusId))}`}</p>
+    ${person.id !== state.focusId ? '<button type="button" class="return-centre-btn">Return to centre person</button>' : ""}
     <div id="personRecordMount"></div>
     <section class="rel-section">
       <h4>Family links</h4>
@@ -580,7 +600,7 @@ function renderPersonCard(payload) {
       markSelected(pid);
       clearCoupleHighlight();
       await loadPersonCard(pid);
-      if (isMobileLayout()) toggleSidebar(rightSidebar, false);
+      toggleSidebar(rightSidebar, false);
     });
   });
 
@@ -598,6 +618,7 @@ function renderPersonCard(payload) {
     });
   });
 
+  personCard.querySelector(".return-centre-btn")?.addEventListener("click", () => selectPersonFromView(state.focusId));
   const focusBtn = personCard.querySelector(".focus-person-btn");
   if (focusBtn) {
     focusBtn.addEventListener("click", async () => {
@@ -621,6 +642,8 @@ function renderPersonCard(payload) {
       // The record panel stays visible in both modes; only its field state
       // changes. Using panel visibility here prevented the pencil from ever
       // enabling editing.
+      if (state.editPanelOpen && !canDiscardPersonEdits()) return;
+      if (state.editPanelOpen) renderDetails(state.currentPersonPayload);
       state.editPanelOpen = !state.editPanelOpen;
       renderPersonCard(state.currentPersonPayload);
       showPersonPanel(state.editPanelOpen);
@@ -978,7 +1001,7 @@ function renderReviewPeopleList() {
       state.selectedPersonId = person.id;
       renderReviewPeopleList();
       await loadPersonCard(person.id);
-      if (isMobileLayout()) toggleSidebar(rightSidebar, false);
+      toggleSidebar(rightSidebar, false);
     });
     reviewPeopleList.appendChild(button);
   }
@@ -1346,7 +1369,7 @@ function ensureCy() {
     layout: { name: "preset" }
   });
   state.cy.on("viewport", () => {
-    if (state.viewMode === "tree") requestAnimationFrame(renderTreeConnectors);
+    if (treeUsesConnectors()) scheduleTreeConnectors();
   });
   let tapDebounceTimer = null;
   state.cy.on("tap", 'node[kind = "person"]', (event) => {
@@ -1384,7 +1407,7 @@ async function selectPersonFromView(personId) {
   markSelected(personId);
   clearCoupleHighlight();
   await loadPersonCard(personId);
-  if (isMobileLayout()) toggleSidebar(rightSidebar, false);
+  toggleSidebar(rightSidebar, false);
 }
 
 async function focusPersonFromView(personId) {
@@ -1572,7 +1595,11 @@ function familyTreeLayout(persons, families, cfg) {
   const cardCross = horizontal ? CARD.h : CARD.w;
   const cardAlong = horizontal ? CARD.w : CARD.h;
   const coupleGap = cfg.coupleGap;
-  const minGap = (a, b) => (a.kind === "dummy" || b.kind === "dummy" ? Math.max(16, cfg.nodeSep / 2) : cfg.nodeSep);
+  let branchSpacing = false;
+  const minGap = (a, b) => {
+    const base = a.kind === "dummy" || b.kind === "dummy" ? Math.max(16, cfg.nodeSep / 2) : cfg.nodeSep;
+    return branchSpacing && a.lane && b.lane && a.lane !== b.lane ? Math.max(base, cfg.nodeSep * 2) : base;
+  };
   const sexOf = (id) => persons.get(id)?.sex || "";
   const seedOf = (id) => Number(persons.get(id)?.layout_order) || 0;
 
@@ -1659,6 +1686,18 @@ function familyTreeLayout(persons, families, cfg) {
   const layers = Array.from({ length: maxRank + 1 }, () => []);
   units.forEach((unit) => layers[unit.rank].push(unit));
 
+  // Reserve nested ancestral lanes from the youngest couples upwards.
+  // Each spouse's parents inherit that spouse's port, so separate lines stay
+  // contiguous instead of being interleaved by independent rank sweeps.
+  const lanePart = (value) => String(value).padStart(6, "0");
+  let terminal = 0;
+  for (const unit of [...topo].reverse()) {
+    const below = forward.filter((link) => link.from === unit);
+    const keys = below.map((link) => `${link.to.lane}.${lanePart(link.to.members.indexOf(link.child))}`);
+    unit.lane = keys.sort()[0] || lanePart(terminal++);
+  }
+  const laneOrder = (a, b) => a.lane.localeCompare(b.lane);
+
   // 4. Per family: regular children (strictly lower rank, routed through a
   // dummy chain when more than one rank away) and outer links.
   const infos = [];
@@ -1675,7 +1714,7 @@ function familyTreeLayout(persons, families, cfg) {
       }
     }
     for (let rank = info.rank + 1; rank < info.deepest; rank += 1) {
-      const dummy = { kind: "dummy", members: [], family, rank, width: TREE_DUMMY_WIDTH, seed: unit.seed, x: 0 };
+      const dummy = { kind: "dummy", members: [], family, rank, width: TREE_DUMMY_WIDTH, seed: unit.seed, lane: unit.lane, x: 0 };
       info.dummies.set(rank, dummy);
       layers[rank].push(dummy);
     }
@@ -1752,33 +1791,43 @@ function familyTreeLayout(persons, families, cfg) {
     ? portX(connection.upper) - portOffset(connection.lower)
     : portX(connection.lower) - portOffset(connection.upper)) + block.width / 2;
 
-  // 5. Order units by barycentre sweeps; keep the ordering with fewest crossings.
-  layers.forEach((layer) => {
-    layer.sort((a, b) => a.seed - b.seed);
-    pack(layer);
-  });
+  // 5. Try ancestral-lane and original seed ordering. Keep the result with
+  // fewer crossings so complicated shared ancestry can relax lane placement.
   const snapshot = () => ({ layers: layers.map((layer) => [...layer]), members: units.map((unit) => [...unit.members]) });
-  let best = { crossings: countCrossings(), ...snapshot() };
-  for (let iteration = 0; iteration < 24 && best.crossings > 0; iteration += 1) {
-    const down = iteration % 2 === 0;
-    const ranks = down ? layers.map((_, rank) => rank).slice(1) : layers.map((_, rank) => rank).reverse().slice(1);
-    for (const rank of ranks) {
-      const layer = layers[rank];
-      if (down) layer.forEach(orientUnit);
-      for (const block of layer) {
-        const related = (down ? upConnections : downConnections).get(block) || [];
-        block.bary = related.length
-          ? related.reduce((sum, connection) => sum + desiredCenter(block, connection, down), 0) / related.length
-          : block.x;
-      }
-      layer.sort((a, b) => a.bary - b.bary);
+  const originalLayers = layers.map((layer) => [...layer]);
+  const originalMembers = units.map((unit) => [...unit.members]);
+  let best = { crossings: Infinity };
+  for (const byLane of [true, false]) {
+    units.forEach((unit, index) => { unit.members = [...originalMembers[index]]; });
+    originalLayers.forEach((layer, rank) => { layers[rank] = [...layer]; });
+    layers.forEach((layer) => {
+      layer.sort((a, b) => (byLane ? laneOrder(a, b) : 0) || a.seed - b.seed);
       pack(layer);
+    });
+    if (countCrossings() < best.crossings) best = { crossings: countCrossings(), ...snapshot() };
+    for (let iteration = 0; iteration < 24 && best.crossings > 0; iteration += 1) {
+      const down = iteration % 2 === 0;
+      const ranks = down ? layers.map((_, rank) => rank).slice(1) : layers.map((_, rank) => rank).reverse().slice(1);
+      for (const rank of ranks) {
+        const layer = layers[rank];
+        if (down) layer.forEach(orientUnit);
+        for (const block of layer) {
+          const related = (down ? upConnections : downConnections).get(block) || [];
+          block.bary = related.length
+            ? related.reduce((sum, connection) => sum + desiredCenter(block, connection, down), 0) / related.length
+            : block.x;
+        }
+        layer.sort((a, b) => a.bary - b.bary);
+        pack(layer);
+      }
+      const crossings = countCrossings();
+      if (crossings < best.crossings) best = { crossings, ...snapshot() };
     }
-    const crossings = countCrossings();
-    if (crossings < best.crossings) best = { crossings, ...snapshot() };
   }
   best.layers.forEach((layer, rank) => { layers[rank] = layer; pack(layer); });
   units.forEach((unit, index) => { unit.members = best.members[index]; });
+
+  branchSpacing = true;
 
   // 6. Coordinates: parents centred over children and children under their
   // union, solved per rank with ordering and spacing preserved.
@@ -1985,22 +2034,42 @@ function treeUsesConnectors() {
   return state.viewMode === "tree" && state.layout.tree.engine !== "force";
 }
 
+let connectorFrame = null;
+let connectorRoutes = null;
+let connectorGroup = null;
+
+function scheduleTreeConnectors() {
+  if (connectorFrame !== null) return;
+  connectorFrame = requestAnimationFrame(() => {
+    connectorFrame = null;
+    renderTreeConnectors();
+  });
+}
+
 function renderTreeConnectors() {
   if (!treeConnectors || !state.cy || !treeUsesConnectors()) return;
   const cy = state.cy;
-  const zoom = cy.zoom();
   const pan = cy.pan();
-  treeConnectors.replaceChildren();
   treeConnectors.setAttribute("viewBox", `0 0 ${cy.width()} ${cy.height()}`);
   treeConnectors.classList.remove("hidden");
-  for (const item of state.treeRoutes || []) {
-    const element = document.createElementNS(SVG_NS, "path");
-    element.setAttribute("d", item.points
-      .map((point, index) => `${index ? "L" : "M"}${(point.x * zoom + pan.x).toFixed(1)},${(point.y * zoom + pan.y).toFixed(1)}`)
-      .join(" "));
-    element.setAttribute("class", item.path ? `${item.cls} path-connector` : item.cls);
-    treeConnectors.append(element);
+  if (connectorRoutes !== state.treeRoutes || !connectorGroup?.isConnected) {
+    connectorRoutes = state.treeRoutes;
+    connectorGroup = document.createElementNS(SVG_NS, "g");
+    const fragment = document.createDocumentFragment();
+    for (const item of connectorRoutes || []) {
+      const element = document.createElementNS(SVG_NS, "path");
+      element.setAttribute("d", item.points
+        .map((point, index) => `${index ? "L" : "M"}${point.x},${point.y}`).join(" "));
+      element.setAttribute("class", item.path ? `${item.cls} path-connector` : item.cls);
+      const casing = element.cloneNode();
+      casing.setAttribute("class", "connector-casing");
+      fragment.append(casing, element);
+    }
+    connectorGroup.append(fragment);
+    treeConnectors.replaceChildren(connectorGroup);
   }
+  // Pan and zoom update one transform; routes are rebuilt only after layout.
+  connectorGroup.setAttribute("transform", `translate(${pan.x} ${pan.y}) scale(${cy.zoom()})`);
 }
 
 function syncTreeConnectorLayer() {
@@ -2011,7 +2080,7 @@ function syncTreeConnectorLayer() {
   // on a card pans the canvas instead.
   state.cy.autoungrabify(connectors);
   treeConnectors.classList.toggle("hidden", !connectors);
-  if (connectors) requestAnimationFrame(renderTreeConnectors);
+  if (connectors) scheduleTreeConnectors();
   else treeConnectors.replaceChildren();
 }
 
@@ -2501,11 +2570,11 @@ function fanZoom(factor, clientX = null, clientY = null) {
 
 const LAYOUT_CONTROLS = {
   tree: [
-    { key: "engine", label: "Layout", type: "segmented", options: [["dagre", "Generations"], ["force", "Force"]] },
-    { key: "rankDir", label: "Direction", type: "segmented", when: (cfg) => cfg.engine === "dagre", options: [["TB", "↓ Top"], ["LR", "→ Left"], ["BT", "↑ Bottom"], ["RL", "← Right"]] },
-    { key: "rankSep", label: "Generation spacing", type: "range", min: 50, max: 320, step: 10, when: (cfg) => cfg.engine === "dagre" },
-    { key: "nodeSep", label: "Family spacing", type: "range", min: 10, max: 220, step: 5, when: (cfg) => cfg.engine === "dagre" },
-    { key: "coupleGap", label: "Spouse gap", type: "range", min: 28, max: 140, step: 2, when: (cfg) => cfg.engine === "dagre" },
+    { key: "engine", label: "Layout", type: "segmented", options: [["generations", "Generations"], ["force", "Force"]] },
+    { key: "rankDir", label: "Direction", type: "segmented", when: (cfg) => cfg.engine === "generations", options: [["TB", "↓ Top"], ["LR", "→ Left"], ["BT", "↑ Bottom"], ["RL", "← Right"]] },
+    { key: "rankSep", label: "Generation spacing", type: "range", min: 50, max: 320, step: 10, when: (cfg) => cfg.engine === "generations" },
+    { key: "nodeSep", label: "Family spacing", type: "range", min: 10, max: 220, step: 5, when: (cfg) => cfg.engine === "generations" },
+    { key: "coupleGap", label: "Spouse gap", type: "range", min: 28, max: 140, step: 2, when: (cfg) => cfg.engine === "generations" },
     { key: "repulsion", label: "Repelling power", type: "range", min: 1000, max: 60000, step: 1000, when: (cfg) => cfg.engine === "force" },
     { key: "edgeLength", label: "Link length", type: "range", min: 40, max: 400, step: 10, when: (cfg) => cfg.engine === "force" },
     { key: "gravity", label: "Gravity", type: "range", min: 0, max: 1.5, step: 0.05, when: (cfg) => cfg.engine === "force" },
@@ -2741,6 +2810,9 @@ function syncToolbar(routeFound = null) {
 }
 
 async function refreshGraph() {
+  const version = ++graphRequestVersion;
+  const dataFile = state.dataFile;
+  const focusId = state.focusId;
   const params = new URLSearchParams({
     focus_id: state.focusId,
     branch_target_id: state.branchTargetId,
@@ -2753,7 +2825,8 @@ async function refreshGraph() {
     descendant_depth: String(state.family.descendantDepth),
     ancestor_siblings: String(state.family.ancestorSiblings),
   });
-  const { payload } = await fetchJson(`/api/graph?${params.toString()}`);
+  const { response, payload } = await fetchJson(`/api/graph?${params.toString()}`);
+  if (!response.ok || version !== graphRequestVersion || dataFile !== state.dataFile || focusId !== state.focusId || state.mode !== "explore") return;
   const elements = payload.elements.map((element) => {
     if (element.data.kind !== "person") return element;
     return { ...element, data: { ...element.data, display_label: [element.data.label, shortDates(element.data.dates), element.data.meta].filter(Boolean).join("\n") } };
@@ -2765,13 +2838,23 @@ async function refreshGraph() {
   clearCoupleHighlight();
   state.graphElements = classifyEdges(elements);
   renderGraphView();
-  renderDetails(payload.focus_person);
-  renderPersonCard(payload.focus_person);
+  const keepSelection = renderedFocusId === state.focusId
+    && state.people.some((person) => person.id === state.selectedPersonId);
+  renderedFocusId = state.focusId;
+  const selectedId = keepSelection ? state.selectedPersonId : state.focusId;
+  state.selectedPersonId = selectedId;
+  if (selectedId === state.focusId) {
+    ++personRequestVersion;
+    renderPersonCard(payload.focus_person);
+    renderDetails(payload.focus_person);
+    showPersonPanel(false);
+  } else {
+    await loadPersonCard(selectedId);
+  }
+  if (version !== graphRequestVersion || dataFile !== state.dataFile || state.mode !== "explore") return;
   const focusPerson = payload.focus_person?.person || {};
   focusContextName.textContent = focusPerson.name || focusPerson.id || "Family tree";
-  state.selectedPersonId = state.focusId;
-  markSelected(state.focusId);
-  showPersonPanel(false);
+  markSelected(state.selectedPersonId);
   focusSelect.value = state.focusId;
   syncToolbar(payload.branch_found);
 }
@@ -2838,6 +2921,7 @@ dataFileSelect.addEventListener("change", async () => {
     dataFileSelect.value = state.dataFile;
     return;
   }
+  renderedFocusId = "";
   state.dataFile = dataFileSelect.value || "genealogy.json";
   state.focusId = "";
   state.selectedPersonId = "";
@@ -3041,7 +3125,9 @@ if (helpBtn && helpModal) {
 if (closeEditBtn) {
   closeEditBtn.addEventListener("click", () => {
     if (!canDiscardPersonEdits()) return;
-    setPersonFormClean();
+    state.editPanelOpen = false;
+    renderPersonCard(state.currentPersonPayload);
+    renderDetails(state.currentPersonPayload);
     showPersonPanel(false);
   });
 }
@@ -3201,4 +3287,20 @@ if (isMobileLayout()) {
 }
 syncWorkspaceWidths();
 updateSidebarButtons();
-bootstrap();
+async function startApp() {
+  const status = document.getElementById("appLoadStatus");
+  document.getElementById("retryLoadBtn").addEventListener("click", () => window.location.reload());
+  try {
+    if (typeof window.cytoscape !== "function") {
+      throw new Error("The family tree could not load its display files. Reload the page to try again.");
+    }
+    await bootstrap();
+  } catch (error) {
+    console.error("Genealogy startup failed", error);
+    document.getElementById("appLoadMessage").textContent = typeof window.cytoscape !== "function"
+      ? error.message : "The family archive could not load. Check your connection and reload the page.";
+    status.classList.remove("hidden");
+    focusContextName.textContent = "Unable to load";
+  }
+}
+startApp();

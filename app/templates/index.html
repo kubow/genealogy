@@ -133,6 +133,10 @@
             <p id="viewCaption" class="view-caption"></p>
           </section>
         </div>
+        <div id="appLoadStatus" class="app-load-status hidden" role="alert">
+          <p id="appLoadMessage"></p>
+          <button id="retryLoadBtn" type="button">Reload page</button>
+        </div>
         <div class="graph-surface">
           <div id="cy" role="img" aria-label="Interactive family tree. Use the navigator for keyboard-accessible person selection."></div>
           <svg id="treeConnectors" class="tree-connectors hidden" aria-hidden="true"></svg>
@@ -338,7 +342,7 @@
         </div>
       </div>
     </div>
-    <script src="https://unpkg.com/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+    <script src="{{ url_for('static', filename='vendor/cytoscape.min.js') }}"></script>
     <script src="{{ url_for('static', filename='app.js') }}"></script>
   </body>
 </html>

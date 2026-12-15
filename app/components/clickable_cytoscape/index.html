@@ -267,21 +267,18 @@
           sendMessage("streamlit:setFrameHeight", { height: 760 });
 
           await loadAny([
-            "https://unpkg.com/cytoscape@3.30.2/dist/cytoscape.min.js",
-            "https://cdn.jsdelivr.net/npm/cytoscape@3.30.2/dist/cytoscape.min.js"
+            "./vendor/cytoscape.min.js"
           ]);
           await loadAny([
-            "https://unpkg.com/dagre@0.8.5/dist/dagre.min.js",
-            "https://cdn.jsdelivr.net/npm/dagre@0.8.5/dist/dagre.min.js"
+            "./vendor/dagre.min.js"
           ]);
           await loadAny([
-            "https://unpkg.com/cytoscape-dagre@2.5.0/cytoscape-dagre.js",
-            "https://cdn.jsdelivr.net/npm/cytoscape-dagre@2.5.0/cytoscape-dagre.js"
+            "./vendor/cytoscape-dagre.js"
           ]);
           isReady = true;
           buildGraph(latestArgs);
         } catch (error) {
-          setStatus("Unable to load Cytoscape assets. Check network/proxy settings or use a local asset bundle.");
+          setStatus("Unable to load Cytoscape assets from ./vendor/.");
           sendMessage("streamlit:setFrameHeight", { height: (latestArgs.height || 760) + 24 });
         }
       })();

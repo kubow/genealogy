@@ -1180,6 +1180,7 @@ def build_static_index_html(data_files: List[str]) -> str:
     replacements = {
         "{{ url_for('static', filename='styles.css') }}": "./styles.css",
         "{{ url_for('static', filename='app.js') }}": "./app.js",
+        "{{ url_for('static', filename='vendor/cytoscape.min.js') }}": "./vendor/cytoscape.min.js",
     }
     for old, new in replacements.items():
         if old not in template:
@@ -1201,6 +1202,10 @@ def build_static_site(db: Dict[str, List[Dict[str, str]]]) -> None:
     write_text(SITE_DIR / "index.html", build_static_index_html(data_files))
     for name in ["app.js", "styles.css", "static_api.js"]:
         shutil.copy2(APP_DIR / "static" / name, SITE_DIR / name)
+    # The Flask frontend uses Cytoscape core with a custom generations layout.
+    # Dagre and its adapter belong to the separate Streamlit component.
+    (SITE_DIR / "vendor").mkdir()
+    shutil.copy2(APP_DIR / "static" / "vendor" / "cytoscape.min.js", SITE_DIR / "vendor" / "cytoscape.min.js")
     write_text(SITE_DIR / ".nojekyll", "")
     assets_dir = SITE_DIR / "assets" / "media"
     for name in data_files:

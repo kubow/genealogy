@@ -1695,3 +1695,21 @@ button:disabled {
 .read-only #sourceForm,
 .read-only #editLinkedRecords,
 .read-only .detail-section:has(form) { display: none !important; }
+
+.tree-connectors .connector-casing {
+  stroke: var(--bg);
+  stroke-width: 7;
+}
+
+/* Keep connector widths and crossing gaps constant while the canvas zooms. */
+.tree-connectors path { vector-effect: non-scaling-stroke; }
+.app-load-status {
+  position: absolute;
+  inset: auto 1rem 1rem;
+  z-index: 20;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+}

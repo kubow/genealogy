@@ -56,9 +56,15 @@ Read-only static site (GitHub Pages):
   canonical data. Pages must be set to Settings -> Pages -> Source: GitHub Actions.
 - When you change graph or payload logic in `app/genealogy_core.py` or
   `app/flask_app.py`, mirror it in `static_api.js`; the check fails otherwise.
-- Local preview: `python3 scripts/genealogy_builder.py site`, then
-  `python3 scripts/serve_docs.py` and open `http://127.0.0.1:8000`
-  (not `file://`).
+- Dev preview: `python3 scripts/serve_docs.py` and open `http://127.0.0.1:8000`
+  (not `file://`). It builds `_site/`, then rebuilds it whenever `app/static/`,
+  `app/templates/`, `scripts/genealogy_builder.py`, `data/genealogy.json` or
+  `data/media/` change, and reloads the open tab after each rebuild.
+  Options: `--port`, `--host`, `--no-watch` (serve an existing `_site/` as-is).
+- Both at once (one command, e.g. for an IDE's single dev-server slot):
+  `python3 scripts/dev.py` runs the Flask editor on `:5000` and the static preview on
+  `:8000`, with output prefixed `[flask]` / `[site]`; stopping it stops both.
+  Options: `--flask-port`, `--site-port`, `--host`.
 
 Install and run:
 
@@ -81,3 +87,28 @@ Install and run:
 
 
 [Genea - genealogie, stránky o genealogii](http://www.genea.cz/)
+
+## Frontend rendering
+
+Flask and the static site load Cytoscape from `app/static/vendor/` before
+`app.js`; neither requires a CDN. Include the vendor files when committing
+frontend changes. The static build publishes only Cytoscape core.
+
+The **Generations** tree uses the custom family layout in `app/static/app.js`,
+Cytoscape person cards, and SVG family connectors. The **Force** layout uses
+Cytoscape's built-in `cose` engine. The star view uses preset positions and the
+fan view uses SVG. Saved settings using the former `dagre` name migrate to
+`generations` automatically.
+
+Streamlit's separate component loads Cytoscape, Dagre, and the Dagre adapter
+sequentially from `app/components/clickable_cytoscape/vendor/`.
+
+Frontend checks (also run during Pages builds):
+
+```sh
+node scripts/check_frontend_navigation.js
+node scripts/check_tree_layout.js
+node scripts/check_frontend_runtime.js
+python3 scripts/genealogy_builder.py site
+python3 scripts/check_frontend_assets.py
+```

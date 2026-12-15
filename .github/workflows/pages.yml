@@ -45,8 +45,18 @@ jobs:
       - name: Check static API matches Flask
         run: python scripts/check_static_api.py
 
+      - name: Check frontend behavior
+        run: |
+          node --check app/static/app.js
+          node scripts/check_frontend_navigation.js
+          node scripts/check_tree_layout.js
+          node scripts/check_frontend_runtime.js
+
       - name: Build site
         run: python scripts/genealogy_builder.py site
+
+      - name: Check local frontend assets
+        run: python scripts/check_frontend_assets.py
 
       - uses: actions/configure-pages@v5
 
