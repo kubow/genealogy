@@ -158,7 +158,17 @@
       "confidence": "possible",
       "notes": "From the MyHeritage import only; not yet checked against records.",
       "provenance": "myheritage",
-      "birth_surname": "Vajda"
+      "birth_surname": "Vajda",
+      "facts": [
+        {
+          "type": "death",
+          "value": "has died; date not known",
+          "date": "",
+          "place": "",
+          "source_id": "S0128",
+          "evidence": "Confirmed by the user, 28 Dec 2026"
+        }
+      ]
     },
     {
       "id": "P0010",
@@ -377,6 +387,14 @@
           "date": "1931",
           "source_id": "S0018",
           "evidence": "Jaroslav Novosad + Marie Svobodová marriage 12 Sep 1931, Malenovice parish (Louky n. Dřevnicí), book 4140, scan 98, no. 10"
+        },
+        {
+          "type": "burial",
+          "value": "buried in Zlín",
+          "date": "",
+          "place": "Zlín",
+          "source_id": "S0128",
+          "evidence": "Confirmed by the user, 28 Dec 2026"
         }
       ]
     },
@@ -402,6 +420,22 @@
           "date": "1933",
           "source_id": "S0009",
           "evidence": "Stanislav Vajda marriage 1933 (Slusovice)"
+        },
+        {
+          "type": "death",
+          "value": "has died; date not known",
+          "date": "",
+          "place": "",
+          "source_id": "S0128",
+          "evidence": "Confirmed by the user, 28 Dec 2026"
+        },
+        {
+          "type": "burial",
+          "value": "buried in Vizovice",
+          "date": "",
+          "place": "Vizovice",
+          "source_id": "S0128",
+          "evidence": "Confirmed by the user, 28 Dec 2026"
         }
       ]
     },
@@ -805,7 +839,7 @@
       "id": "P0062",
       "name": "Stanislav",
       "birth_date": "1906-07-02",
-      "death_date": "",
+      "death_date": "c. 1964",
       "birth_place": "Velíková",
       "death_place": "",
       "father": "P0001",
@@ -845,6 +879,22 @@
           "place": "Velíková",
           "source_id": "S0009",
           "evidence": "Stanislav Vajda marriage 1933 (Slusovice)"
+        },
+        {
+          "type": "death",
+          "value": "died about 1964",
+          "date": "c. 1964",
+          "place": "",
+          "source_id": "S0128",
+          "evidence": "Confirmed by the user, 28 Dec 2026"
+        },
+        {
+          "type": "burial",
+          "value": "buried in Vizovice",
+          "date": "",
+          "place": "Vizovice",
+          "source_id": "S0128",
+          "evidence": "Confirmed by the user, 28 Dec 2026"
         }
       ]
     },
@@ -1158,96 +1208,208 @@
       "name": "Jan",
       "birth_date": "1874-01-03",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Veřovice no. 241",
       "death_place": "",
       "father": "P0120",
       "mother": "P0121",
       "sex": "M",
       "confidence": "confirmed",
-      "provenance": "manual",
-      "notes": "From the MyHeritage import only; not yet checked against records. Records are in ZA Opava.",
-      "birth_surname": "Bartoň"
+      "provenance": "primary",
+      "notes": "Day labourer (nádeník) in Veřovice. Born 3 Jan, baptised 4 Jan 1874 at no. 241 (S0126).",
+      "birth_surname": "Bartoň",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "worked as nádeník (day labourer)",
+          "date": "1904",
+          "place": "Veřovice",
+          "source_id": "S0124",
+          "evidence": "Vincenc Bartoň birth 26 Jan 1904, Veřovice no. 241 (vol. IV p. 176 no. 6, scan 177)"
+        },
+        {
+          "type": "residence",
+          "value": "lived at Veřovice no. 241 when he married",
+          "date": "1898-11-26",
+          "place": "Veřovice",
+          "source_id": "S0125",
+          "evidence": "Jan Bartoň + Maria Bartoňová marriage 26 Nov 1898, Veřovice (vol. III p. 59 no. 11, scan 59)"
+        }
+      ],
+      "review_status": "reviewed"
     },
     {
       "id": "P0119",
       "name": "Maria",
-      "birth_date": "1872-08-05 (probable, S0061)",
+      "birth_date": "1872-08-05",
       "death_date": "",
-      "birth_place": "Rabensburg no. 208 (probable)",
+      "birth_place": "Rabensburg no. 208",
       "death_place": "",
-      "father": "P0122",
+      "father": "",
       "mother": "P0123",
       "sex": "F",
-      "confidence": "possible",
-      "provenance": "myheritage",
-      "notes": "Probable baptism: Rabensburg (Lower Austria) 5 Aug 1872, illegitimate daughter of Maria Anna Barton, day labourer from Ženklava (Seitendorf) parish. Not yet confirmed by her marriage to Jan Bartoň (ZA Opava, not checked).",
-      "birth_surname": "Bártonová",
-      "married_surname": "Bartoňová"
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Illegitimate daughter of Maria Anna Bartoň, day labourer in Rabensburg; father not named in 1904 (S0124; the 1872 father column reads 'Hönig(?) Johann', S0061). Birth date: 5 Aug 1872 in the Rabensburg register (S0061), 15 Aug 1872 in S0124; the original register is followed. Josef Bartoň, formerly entered as her father, is her maternal grandfather.",
+      "birth_surname": "Bartoňová",
+      "married_surname": "Bartoňová",
+      "aliases": [
+        "Bártonová"
+      ],
+      "facts": [
+        {
+          "type": "family",
+          "value": "daughter of Marie Anna Bartoňová, day labourer in Rabensburg, daughter of Josef Bartoň, cottager in Mořkov, and Marianna Geryková",
+          "date": "1904",
+          "place": "",
+          "source_id": "S0124",
+          "evidence": "Vincenc Bartoň birth 26 Jan 1904, Veřovice no. 241 (vol. IV p. 176 no. 6, scan 177)"
+        },
+        {
+          "type": "residence",
+          "value": "lived at Veřovice no. 18 when she married",
+          "date": "1898-11-26",
+          "place": "Veřovice",
+          "source_id": "S0125",
+          "evidence": "Jan Bartoň + Maria Bartoňová marriage 26 Nov 1898, Veřovice (vol. III p. 59 no. 11, scan 59)"
+        }
+      ],
+      "review_status": "reviewed"
     },
     {
       "id": "P0120",
       "name": "František",
-      "birth_date": "",
+      "birth_date": "1832-07-30",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Mořkov no. 57",
       "death_place": "",
       "father": "",
-      "mother": "",
+      "mother": "P0255",
       "sex": "M",
-      "confidence": "possible",
-      "provenance": "myheritage",
-      "notes": "From the MyHeritage import only; not yet checked against records.",
-      "birth_surname": "Bartoň"
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Cottager (domkář) in Veřovice no. 241 by January 1874, father of Jan; a lodger in Mořkov when he married Rozina on 17 Feb 1873, aged 39 and a widower (S0127). First wife unknown. Son of Marianna Bartoň, an unmarried daughter of Josef Bartoň, cottager of Mořkov; father not named (S0126, S0127). Probably the Franz Barton born 30 Jul 1832 at Mořkov no. 57 (S0131); the 1873 marriage gives an age one year lower.",
+      "birth_surname": "Bartoň",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "named as domkář (cottager)",
+          "date": "1904",
+          "place": "Veřovice",
+          "source_id": "S0124",
+          "evidence": "Vincenc Bartoň birth 26 Jan 1904, Veřovice no. 241 (vol. IV p. 176 no. 6, scan 177)"
+        },
+        {
+          "type": "occupation",
+          "value": "named as domkář (cottager)",
+          "date": "1874-01-03",
+          "place": "Veřovice no. 241",
+          "source_id": "S0126",
+          "evidence": "Jan Bartoň birth 3 Jan 1874, Veřovice no. 241 (p. 568, scan 292)"
+        },
+        {
+          "type": "occupation",
+          "value": "named as podruh (lodger)",
+          "date": "1873-02-17",
+          "place": "Mořkov",
+          "source_id": "S0127",
+          "evidence": "František Bartoň + Rozina Bartoňová recte Geryková marriage 17 Feb 1873, Mořkov (no. 3, scan 59)"
+        },
+        {
+          "type": "marital status",
+          "value": "widower, aged 39 (born about 1833–1834)",
+          "date": "1873-02-17",
+          "place": "Mořkov",
+          "source_id": "S0127",
+          "evidence": "František Bartoň + Rozina Bartoňová recte Geryková marriage 17 Feb 1873, Mořkov (no. 3, scan 59)"
+        }
+      ],
+      "review_status": "reviewed"
     },
     {
       "id": "P0121",
       "name": "Rozina",
-      "birth_date": "",
+      "birth_date": "1852-08-07",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Mořkov no. 140",
       "death_place": "",
       "father": "",
-      "mother": "",
+      "mother": "P0252",
       "sex": "F",
-      "confidence": "possible",
-      "provenance": "myheritage",
-      "notes": "From the MyHeritage import only; not yet checked against records.",
-      "birth_surname": "Šerá",
-      "married_surname": "Bartoňová"
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Wife of František Bartoň; called Rozina Bartoňová, daughter of Marianna Bartoňová, lodger in Mořkov (S0124). MyHeritage gives the maiden name Šerá, which neither S0124 nor her son's marriage (S0125: 'rozené Marianna Bartoň') supports; nor do her own records. Half-sister of Maria Anna Bartoň (P0123) through their mother (P0252). The 1873 marriage entry corrects her surname to Geryk ('Bartoň, rect. Görik') and calls her mother the widow of Josef Bartoň, cottager of Mořkov, and daughter of Josef Geryk and Rosina née Mička (S0127). Born 7 Aug, baptised 8 Aug 1852 at Mořkov no. 140, illegitimate, father not named; her mother was already the widow of Josef Bartoň (S0129).",
+      "birth_surname": "Geryková",
+      "married_surname": "Bartoňová",
+      "review_status": "reviewed",
+      "facts": [
+        {
+          "type": "marital status",
+          "value": "single, aged 20 (born about 1852–1853)",
+          "date": "1873-02-17",
+          "place": "Mořkov",
+          "source_id": "S0127",
+          "evidence": "František Bartoň + Rozina Bartoňová recte Geryková marriage 17 Feb 1873, Mořkov (no. 3, scan 59)"
+        }
+      ],
+      "aliases": [
+        "Rozina Bartoňová"
+      ]
     },
     {
       "id": "P0122",
       "name": "Josef",
       "birth_date": "",
       "death_date": "",
-      "birth_place": "Rabensburg",
+      "birth_place": "",
       "death_place": "",
-      "father": "",
+      "father": "P0256",
       "mother": "",
       "sex": "M",
-      "confidence": "possible",
-      "provenance": "myheritage",
-      "notes": "From the MyHeritage import only. Not supported by the 1872 Rabensburg baptism, which names no Josef Barton (father column: 'Hönig(?) Johann').",
-      "birth_surname": "Bárton"
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Cottager (domkář) in Mořkov; father of Maria Anna and maternal grandfather of Maria (S0124). MyHeritage placed him in Rabensburg as Maria's father, one generation too late. František's mother (P0255) was also a daughter of a Josef Bartoň, cottager of Mořkov (S0126); identity not proven. Son of the late Johann Bartoň, cottager; living at Mořkov no. 140 in April 1843 (S0130); dead by 7 Aug 1852 if he is the husband named in S0129.",
+      "birth_surname": "Bartoň",
+      "aliases": [
+        "Bárton"
+      ],
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "named as domkář (cottager)",
+          "date": "1904",
+          "place": "Mořkov",
+          "source_id": "S0124",
+          "evidence": "Vincenc Bartoň birth 26 Jan 1904, Veřovice no. 241 (vol. IV p. 176 no. 6, scan 177)"
+        },
+        {
+          "type": "occupation",
+          "value": "named as Häusler (cottager)",
+          "date": "1843-04-27",
+          "place": "Mořkov no. 140",
+          "source_id": "S0130",
+          "evidence": "Mariana (Maria Anna) Barton birth 27 Apr 1843, Mořkov no. 140 (scan 155)"
+        }
+      ],
+      "review_status": "reviewed"
     },
     {
       "id": "P0123",
       "name": "Maria Anna",
-      "birth_date": "",
+      "birth_date": "1843-04-27",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Mořkov no. 140",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0122",
+      "mother": "P0252",
       "sex": "F",
-      "confidence": "probable",
-      "provenance": "myheritage",
-      "notes": "Day labourer from Ženklava parish, only temporarily in Rabensburg (no other Barton records there 1841–1898). Her baptism would be in Ženklava (ZA Opava). MyHeritage had her as 'Marie' with surname 'Anna'.",
-      "birth_surname": "Barton",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Day labourer in Rabensburg in 1872 (S0061, S0124); parents from Mořkov. S0061 gives her origin as Seitendorf parish, earlier identified here as Ženklava; more likely Životice u Nového Jičína (Seitendorf), next to Mořkov, since Ženklava was Senftleben. Supported by S0125: the Životice parish office supplied part of the couple's pedigree in 1898. MyHeritage had her as 'Marie' with surname 'Anna'. Born 27 Apr, baptised 28 Apr 1843 at Mořkov no. 140 as Mariana, legitimate (S0130).",
+      "birth_surname": "Bartoňová",
       "facts": [
         {
           "type": "origin",
-          "value": "came from Seitendorf / Ženklava parish, Moravia (near Veřovice)",
+          "value": "came from Seitendorf parish, Moravia (probably Životice u Nového Jičína, near Mořkov)",
           "date": "1872",
           "source_id": "S0061",
           "evidence": "Maria Barton baptism 6 Aug 1872 (b. 5 Aug), Rabensburg no. 208, entry 39 (Taufbuch 01-07, fol. 522, Matricula scan 524)"
@@ -1258,24 +1420,48 @@
           "date": "1872",
           "source_id": "S0061",
           "evidence": "Maria Barton baptism 6 Aug 1872 (b. 5 Aug), Rabensburg no. 208, entry 39 (Taufbuch 01-07, fol. 522, Matricula scan 524)"
+        },
+        {
+          "type": "family",
+          "value": "daughter of Josef Bartoň, cottager in Mořkov, and Marianna Geryková",
+          "date": "1904",
+          "place": "",
+          "source_id": "S0124",
+          "evidence": "Vincenc Bartoň birth 26 Jan 1904, Veřovice no. 241 (vol. IV p. 176 no. 6, scan 177)"
         }
-      ]
+      ],
+      "aliases": [
+        "Barton",
+        "Mariana"
+      ],
+      "review_status": "reviewed"
     },
     {
       "id": "P0124",
       "name": "Vincenc",
-      "birth_date": "",
+      "birth_date": "1904-01-26",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Veřovice no. 241",
       "death_place": "",
       "father": "P0118",
       "mother": "P0119",
       "sex": "M",
       "confidence": "confirmed",
-      "provenance": "manual",
-      "notes": "Baptism link (S0016) is on the ZA Opava portal, not checked – that portal forbids automated access.",
+      "provenance": "primary",
+      "notes": "Born 26 Jan 1904, baptised 31 Jan 1904, Veřovice no. 241 (S0124). Later note in the entry: married Alžběta Janáková 30 Apr 1931.",
       "birth_surname": "Bartoň",
-      "married_surname": "Bartoň"
+      "married_surname": "",
+      "facts": [
+        {
+          "type": "birth",
+          "value": "born 26 Jan 1904, baptised 31 Jan; legitimate son of Jan Bartoň and Maria Bartoňová",
+          "date": "1904-01-26",
+          "place": "Veřovice no. 241",
+          "source_id": "S0124",
+          "evidence": "Vincenc Bartoň birth 26 Jan 1904, Veřovice no. 241 (vol. IV p. 176 no. 6, scan 177)"
+        }
+      ],
+      "review_status": "reviewed"
     },
     {
       "id": "P0125",
@@ -1322,7 +1508,17 @@
       "confidence": "possible",
       "provenance": "myheritage",
       "notes": "From the MyHeritage import only; not yet checked against records.",
-      "birth_surname": "Slováček"
+      "birth_surname": "Slováček",
+      "facts": [
+        {
+          "type": "death",
+          "value": "has died; date not known",
+          "date": "",
+          "place": "",
+          "source_id": "S0128",
+          "evidence": "Confirmed by the user, 28 Dec 2026"
+        }
+      ]
     },
     {
       "id": "P0150",
@@ -4060,6 +4256,100 @@
         "Okubalová"
       ],
       "notes": "Of Zlín; wife of David Tureček, mother of František (c. 1798–1880). Maiden name read 'Škubalová(?)' in S0121 — uncertain. Marriage S0122: bride Rosina, aged 18 (b. c. 1766), daughter of Joseph Škubal(?) of Zlín; index has 'Rosina Sch(k)ubelin' — maiden name Škubalová now supported by two readings, still not certain. Dead by Nov 1839 (son's marriage S0123). Her father: 'Johann Schubel(?)' in S0123 vs 'Joseph(?)' in the faded 1784 entry S0122 — conflict."
+    },
+    {
+      "id": "P0252",
+      "name": "Marianna",
+      "sex": "F",
+      "birth_surname": "Geryková",
+      "married_surname": "Bartoňová",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "P0253",
+      "mother": "P0257",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "Wife, later widow, of Josef Bartoň, cottager in Mořkov; daughter of Josef Geryk, cottager of Mořkov, and Rosina née Mička (S0124, S0127, S0129, S0130). Mother of Maria Anna (b. 1843, S0130) and, as a widow, of Rozina (b. 7 Aug 1852, illegitimate, S0129), both born at Mořkov no. 140; later named as a lodger (podruhyně) in Mořkov (S0124). Her parents and husband were dead by 7 Aug 1852 (S0129). Merged on 2026-12-28, by the user's decision, with the former entry P0254 (Rozina's mother): same name, parents, husband's name and occupation, and house. Jan and Maria Bartoň were therefore half-first cousins, which fits the church and civil dispensations and the pedigree required for their marriage in 1898 (S0125, degree not stated)."
+    },
+    {
+      "id": "P0253",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Geryk",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "Cottager of Mořkov; husband of Rosina née Mička and father of Marianna, wife of Josef Bartoň (S0124, S0127, S0129). Dead by 27 Apr 1843 (S0130)."
+    },
+    {
+      "id": "P0255",
+      "name": "Marianna",
+      "sex": "F",
+      "birth_surname": "Bartoňová",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [],
+      "notes": "Lodger (podruhyně) in Mořkov, mother of František; née Bartoň, daughter of Josef Bartoň, cottager of Mořkov (S0126); unmarried, 'svobodná dcera' (S0127). Her father is not linked: he may or may not be the Josef Bartoň entered as P0122. Relationship to Maria Anna Bartoň (P0123), also daughter of a Josef Bartoň of Mořkov, is unknown. Probably at Mořkov no. 57 in July 1832, when her father was not marked as dead (S0131). Apparently not the Marianna Barton of no. 141, daughter of the late Joseph Barton and Marianna Gold, who had illegitimate sons in 1842 and 1843."
+    },
+    {
+      "id": "P0256",
+      "name": "Johann",
+      "sex": "M",
+      "birth_surname": "Bartoň",
+      "married_surname": "",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [
+        "Barton"
+      ],
+      "notes": "Cottager (Häusler); father of Josef Bartoň (P0122); dead by 27 Apr 1843 (S0130). Wife not named."
+    },
+    {
+      "id": "P0257",
+      "name": "Rosina",
+      "sex": "F",
+      "birth_surname": "Mičková",
+      "married_surname": "Geryková",
+      "birth_date": "",
+      "birth_place": "",
+      "death_date": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "review_status": "reviewed",
+      "aliases": [
+        "Rozina"
+      ],
+      "notes": "Wife of Josef Geryk, cottager of Mořkov, and mother of Marianna (S0127, S0129, S0130; surname written Mička, in S0130 roughly 'Muzka'). Dead by 7 Aug 1852 (S0129)."
     }
   ],
   "events": [
@@ -4179,16 +4469,17 @@
     {
       "id": "Eundated-marriage-017",
       "event_type": "Marriage",
-      "date": "",
+      "date": "1931-04-30",
       "place": "",
-      "confidence": "possible",
+      "confidence": "confirmed",
       "groom_id": "P0124",
       "bride_id": "P0024",
       "source_ids": [
+        "S0124",
         "S0015"
       ],
-      "provenance": "myheritage",
-      "notes": ""
+      "provenance": "primary",
+      "notes": "From a later note in the groom's birth entry; place not stated."
     },
     {
       "id": "Eundated-marriage-019",
@@ -4404,14 +4695,14 @@
     {
       "id": "Eundated-birth-baptism-041",
       "event_type": "Birth/Baptism",
-      "date": "",
-      "place": "Veřovice",
+      "date": "1904-01-26",
+      "place": "Veřovice no. 241",
       "confidence": "confirmed",
       "person_id": "P0124",
       "source_ids": [
-        "S0016"
+        "S0124"
       ],
-      "provenance": "manual",
+      "provenance": "primary",
       "notes": ""
     },
     {
@@ -4506,44 +4797,49 @@
     {
       "id": "Eundated-marriage-068",
       "event_type": "Marriage",
-      "date": "",
-      "place": "",
-      "confidence": "possible",
+      "date": "1898-11-26",
+      "place": "Veřovice",
+      "confidence": "confirmed",
       "groom_id": "P0118",
       "bride_id": "P0119",
-      "provenance": "myheritage",
+      "provenance": "primary",
       "source_ids": [
+        "S0125",
+        "S0124",
         "S0017"
       ],
-      "notes": ""
+      "notes": "Groom from no. 241, bride from no. 18. Church and civil dispensations and a pedigree of the couple are listed among the attachments."
     },
     {
       "id": "Eundated-marriage-069",
       "event_type": "Marriage",
-      "date": "",
-      "place": "",
-      "confidence": "possible",
+      "date": "1873-02-17",
+      "place": "Mořkov no. 148/140",
+      "confidence": "confirmed",
       "groom_id": "P0120",
       "bride_id": "P0121",
-      "provenance": "myheritage",
+      "provenance": "primary",
       "source_ids": [
+        "S0127",
+        "S0124",
         "S0017"
       ],
-      "notes": ""
+      "notes": "Date and place from S0127; groom 39, widower, bride 20, single."
     },
     {
       "id": "Eundated-marriage-070",
       "event_type": "Marriage",
       "date": "",
       "place": "",
-      "confidence": "possible",
+      "confidence": "confirmed",
       "groom_id": "P0122",
-      "bride_id": "P0123",
-      "provenance": "myheritage",
+      "bride_id": "P0252",
+      "provenance": "primary",
       "source_ids": [
-        "S0017"
+        "S0124",
+        "S0130"
       ],
-      "notes": ""
+      "notes": "Named as a married couple in S0124; date unknown. Previously paired Josef with Maria Anna, who is his daughter."
     },
     {
       "id": "E-marriage-josef-veronika",
@@ -5766,6 +6062,58 @@
         "S0123"
       ],
       "notes": "Kurrent entry, p. 141 of book 4184. Groom single, c. 41; bride single, c. 36. Their son František was born c. Jan 1826, before the marriage."
+    },
+    {
+      "id": "E1874-01-03-birth-jan-barton",
+      "event_type": "Birth/Baptism",
+      "date": "1874-01-03",
+      "place": "Veřovice no. 241",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0118",
+      "source_ids": [
+        "S0126"
+      ],
+      "notes": "Baptised 4 Jan 1874."
+    },
+    {
+      "id": "E1852-08-07-birth-rozina-gerykova",
+      "event_type": "Birth/Baptism",
+      "date": "1852-08-07",
+      "place": "Mořkov no. 140",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0121",
+      "source_ids": [
+        "S0129"
+      ],
+      "notes": "Baptised 8 Aug 1852. Father not named."
+    },
+    {
+      "id": "E1843-04-27-birth-maria-anna-bartonova",
+      "event_type": "Birth/Baptism",
+      "date": "1843-04-27",
+      "place": "Mořkov no. 140",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "person_id": "P0123",
+      "source_ids": [
+        "S0130"
+      ],
+      "notes": "Baptised 28 Apr 1843 as Mariana."
+    },
+    {
+      "id": "E1832-07-30-birth-frantisek-barton",
+      "event_type": "Birth/Baptism",
+      "date": "1832-07-30",
+      "place": "Mořkov no. 57",
+      "confidence": "probable",
+      "provenance": "primary",
+      "person_id": "P0120",
+      "source_ids": [
+        "S0131"
+      ],
+      "notes": "Baptised 31 Jul 1832 as Franz. Father not named. Age one year off against S0127."
     }
   ],
   "sources": [
@@ -5931,10 +6279,10 @@
     },
     {
       "id": "S0016",
-      "title": "ZA Opava Digitální badatelna — Vincenc Bartoň baptism (Veřovice), link from MyHeritage; NOT read: portal forbids automated browsing (notice on front page, 2026-11-14); to be checked manually by the user",
+      "title": "ZA Opava — old MyHeritage link to the Veřovice births book 1894–1908 with Vincenc Bartoň's baptism; the entry itself is S0124",
       "type": "",
       "date": "",
-      "archive_url": "https://digi.archives.cz/da/vysledekDetail/29e3f91ac933f2f4:70b6415a:133c48e5e49:-7fff?page=43&actualDetailTab=attachmentsImg&scanLink=1",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:70b6415a:133c48e5e49:-7fff",
       "image_url": "",
       "local_image": "",
       "priority": "primary"
@@ -6293,7 +6641,7 @@
       "title": "Ludslavice land book III, houses 1–57, 1839–1883 (MZA Pozemkové knihy, kniha 13406, digitised) — later owners of no. 18 (Josef Waida and heirs); not yet read",
       "type": "Land register (pozemková kniha)",
       "parish": "Ludslavice (Holešov estate)",
-      "date": "houses",
+      "date": "1839-1883",
       "archive_url": "https://www.mza.cz/aron/apu/775c0d5d-9e74-45ce-8c91-832300e54f38",
       "image_url": "https://www.mza.cz/aron/apu/775c0d5d-9e74-45ce-8c91-832300e54f38",
       "local_image": "",
@@ -7257,6 +7605,110 @@
       "reliability": "medium",
       "priority": "primary",
       "notes": "Read 2026-12-15 (user opened the page, could not read it). Index (scan 163, letter T, lower left column; crop ..._index_T_lower.png): 'Tu(r)neczek Franz … 141'. Entry: p. 141 (scan 73; year 1839 in the page margin), last entry on the left page, German kurrent: date '6 Nowember', house no. 330. Groom 'Franz Tureczek, Strumpfwirker in Zlin, ledig' [single], son of '+ David Tureczek, Strumpfwirker(meister?) in Zlin' and '+ Rosina, Tochter des + Johann Schubel(?)'; age c. 41 (reading 41/43). Bride 'Anna, ledige Tochter des + Johann Barw[ierz] …' of Zlín; age c. 36 (→ b. c. 1803). Witnesses incl. Paul Halupka(?) of Zlín (not fully read). Implication: son František (P0226, b. c. 6 Jan 1826) was born before this marriage and legitimated by it — consistent with 'syn manželů' in his 1889 death entry (S0120). Rosina's father read 'Johann' here vs 'Joseph(?)' in the faded 1784 entry (S0122) — conflict. Page numbering is not linear in this book (p. 141 = 1839)."
+    },
+    {
+      "id": "S0124",
+      "title": "Vincenc Bartoň birth 26 Jan 1904, Veřovice no. 241 (vol. IV p. 176 no. 6, scan 177); parents Jan Bartoň (b. 3 Jan 1874) and Maria Bartoňová (b. 15 Aug 1872), married 26 Nov 1898",
+      "type": "Parish birth/baptism register",
+      "parish": "Veřovice",
+      "date": "1904-01-26",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:70b6415a:133c48e5e49:-7fff",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:70b6415a:133c48e5e49:-7fff",
+      "local_image": "media/barton/opava_11531_scan177_vincenc_barton_1904.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-27 from the page the user opened (ZA Opava, NAD 165, sign. NJ XIV 10, inv. no. 11531, Veřovice N 1894–1908; open scan 177). Father: 'Jan Bartoň, nádenník ve Veřovicích, narozen 3. ledna 1874, syn Františka Bartoně, domkaře ve Veřovicích, a jeho manželky Roziny Bartoňové, dcery Marianny Bartoňové, podruhyně v Mořkově, rozené Josef Geryk, domkař z Mořkova.' Mother: 'Maria Bartoňová, narozena 15. srpna 1872, dcera Marie Anny Bartoňové, nádennice v Rabensburku, dcery Josefa Bartoně, domkáře v Mořkově, a jeho manželky Marianny Gerykové, rozené Josef Geryk z Mořkova.' 'Oddáni byli 26. listopadu 1898.' Later note: 'odd. 30.4.1931 s Alžb. Janákovou'. Index (scan 256): other Bartoň children at no. 241, parents not checked: Jan Vít 1899, Ludmila 1906 p. 209, Rudolf 1907 p. 236(?)."
+    },
+    {
+      "id": "S0125",
+      "title": "Jan Bartoň + Maria Bartoňová marriage 26 Nov 1898, Veřovice (vol. III p. 59 no. 11, scan 59)",
+      "type": "Parish marriage register",
+      "parish": "Veřovice",
+      "date": "1898-11-26",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be8efd34-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be8efd34-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_8776_scan59_jan_maria_barton_marriage_1898.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-27 from the page the user opened (ZA Opava, NAD 165, sign. NJ XIV 8, inv. no. 8776, Veřovice O 1889–1911; open scan 59; index B on scan 120). Officiant Jan Halouzka, farář. Groom, no. 241, aged 24 years 11 months, single: 'Jan Bartoň, syn Františka Bartoňa, domkaře ve Veřovicích, a manželky jeho Roziny, rozené Marianna Bartoň, podruhyně z Mořkova, dcera Josefa Geryka, domkaře z Mořkova.' Bride, no. 18, aged 26, single: 'Maria Bartoňova, dcera Marie Anny Bartoňovy, nádenice v Rabensburku z Mořkova, dcery Josefa Bartoně, domkaře v Mořkově, a jeho manželky Marianny, rozené Josef Geryk z Mořkova.' Witnesses: Josef Piter(?), chalupník, and Jan Geryk, domkář, both in Veřovice. Banns 30 Oct, 1 and 6 Nov 1898. Attachments: 1) bride's baptism certificate, parish office Rabensburg, 2 Aug 1897; 2) 'Rodokmen pro Jana a Marii Bartoňovy' (pedigree), parish offices Veřovice 16 Oct 1898 and Životice 23 Oct 1898, no. 166; 3) dispensation of the archbishop's ordinariate, 27 Sep 1898, no. 5421; 4) dispensation of the governor's office in Brno, 11(?) Nov 1898, no. 18013; 5) statement of the office in Nový Jičín, 25 Nov 1898, no. 632 (reading partly uncertain). Pencil: 've far. arch. v odd. pro snubní listiny, č. 5/2(?) 1898'. The impediment is not named; the pedigree of both points to kinship."
+    },
+    {
+      "id": "S0126",
+      "title": "Jan Bartoň birth 3 Jan 1874, Veřovice no. 241 (p. 568, scan 292); son of František Bartoň and Rozina",
+      "type": "Parish birth/baptism register",
+      "parish": "Veřovice",
+      "date": "1874-01-03",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be875e9e-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be875e9e-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2142_scan292_jan_barton_1874.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-27 from the page the user opened (ZA Opava, NAD 165, sign. NJ XIV 2, inv. no. 2142, Veřovice N 1826–1876; open scan 292; index B on scan 311 gives house 242). Born 3 Jan, baptised 4 Jan 1874 by Fr. Zapletal; house no. 241 (last digit overwritten); legitimate. Father: 'František Barton, domkař z Věřovic, syn Mariany Barton podruhyně z Mořkova, roz. Josef Barton domkař z Mořkova.' Mother: 'Rozina dcera Mariany Barton podruhyně z Mořkova, roz. Josef Geryk domkař z Mořkova.' Godparents: Josef Kunc, domkář of Mořkov (+++), and Anna, wife of Josef Mička, domkář of Mořkov. Midwife Rozina Lacina, Veřovice no. 172."
+    },
+    {
+      "id": "S0127",
+      "title": "František Bartoň + Rozina Bartoňová recte Geryková marriage 17 Feb 1873, Mořkov (no. 3, scan 59)",
+      "type": "Parish marriage register",
+      "parish": "Mořkov",
+      "date": "1873-02-17",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be8737d4-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be8737d4-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2067_scan59_frantisek_rozina_barton_marriage_1873.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 5, inv. no. 2067, Mořkov O 1845–1877, no index; open scan 59, right page). House nos. 148/140. Officiant Šafránek, cooperator. Groom, 39, widower: 'František Bartoň, vdovec, podruh v Mořkově, syn Marianny Bartoň, svobodné dcery Josefa Bartoň, domkaře v Mořkově.' Bride, 20, single: 'Rosina Bartoň, rect. Görik, dcera Marianny vdovy po † Josefu Bartoň, domkáři v Mořkově, /: dcery Josefa Görika, domkaře v Mořkově, a jeho manželky Rosiny roz. Mička, domkař v Mořkově :/.' 'rect. Görik' is written above the line and underlined; 'Görik' is also added faintly under Marianny. Witnesses: Josef Kunz (?), chalupník no. 9, and Johan Horák, chalupník, both in Mořkov. Banns on the 4th Sunday after Epiphany, Septuagesima and Sexagesima. Note: bride declared of age, Nový Jičín, February, no. 735 (reading partly uncertain)."
+    },
+    {
+      "id": "S0128",
+      "title": "Family information: deaths and burials of five relatives, confirmed by the user",
+      "type": "Family information",
+      "parish": "",
+      "date": "2026-12-28",
+      "archive_url": "",
+      "image_url": "",
+      "local_image": "",
+      "reliability": "medium",
+      "priority": "",
+      "notes": "Details from the family's 2018 MyHeritage tree, confirmed by the user on 28 Dec 2026. No register entry or gravestone photo seen yet."
+    },
+    {
+      "id": "S0129",
+      "title": "Rosina (Rozina) birth 7 Aug 1852, Mořkov no. 140 (scan 38); illegitimate daughter of Marianna, widow of Josef Bartoň",
+      "type": "Parish birth/baptism register",
+      "parish": "Mořkov",
+      "date": "1852-08-07",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be873676-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be873676-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2064_scan38_rosina_gerik_1852.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 2, inv. no. 2064, Mořkov N 1847–1863; open scan 38, left page, last entry). Born 7 Aug, baptised 8 Aug 1852 by Jakob Wystawěl (?), Kooperator; house no. 140; girl, marked in the illegitimate column; father's column empty. Mother: 'Marianna Witwe nach † Joseph Bartoň Häusler in Murk /: Tochter des † Joseph Görik Häusler in Murk und dessen † Eheweibes Rosina geb. Mička Häusler in Murk.' Godparents: Josef Straußer (?), Häusler, and Rosina Machač, midwife in Mořkov no. 115."
+    },
+    {
+      "id": "S0130",
+      "title": "Mariana (Maria Anna) Barton birth 27 Apr 1843, Mořkov no. 140 (scan 155)",
+      "type": "Parish birth/baptism register",
+      "parish": "Mořkov",
+      "date": "1843-04-27",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be873608-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be873608-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2063_scan155_mariana_barton_1843.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 1, inv. no. 2063, Mořkov N 1784–1846; open scan 155, right page). Born 27 Apr, baptised 28 Apr 1843 by Augustin (surname unclear), Cooperator; house no. 140; girl, legitimate. Child: 'Mariana'. Father: 'Joseph Barton, Häusler in Murk, Sohn des † Johann Barton, Häusler.' Mother: 'Marianna, Tochter des † Joseph Görig, Häuslers in Murk, u. der Rosina geb. Mučzka (?).' Godparents: Johann Horak (?), Häusler in Murk, and Rosina, wife of Johann Ritz, Bauer in Murk. Midwife Rosina Machacz, no. 115. Identified with Maria Anna of S0124 and S0125 by both parents, the mother's father and Mořkov; house no. 140 is also Rozina's birthplace in 1852 (S0129)."
+    },
+    {
+      "id": "S0131",
+      "title": "Franz Barton birth 30 Jul 1832, Mořkov no. 57 (scan 113); probably František Bartoň",
+      "type": "Parish birth/baptism register",
+      "parish": "Mořkov",
+      "date": "1832-07-30",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be873608-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be873608-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2063_scan113_franz_barton_1832.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 1, inv. no. 2063, Mořkov N 1784–1846; open scan 113, right page; the year 1832 is in the page heading, second picture media/barton/opava_2063_scan113_top_1832.png). Born 30 Jul, baptised 31 Jul 1832 by the parish priest (Franz Till); house no. 57; boy, illegitimate; father's column empty. Mother: 'Marianna, Tochter des Joseph Barton, Häuslers.' Godparents: Joseph Mitschka, Häusler, and Marianna, of Andreas Konečný (?), Inwohnerin. Identification with František Bartoň (P0120) is probable, not stated: mother, her father, his occupation, the village and the missing father agree with S0126 and S0127, but he would have been 40 at the marriage of 17 Feb 1873, where the age is 39. The other candidate, Franz born 13 Jul 1843 at no. 141, would have been 29."
     }
   ]
 }

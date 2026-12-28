@@ -326,5 +326,235 @@
       "Zlín deaths 1896–1934 (book 4202, scan 307): Anna Turečková d. 9 Mar 1934 is NOT P0238 — b. 12 Feb 1866 Lužná (Vsetín), unmarried, daughter of Pavel Tureček + Marianna Válková (S0116); mother of the František b. 1902/d. 1947 (S0107). The Lužná Tureček line is a separate family.",
       "Zlín deaths 1896–1934 (book 4202): all Tureček entries checked by the user — no death of František Tureček, husband of Rozálie (P0226); he died 1868–1895 (book 4201 or earlier)."
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "branch": "Vajda/Waida — Georg Wajda (P0188), oldest known",
+    "summary": "Re-read saved scans only; no new archive scans opened. S0082 (1756), enlarged: Georg's surname under the bleed-through begins 'Wa' and has a d-loop, consistent with Wayda/Wajda; not fully legible, so the groom index remains the main support. Paulus Wajda, lodger in Kostelec, had a son baptised 22 Apr 1764 with the same godparents (Wenceslaus and Barbara Lochmann) as Thomas's son Franz on 3 Jan 1764: Paul is possibly Thomas's brother and so possibly another son of Georg (hypothesis, no parentage record seen).",
+    "negative_searches": [
+      "Web searches for a Vajda/Wajda pedigree or a published list of Kostelec farmers: nothing found (not exhaustive)",
+      "Six Kostelec municipal PDFs, keyword search: no Vajda, no early farm holders"
+    ],
+    "open_questions": [
+      "Lánové rejstříky 1669–1679 (MZA D 1): find Kostelec in http://www.mza.cz/a8web/a8apps1/d1/D1-Inventar.pdf and look for a Wajda farm",
+      "Kostelec marriage of Paul Wajda in the groom index (book 7871, p. 65 or 66): does it name his father?",
+      "Kostelec deaths index W (book 7883, scan 184), 1755–1790: a widow of Georg?",
+      "Holešov births (book 7534, id 8685) from scan 367, January 1730: baptism of Thomas, son of Georg"
+    ],
+    "method_notes": "MZA returned HTTP 403 to the first catalogue query of the rodokmen 0.13.1 tool fary.py on 2026-12-27 about 22:05; stopped, no MZA page was opened in a browser."
+  },
+  {
+    "date": "2026-12-27",
+    "branch": "Bartoň (Veřovice, Mořkov) — mother's line",
+    "summary": "Vincenc Bartoň's birth entry found (S0124) in Veřovice births 1894–1908, opened by the user. It confirms Jan (b. 3 Jan 1874), Maria from Rabensburg (S0061), their marriage on 26 Nov 1898 and Vincenc's marriage on 30 Apr 1931, and adds Mořkov ancestors (P0252–P0254).",
+    "corrections": [
+      "Josef Bartoň (P0122) is Maria's maternal grandfather, of Mořkov, not her father from Rabensburg",
+      "Rozina's maiden name Šerá is not supported by S0124",
+      "'Seitendorf' = probably Životice u Nového Jičína, not Ženklava (Senftleben)"
+    ],
+    "open_questions": [
+      "Are P0252 and P0254 the same Marianna Geryk? Mořkov baptisms of Maria Anna and Rozina, c. 1835–1855",
+      "Marriage of Jan and Maria, 26 Nov 1898 (Veřovice?): dispensation for kinship?",
+      "Parents of the other children at Veřovice no. 241"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "branch": "Vajda/Waida — Georg Wajda (P0188), deaths index",
+    "summary": "Kostelec deaths index W (book 7883, scan 184, opened by the user; crop media/vajda/mza_7883_184_index_W_deaths_1755.png), Kostelec section from 1755: Wayda Rosina fol. 3, Wenzl fol. 6, Elisabeth fol. 17, Petr fol. 99, Apollonia fol. 111, Veronika fol. 118. Only part of the columns was read in close-up.",
+    "open_questions": [
+      "Rosina (fol. 3, about scan 3) and Elisabeth (fol. 17, about scan 10): was either Georg's widow?",
+      "Wenzl (fol. 6, about scan 5)",
+      "Read the rest of the W columns on scan 184"
+    ],
+    "method_notes": "One wide zoom in a large window requested 61 tiles; 22 returned HTTP 503. Stopped at 22:36. Next time zoom in on much smaller areas."
+  },
+  {
+    "date": "2026-12-27",
+    "branch": "Bartoň (Veřovice, Mořkov) — marriage of Jan and Maria",
+    "summary": "Marriage 26 Nov 1898 read (S0125), Veřovice p. 59. It repeats the grandparents from S0124 and lists a pedigree of the couple (Veřovice and Životice parish offices) and two dispensations (archbishop's ordinariate no. 5421, governor's office in Brno no. 18013). Kinship is very likely, and with it that P0252 and P0254 are one woman; the impediment and degree are not named.",
+    "open_questions": [
+      "Baptisms of Marie Anna and Rozina, Mořkov, in the Životice u Nového Jičína registers, c. 1835–1855: same mother? Rozina's father?",
+      "Does the 1898 pedigree survive in the Veřovice parish papers ('snubní listiny', no. 5/2(?) 1898)?"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "branch": "Bartoň (Veřovice, Mořkov) — marriage of František and Rozina",
+    "summary": "Veřovice marriages 1858–1888 (ZA Opava, sign. NJ XIV 4, inv. no. 2144, https://digi.archives.cz/da/permalink?xid=be875f84-f13c-102f-8255-0050568c0263), opened by the user. Index B on scan 86 has no František Bartoň paired with a Rozina up to 1874.",
+    "negative_searches": [
+      "František Bartoň × Mariana Bartoň, 5 Nov 1873, p. 78, scan 40: a different couple (groom 21, son of František and Anna née Popp; bride 23, daughter of Josef Bartoň of Veřovice and Rozina née Charanza)"
+    ],
+    "open_questions": [
+      "Baptism of Jan Bartoň, 3 Jan 1874, Veřovice births: house number and František's parents",
+      "Unchecked grooms František Bartoň in the same index: 8 Jul 1862 no. 183 p. 13; 4 Feb 1863 no. 142 p. 18; 9 Jun 1863 widower no. 219 p. 19 (brides not named in the index)",
+      "Otherwise the marriage may be in Životice u Nového Jičína, the parish for Mořkov"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "branch": "Bartoň (Veřovice, Mořkov) — baptism of Jan",
+    "summary": "Jan Bartoň's birth entry read (S0126): 3 Jan 1874, Veřovice no. 241. New: František's mother Marianna Bartoň (P0255), lodger in Mořkov, daughter of Josef Bartoň, cottager of Mořkov. No father is named for František or for Rozina.",
+    "corrections": [
+      "The kinship of Jan and Maria (S0125) need not run through Marianna Geryková alone: František's mother was also a daughter of a Josef Bartoň of Mořkov"
+    ],
+    "open_questions": [
+      "Is the Josef Bartoň who was František's grandfather the same man as P0122, father of Maria Anna?",
+      "Baptisms of František and Rozina and their marriage before Jan 1874: Mořkov, in the Životice u Nového Jičína registers",
+      "Older siblings of Jan at Veřovice no. 241/242 in the births index 1826–1876, scan 311"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň (Mořkov) — marriage of František and Rozina, continued",
+    "summary": "Mořkov has its own marriage book 1845–1877 without an index (ZA Opava, sign. NJ VIII 5, inv. no. 2067, https://digi.archives.cz/da/permalink?xid=be8737d4-f13c-102f-8255-0050568c0263). The user is paging it; the first František Bartoň reported is on scan 41 and is a different couple.",
+    "negative_searches": [
+      "Mořkov, July 1864 (day read as 6 (?)), no. 164, scan 41: Franz Barton, 27, cottager, son of Johann and Mariana née Jeřabek, × Rosina, 19, daughter of Johann Barton, farmer, and Anna, daughter of Josef Gerig, no. 83 — parents differ from S0126",
+      "Životice marriages 1784–1878 (sign. NJ XVI 5, inv. no. 2158), 1 Oct 1867, scan 60: Franz Barton, 27, son of Josef, lodger in Mořkov, and Susanna, × Theresia, widow — a different couple. The user paged on to 1878 and saw no other Bartoň",
+      "Veřovice births index B, scan 311: no Bartoň child at no. 241/242 from April 1860 to October 1867; late 1867–1873 not read"
+    ],
+    "open_questions": [
+      "Mořkov marriages from scan 42 to January 1874: František Bartoň, son of Marianna Bartoň, × Rozina, daughter of Marianna née Geryk",
+      "Was Anna, daughter of Josef Gerig (1864 entry), a sister of Marianna Geryková? Not proven"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň (Mořkov) — marriages 1866–1872 checked",
+    "summary": "The user paged the Mořkov marriages (ZA Opava, sign. NJ VIII 5, inv. no. 2067) from scan 41 to scan 58 (November 1872) without finding František Bartoň × Rozina. The entries the user stopped at were read and are other couples.",
+    "negative_searches": [
+      "22 May 1866, no. 55, scan 44: Johann Barton, 25, son of Josef, farmer, and Marianna née Hodiak (?), × Anna, widow of Franz Mička, née Gold",
+      "18 Sep 1866, no. 83, scan 45: Franz Barton, 26, son of Johann, farmer, and Anna née Gerik, × Anna Mička, 22",
+      "12 Jan 1868, no. 83/61, scan 49: Jan Bartoň, 32¾, son of Jan, cottager no. 113, and Anna, daughter of Josef Gerik, × Rosina, 29¾, daughter of Anna, unmarried daughter of Šimon Gerik no. 61",
+      "10 Sep 1872, scan 58: František Bartoň, 23, journeyman blacksmith, son of Josef, blacksmith, and Mariana (maiden name corrected, unclear), × Magdalena Horák, 23",
+      "5 Nov 1872, no. 90/62, scan 58: František Bartoň, 25, tailor, son of Jan and the late Anna née Bartoň, widowed Jeřábek, × Mariana Mička, 24"
+    ],
+    "open_questions": [
+      "Mořkov marriages: 1873 to January 1874, and the years before July 1864 (scans 1–40) if not yet paged"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň (Mořkov) — marriage of František and Rozina found",
+    "summary": "František Bartoň, 39, widower, × Rozina Bartoň recte Geryk, 20, on 17 Feb 1873 in Mořkov (S0127), found by the user by paging. Rozina's mother is named as the widow of Josef Bartoň, cottager of Mořkov, and daughter of Josef Geryk and Rosina née Mička.",
+    "open_questions": [
+      "Merge P0254 (Rozina's mother) into P0252 (wife of Josef Bartoň)? S0127 gives the same husband, father and village",
+      "Baptism of Rozina, Mořkov, about 1852–1853: who is named as father, and was Josef Bartoň already dead?",
+      "Baptism of František, Mořkov, about 1833–1834",
+      "František's first marriage, before 1873",
+      "Is Josef Bartoň, father of František's mother, the same man as P0122?"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Vajda, Novosad, Slováček — deaths and burials from the family",
+    "summary": "User confirmed five details from the old MyHeritage tree (S0128): Josef Vajda (P0009), Ludmila Slováček (P0149) and Berta Vajdová (P0022) have died; Stanislav Vajda (P0062) died about 1964; Stanislav and Berta are buried in Vizovice, Marie Novosadová (P0021) in Zlín.",
+    "open_questions": [
+      "Exact dates from the graves in Vizovice and Zlín",
+      "Death dates of Josef Vajda and Ludmila Slováček"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň/Geryk (Mořkov) — baptism of Rozina found",
+    "summary": "Rozina born 7 Aug 1852, Mořkov no. 140, illegitimate, father not named (S0129), found by the user by paging. Mother: Marianna, widow of Josef Bartoň, daughter of the late Josef Geryk and the late Rosina née Mička. So a Josef Bartoň, cottager and husband of Marianna née Geryk, died before 7 Aug 1852.",
+    "negative_searches": [
+      "Mořkov births, sign. NJ VIII 2, inv. no. 2064: Rosinas read and excluded: Dec 1851 no. 107 (father Franz Miczka); 27 Jan 1852 no. 103 (Franz Czernoch); 11 Feb 1852 no. 170 (Josef Janczalek (?)); 11 Mar 1852 no. 115 (Johann Cyp (?)); 13 Jun 1852 no. 44 (Josef Barton, cottager, and Anna née Mička)"
+    ],
+    "method_notes": [
+      "Two or more cottagers named Josef Bartoň lived in Mořkov at the time (wives Marianna née Geryk and Anna née Mička); name and occupation alone do not identify one"
+    ],
+    "open_questions": [
+      "Baptism of Maria Anna (P0123), Mořkov, before about 1853: daughter of Josef Bartoň and Marianna née Geryk; same book from 1847, earlier years in the previous book",
+      "Death of Josef Bartoň, Mořkov no. 140 (?), before 7 Aug 1852",
+      "Marriage of Josef Bartoň and Marianna Geryk, Mořkov",
+      "Baptism of František (P0120), Mořkov, about 1833–1834"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň/Geryk (Mořkov) — baptism of Maria Anna, search in progress",
+    "summary": "The user paged the Mořkov births (ZA Opava, sign. NJ VIII 2, inv. no. 2064, 1847–1863) backwards from scan 37 (July 1852) to scan 27 (August 1851), looking for a daughter of Josef Bartoň and Marianna née Geryk. Not found so far. The entries the user stopped at were read; other entries were checked by the user only.",
+    "negative_searches": [
+      "29 Jul 1852 no. 55, scan 37: Anna, † 8 Apr 1910, father Josef Barton, Gärtler, mother Marianna, daughter of Georg Hodiak",
+      "17 May 1852, scan 36: Marianna no. 24, mother Marianna Černoch, no father; Marianna no. 159, father Johann Barton, mother Marianna, daughter of Franz Görik",
+      "31 Jan and Feb 1852, scan 34: Mariana no. 132 and Marianna no. 80, other fathers",
+      "26 Jan 1852 no. 130, scan 33: Marianna, father Franz Barton, son of Johann, acknowledged 29 Dec 1878, mother Rosina Machacz",
+      "25 Dec 1851 no. 78, scan 32; 29 Nov 1851 no. 70 and 1 Nov 1851 no. 116, scan 30; 15 Oct 1851 no. 17 and 12 Oct 1851 no. 128, scan 29; 9 Aug 1851 no. 151, scan 27: Annas and Marianas with other parents"
+    ],
+    "method_notes": [
+      "Josef Bartoňs in Mořkov told apart so far: no. 55, farmer/Gärtler, wife Marianna née Hodiak; no. 44, cottager, wife Anna née Mička; ours, cottager, dead by 7 Aug 1852, wife Marianna née Geryk, whose daughter Rozina was born at no. 140"
+    ],
+    "open_questions": [
+      "Continue from scan 26 back to scan 1 (1851–1847), then the previous Mořkov births book",
+      "Older Josef Bartoň, cottager, father of Marianna, wife of August Berg (?) (entry 12 Oct 1851 no. 128): the same man as the father of František's mother (P0255)?"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň/Geryk (Mořkov) — baptism of Maria Anna, search continued",
+    "summary": "The user paged the Mořkov births (ZA Opava, sign. NJ VIII 2, inv. no. 2064) further back, from scan 27 (June 1851) to scan 14 (June 1849). No daughter of Josef Bartoň and Marianna née Geryk found so far. The entries the user stopped at were read; other entries were checked by the user only.",
+    "negative_searches": [
+      "7 Jun 1851 no. 23, scan 27; 3 Apr 1851 no. 19, scan 26; Mar 1851 no. 67 and 168, scan 25; 27 Feb 1851 no. 24, scan 25; 17 Jan 1851 no. 11, scan 24; 20 Sep 1850, twins, scan 22; 28 Apr 1850 no. 60 and 2 May 1850 no. 85, scan 20; 23 Feb 1850 no. 38 and 7 Feb 1850 no. 114, scan 19; 17 Nov 1849 no. 45, scan 18; 27 Oct 1849 no. 73, scan 17; 12 Jun 1849 no. 116, scan 14: other parents",
+      "16 Dec 1849 no. 11 (?), scan 18: Anna, father Franz Barton, cottager, mother Marianna, daughter of August Berg (?) and Marianna, daughter of Josef Barton, farmer",
+      "26 Jul 1849 no. 90, scan 15: Marianna Magdalena, † 20 Feb 1902, father Johann Barton, cottager, mother Anna, daughter of Johann Gerabek, innkeeper"
+    ],
+    "corrections": [
+      "The older Josef Bartoň, father of Marianna, wife of August Berg (?), is called a cottager on 12 Oct 1851 but a farmer on 16 Dec 1849, so he is a weaker candidate for the father of František's mother (P0255)"
+    ],
+    "open_questions": [
+      "Continue from the rest of scan 14 back to scan 1 (June 1849–1847), then the previous Mořkov births book"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň/Geryk (Mořkov) — Maria Anna not in the births 1847 to July 1852",
+    "summary": "The user finished paging the Mořkov births (ZA Opava, sign. NJ VIII 2, inv. no. 2064) back to scan 1 (January 1847). No daughter of Josef Bartoň and Marianna née Geryk was found between January 1847 and July 1852, so Maria Anna (P0123) was probably born before 1847. The entries the user stopped at were read; other entries were checked by the user only.",
+    "negative_searches": [
+      "13 Mar 1849 no. 62, scan 12; 26 Oct 1848 no. 18/147, scan 10; 27 Sep 1848 no. 36, scan 9; 16 Jun 1848 no. 160, scan 8; 27 Jan 1848 no. 65, scan 6; 7 Oct 1847 no. 64, scan 5; 4 Sep 1847 no. 43, scan 4; 19 Jul 1847 no. 107 and 20 May 1847 no. 153, scan 3; 31 Mar 1847 no. 12 and 11 Apr 1847 no. 103, scan 2; 25 Jan 1847 no. 15, scan 1: other parents",
+      "7 Jan 1849 (Franz), scan 10, and 2 Jan 1847 (Anna), scan 1, both no. 11: children of Franz Barton, cottager, and Marianna, daughter of August Berg and Marianna, daughter of Josef Barton, farmer"
+    ],
+    "open_questions": [
+      "Baptism of Maria Anna in the previous Mořkov births book, from its last pages backwards",
+      "Baptism of František (P0120), son of Marianna Bartoň, in the same earlier book, about 1833–1834"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň (Mořkov) — candidate for František's baptism, 1843",
+    "summary": "Candidate for the baptism of František Bartoň (P0120), not yet accepted: Franz, born and baptised 13 July 1843, Mořkov no. 141, no father entered; mother Marianna, daughter of the late Joseph Barton, cottager, and Marianna Gold; godparents Johann Görik, cottager, and Anna Gold. ZA Opava, NJ VIII 1, inv. no. 2063, scan 156, right page, https://digi.archives.cz/da/permalink?xid=be873608-f13c-102f-8255-0050568c0263. Crop: media/barton/opava_2063_scan156_franz_barton_1843_candidate.png. Name, missing father, mother and her father agree with S0126 and S0127, but the marriage of 17 Feb 1873 clearly gives his age as 39 (born about 1833-1834); this child would have been 29. The same house had another illegitimate Franz, born 13 and baptised 14 Feb 1843 (scan 154, left page), a cross beside the entry: mother Anna, daughter of the late Joseph Barton, cottager, and the late Marianna Gold, so apparently Marianna's sister. He does not fit, because František's mother was Marianna. Marianna of no. 141 had earlier had illegitimate twins, Franz and Johann, born 30 January 1842 (scan 147, right page; crop media/barton/opava_2063_scan147_franz_johann_barton_twins.png), baptised in emergency by the midwife, with crosses at both entries, so they probably died at birth. Her mother is given there as Marianna, daughter of Johann Gold, cottager. Reusing the name Franz in 1843 suggests that she had no living son Franz then; a František born about 1833-1834 would therefore need a different mother of the same name.",
+    "open_questions": [
+      "Is there another illegitimate Franz, son of a Marianna Barton, in Mořkov about 1833-1834? If not, the age 39 in S0127 may be a mistake for 29.",
+      "Did the Franz born in 1843 die young or marry someone else?"
+    ],
+    "negative_searches": [
+      "Mořkov births, inv. no. 2063, user paging backwards from scan 174 (Nov 1846) to scan 156 (June 1843): baptism of Maria Anna Bartoň (P0123) not found so far. Scans 175 and 176 not confirmed as checked."
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň/Geryk (Mořkov) — Maria Anna's baptism found",
+    "summary": "Maria Anna Bartoň (P0123) was born on 27 Apr 1843 at Mořkov no. 140, baptised as Mariana (S0130, inv. no. 2063, scan 155). Father Josef Bartoň, cottager, son of the late Johann Bartoň (new, P0256); mother Marianna, daughter of the late Josef Geryk, cottager, and Rosina née Mička (?). The same house and the same parents of the mother appear at Rozina's birth in 1852 (S0129), so P0252 and P0254 were judged to be the same woman and merged into P0252 with the user's agreement.",
+    "open_questions": [
+      "Marriage of Josef Bartoň and Marianna Geryk, before April 1843.",
+      "Death of Josef Bartoň, between 1843 and August 1852.",
+      "Death of Johann Bartoň and of Josef Geryk, before 27 Apr 1843."
+    ],
+    "corrections": [
+      "P0254 (Rozina's mother) merged into P0252; Rosina née Mička added as her mother (P0257).",
+      "Rozina (P0121): birth surname 'Bartoňová (?)' changed to 'Geryková' (S0127 'rect. Görik', S0129)."
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "branch": "Bartoň (Mořkov) — second, stronger candidate for František's baptism, 1832",
+    "summary": "Franz Barton, born 30 July, baptised 31 July 1832, Mořkov no. 57, illegitimate, no father entered; mother Marianna, daughter of Joseph Barton, cottager (not marked as dead); godparents Joseph Mitschka, cottager, and Marianna, of Andreas Konečný (?), lodger; no cross. ZA Opava, NJ VIII 1, inv. no. 2063, scan 113, right page. Crops: media/barton/opava_2063_scan113_franz_barton_1832.png and opava_2063_scan113_top_1832.png (year). He would have been 40 in February 1873, against 39 in S0127, a much better fit than the Franz of July 1843 (29). Entered as František's birth with confidence probable (S0131).",
+    "open_questions": [
+      "Who was Joseph Barton, cottager, of no. 57 (?), father of Marianna? His household and marriage, before 1832.",
+      "František's first marriage, before 1873: the entry may give his age or birth date and settle the identification."
+    ],
+    "negative_searches": [
+      "Mořkov births, inv. no. 2063, scans 113 to 119 (July 1832 to about March 1835, last year not read): no other illegitimate Franz Barton reported. Checked by the user while paging; only the entries the user stopped at were read here."
+    ]
   }
 ]
