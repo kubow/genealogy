@@ -14,11 +14,14 @@ import html
 import json
 import re
 import shutil
+import sys
 import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 DATA_DIR = ROOT / "data"
 DATA_PATH = DATA_DIR / "genealogy.json"
 OUTPUTS_DIR = ROOT / "outputs"
@@ -368,16 +371,6 @@ table{{border-collapse:collapse;width:100%}}th,td{{border-bottom:1px solid #d8c9
 """
 
 
-def _gedcom_date(date_str: str) -> str:
-    if re.match(r"^\d{4}-\d{2}-\d{2}$", date_str):
-        y, m, d = date_str.split("-")
-        months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
-        return f"{int(d)} {months[int(m)-1]} {y}"
-    if re.match(r"^\d{4}$", date_str):
-        return date_str
-    return ""
-
-
 def _split_name(name: str) -> Tuple[str, str]:
     name = name.strip()
     if not name:
@@ -406,35 +399,6 @@ def _parse_gedcom_line(line: str) -> Tuple[int, str, str, str]:
         value = tag_parts[1] if len(tag_parts) > 1 else ""
         return level, second, tag, value
     return level, "", second, third
-
-
-def _normalize_gedcom_date(value: str) -> str:
-    value = value.strip().upper()
-    if re.match(r"^\d{4}$", value):
-        return value
-    m = re.match(r"^(\d{1,2})\s+([A-Z]{3})\s+(\d{4})$", value)
-    if not m:
-        return ""
-    day = int(m.group(1))
-    mon = m.group(2)
-    year = m.group(3)
-    months = {
-        "JAN": "01",
-        "FEB": "02",
-        "MAR": "03",
-        "APR": "04",
-        "MAY": "05",
-        "JUN": "06",
-        "JUL": "07",
-        "AUG": "08",
-        "SEP": "09",
-        "OCT": "10",
-        "NOV": "11",
-        "DEC": "12",
-    }
-    if mon not in months:
-        return ""
-    return f"{year}-{months[mon]}-{day:02d}"
 
 
 def _clean_gedcom_name(value: str) -> str:
@@ -492,7 +456,7 @@ def _given_tokens(value: str) -> List[str]:
 
 
 def _year_from_date(value: str) -> str:
-    match = re.match(r"^(\d{4})", value.strip())
+    match = re.match(r"^(?:c\. |cca )?(\d{4})", value.strip())
     return match.group(1) if match else ""
 
 
@@ -708,7 +672,9 @@ def write_duplicate_report(min_score: int = 45) -> Dict[str, Any]:
 
 
 def parse_gedcom(path: Path) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
-    text = path.read_text(encoding="utf-8", errors="replace")
+    from scripts.gedcom_dates import from_gedcom  # imports this module
+
+    text = path.read_text(encoding="utf-8-sig", errors="replace")
     people_by_xref: Dict[str, Dict[str, str]] = {}
     families: List[Dict[str, str]] = []
 
@@ -735,6 +701,8 @@ def parse_gedcom(path: Path) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]
                         "birth_place": "",
                         "death_date": "",
                         "death_place": "",
+                        "married_surname": "",
+                        "deceased": False,
                         "famc": [],
                         "fams": [],
                     },
@@ -761,7 +729,8 @@ def parse_gedcom(path: Path) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]
             person = people_by_xref[current_xref]
             if level == 1:
                 current_subtag = ""
-                if tag == "NAME":
+                if tag == "NAME" and not person["name"]:  # further names are alternatives
+                    current_subtag = "NAME"
                     person["name"] = _clean_gedcom_name(value)
                     _, surname = _gedcom_name_parts(value)
                     person["birth_surname"] = surname
@@ -769,6 +738,7 @@ def parse_gedcom(path: Path) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]
                     person["sex"] = value.strip().upper()[:1]
                 elif tag in {"BIRT", "DEAT"}:
                     current_subtag = tag
+                    person["deceased"] = person["deceased"] or tag == "DEAT"
                 elif tag == "FAMC":
                     famc = value.strip()
                     if famc and famc not in person["famc"]:
@@ -778,8 +748,10 @@ def parse_gedcom(path: Path) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]
                     if fams and fams not in person["fams"]:
                         person["fams"].append(fams)
             elif level == 2 and current_subtag:
-                if tag == "DATE":
-                    norm = _normalize_gedcom_date(value)
+                if tag == "_MARNM" and current_subtag == "NAME":
+                    person["married_surname"] = value.strip()
+                elif tag == "DATE":
+                    norm = from_gedcom(value)
                     if current_subtag == "BIRT":
                         person["birth_date"] = norm
                     elif current_subtag == "DEAT":
@@ -806,7 +778,7 @@ def parse_gedcom(path: Path) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]
                     current_subtag = "MARR"
             elif level == 2 and current_subtag == "MARR":
                 if tag == "DATE":
-                    fam["marr_date"] = _normalize_gedcom_date(value)
+                    fam["marr_date"] = from_gedcom(value)
                 elif tag == "PLAC":
                     fam["marr_place"] = value.strip()
 
@@ -918,6 +890,10 @@ def write_sync_report(path: Path) -> Dict[str, Any]:
 
 def import_gedcom(path: Path, mode: str) -> Tuple[int, int, int]:
     imported_people, imported_events = parse_gedcom(path)
+    if DATA_PATH.exists():
+        backup = DATA_DIR / "backups" / f"{DATA_PATH.stem}.import_backup_{dt.datetime.now():%Y-%m-%d_%H-%M-%S}.json"
+        backup.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(DATA_PATH, backup)
     db = empty_db() if mode == "replace" else load_db()
     existing_people = list(db["people"])
     sync_report = build_sync_report(path) if mode == "merge" else None
@@ -938,6 +914,14 @@ def import_gedcom(path: Path, mode: str) -> Tuple[int, int, int]:
         }
     )
 
+    def note_death(row: Dict[str, Any], person: Dict[str, Any]) -> None:
+        """Keep 'DEAT Y' (dead, date unknown), otherwise the person would look alive."""
+        if person.get("deceased") and not row.get("death_date"):
+            facts = row.setdefault("facts", [])
+            if not any(fact.get("type") == "death" for fact in facts):
+                facts.append({"type": "death", "value": "marked as deceased in the imported tree", "date": "", "place": "",
+                              "source_id": source_id, "evidence": f"GEDCOM import ({path.name})"})
+
     xref_to_pid: Dict[str, str] = {}
     report_by_xref = {item["xref"]: item for item in (sync_report or {}).get("matches", [])}
 
@@ -948,16 +932,10 @@ def import_gedcom(path: Path, mode: str) -> Tuple[int, int, int]:
             existing = next((row for row in db["people"] if row.get("id") == best_match["id"]), None)
             if existing is None:
                 continue
-            if not existing.get("sex") and person.get("sex"):
-                existing["sex"] = person.get("sex", "")
-            if not existing.get("birth_place") and person.get("birth_place"):
-                existing["birth_place"] = person.get("birth_place", "")
-            if not existing.get("birth_surname") and person.get("birth_surname"):
-                existing["birth_surname"] = person.get("birth_surname", "")
-            if not existing.get("death_date") and person.get("death_date"):
-                existing["death_date"] = person.get("death_date", "")
-            if not existing.get("death_place") and person.get("death_place"):
-                existing["death_place"] = person.get("death_place", "")
+            for key in ("sex", "birth_date", "birth_place", "birth_surname", "married_surname", "death_date", "death_place"):
+                if not existing.get(key) and person.get(key):
+                    existing[key] = person[key]
+            note_death(existing, person)
             xref_to_pid[person["xref"]] = existing["id"]
             continue
 
@@ -970,7 +948,7 @@ def import_gedcom(path: Path, mode: str) -> Tuple[int, int, int]:
             "birth_place": person.get("birth_place", ""),
             "death_place": person.get("death_place", ""),
             "birth_surname": person.get("birth_surname", ""),
-            "married_surname": "",
+            "married_surname": person.get("married_surname", ""),
             "father": "",
             "mother": "",
             "sex": person.get("sex", ""),
@@ -978,6 +956,7 @@ def import_gedcom(path: Path, mode: str) -> Tuple[int, int, int]:
             "provenance": "myheritage",
             "notes": f"Imported from GEDCOM ({path.name}).",
         }
+        note_death(row, person)
         db["people"].append(row)
         existing_people.append(row)
         xref_to_pid[person["xref"]] = pid
@@ -1035,133 +1014,6 @@ def import_gedcom(path: Path, mode: str) -> Tuple[int, int, int]:
 
     save_db(db)
     return len(imported_people), len(imported_events), len(db["people"])
-
-
-def build_gedcom(people: List[Dict[str, str]], events: List[Dict[str, str]]) -> str:
-    lines: List[str] = [
-        "0 HEAD",
-        "1 SOUR genealogy_builder",
-        "1 CHAR UTF-8",
-        "1 GEDC",
-        "2 VERS 5.5.1",
-        "2 FORM LINEAGE-LINKED",
-    ]
-
-    person_index: Dict[str, str] = {}
-    for idx, person in enumerate(people, start=1):
-        pid = person.get("id", f"P{idx:04d}")
-        person_index[pid] = f"@I{idx}@"
-
-    fam_records: List[Dict[str, Any]] = []
-    fam_by_pair: Dict[Tuple[str, str], Dict[str, Any]] = {}
-    spouse_to_fams: Dict[str, List[str]] = {}
-    child_to_famc: Dict[str, List[str]] = {}
-    fam_seq = 1
-    for event in events:
-        if event.get("event_type", "").lower() != "marriage":
-            continue
-        groom = event.get("groom_id", "")
-        bride = event.get("bride_id", "")
-        if not groom or not bride:
-            continue
-        if groom not in person_index or bride not in person_index:
-            continue
-
-        fam_xref = f"@F{fam_seq}@"
-        fam_seq += 1
-        fam_record = {
-            "xref": fam_xref,
-            "husb": person_index[groom],
-            "wife": person_index[bride],
-            "date": _gedcom_date(event.get("date", "")),
-            "place": event.get("place", ""),
-            "chil": [],
-        }
-        fam_records.append(fam_record)
-        fam_by_pair[(groom, bride)] = fam_record
-        spouse_to_fams.setdefault(groom, []).append(fam_xref)
-        spouse_to_fams.setdefault(bride, []).append(fam_xref)
-
-    # Build parent-child families from father/mother links.
-    for child in people:
-        child_pid = child.get("id", "")
-        father = child.get("father", "")
-        mother = child.get("mother", "")
-        if not child_pid or not father or not mother:
-            continue
-        if father not in person_index or mother not in person_index or child_pid not in person_index:
-            continue
-
-        fam_record = fam_by_pair.get((father, mother))
-        if fam_record is None:
-            fam_xref = f"@F{fam_seq}@"
-            fam_seq += 1
-            fam_record = {
-                "xref": fam_xref,
-                "husb": person_index[father],
-                "wife": person_index[mother],
-                "date": "",
-                "place": "",
-                "chil": [],
-            }
-            fam_records.append(fam_record)
-            fam_by_pair[(father, mother)] = fam_record
-            spouse_to_fams.setdefault(father, []).append(fam_xref)
-            spouse_to_fams.setdefault(mother, []).append(fam_xref)
-
-        child_xref = person_index[child_pid]
-        if child_xref not in fam_record["chil"]:
-            fam_record["chil"].append(child_xref)
-        child_to_famc.setdefault(child_pid, []).append(fam_record["xref"])
-
-    for idx, person in enumerate(people, start=1):
-        pid = person.get("id", f"P{idx:04d}")
-        xref = person_index[pid]
-        given, surname = _split_name(person.get("name", ""))
-        # The canonical data commonly stores a given name in ``name`` and
-        # keeps surnames in dedicated fields.  GEDCOM requires the surname in
-        # the NAME value, otherwise importers (including Gramps) report it as
-        # missing.
-        if not surname:
-            surname = person.get("married_surname", "") or person.get("birth_surname", "")
-        lines.append(f"0 {xref} INDI")
-        if given or surname:
-            lines.append(f"1 NAME {given} /{surname}/")
-        if person.get("sex"):
-            lines.append(f"1 SEX {person['sex']}")
-        bdate = _gedcom_date(person.get("birth_date", ""))
-        if bdate:
-            lines.append("1 BIRT")
-            lines.append(f"2 DATE {bdate}")
-            place = person.get("birth_place", "")
-            if place:
-                lines.append(f"2 PLAC {place}")
-        ddate = _gedcom_date(person.get("death_date", ""))
-        if ddate:
-            lines.append("1 DEAT")
-            lines.append(f"2 DATE {ddate}")
-            dplace = person.get("death_place", "")
-            if dplace:
-                lines.append(f"2 PLAC {dplace}")
-        for fam_xref in spouse_to_fams.get(pid, []):
-            lines.append(f"1 FAMS {fam_xref}")
-        for fam_xref in child_to_famc.get(pid, []):
-            lines.append(f"1 FAMC {fam_xref}")
-
-    for fam in fam_records:
-        lines.append(f"0 {fam['xref']} FAM")
-        lines.append(f"1 HUSB {fam['husb']}")
-        lines.append(f"1 WIFE {fam['wife']}")
-        for child_xref in fam.get("chil", []):
-            lines.append(f"1 CHIL {child_xref}")
-        lines.append("1 MARR")
-        if fam["date"]:
-            lines.append(f"2 DATE {fam['date']}")
-        if fam["place"]:
-            lines.append(f"2 PLAC {fam['place']}")
-
-    lines.append("0 TRLR")
-    return "\n".join(lines) + "\n"
 
 
 # Databases published to the static site. Only the canonical file is public;
@@ -1239,7 +1091,9 @@ def build_exports() -> Tuple[int, int, int]:
     write_csv(EXPORTS_DIR / "sources.csv", sources)
     write_text(EXPORTS_DIR / "dashboard.md", build_dashboard(people, events, sources))
     write_text(EXPORTS_DIR / "overview.html", build_html(people, events, sources))
-    write_text(EXPORTS_DIR / "vajda.ged", build_gedcom(people, events))
+    from scripts.gedcom_export import write_gedcom  # imports this module
+
+    write_gedcom(db, EXPORTS_DIR / "vajda.ged")
     build_static_site(db)
     return len(people), len(events), len(sources)
 

@@ -7,6 +7,7 @@ import argparse
 from collections import defaultdict
 import datetime as dt
 import json
+import re
 from pathlib import Path
 import sys
 from typing import Any
@@ -15,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.genealogy_builder import DATA_PATH
+from scripts.genealogy_builder import DATA_DIR, DATA_PATH
 
 PERSON_FIELDS = {
     "id": "",
@@ -65,10 +66,74 @@ SOURCE_FIELDS = {
     "notes": "",
 }
 
+FACT_FIELDS = {"type", "value", "date", "place", "source_id", "evidence"}
+
+VALID_EVENT_TYPES = {"Birth", "Baptism", "Birth/Baptism", "Marriage", "Death", "Burial", "ResearchTask"}
 VALID_CONFIDENCE = {"", "open", "possible", "probable", "confirmed"}
 VALID_REVIEW_STATUS = {"", "imported", "reviewed", "trusted"}
 VALID_SEX = {"", "M", "F", "U"}
 MARRIAGE_EVENT_TYPES = {"marriage"}
+
+
+MONTHS = {name: number for number, name in enumerate(
+    ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], start=1)}
+APPROXIMATE_YEARS = 10  # how far "c. 1775" may be off before two dates count as contradicting
+
+
+def _exact_span(text: str) -> tuple[dt.date, dt.date] | None:
+    """First and last day covered by 1756, 1830s, 1790-10, 1756-07-12, Nov 1798 or 12 Jul 1756."""
+    if match := re.fullmatch(r"(\d{3})0s", text):
+        return dt.date(int(match[1] + "0"), 1, 1), dt.date(int(match[1] + "9"), 12, 31)
+    if match := re.fullmatch(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?", text):
+        year, month, day = (int(part) if part else None for part in match.groups())
+    elif (match := re.fullmatch(r"(?:(\d{1,2}) )?([A-Z][a-z]{2}) (\d{4})", text)) and match[2] in MONTHS:
+        day, month, year = int(match[1]) if match[1] else None, MONTHS[match[2]], int(match[3])
+    else:
+        return None
+    try:
+        first = dt.date(year, month or 1, 1 if day is None else day)
+        if day is not None:
+            return first, first
+        if month is None or month == 12:
+            return first, dt.date(year, 12, 31)
+        return first, dt.date(year, month + 1, 1) - dt.timedelta(days=1)
+    except ValueError:
+        return None
+
+
+def date_span(value: str) -> tuple[dt.date, dt.date] | None:
+    """Earliest and latest day a date can mean, or None when it cannot be read as a date.
+
+    Accepts the forms described in docs/data-model.md; an explanation in brackets is ignored.
+    """
+    text = re.sub(r"\s*\(.*\)\s*$", "", value.strip())
+    if text == "young":  # died young, year unknown
+        return dt.date.min, dt.date.max
+    if " / " in text:  # alternatives
+        spans = [date_span(part) for part in text.split(" / ")]
+        if any(span is None for span in spans):
+            return None
+        return min(span[0] for span in spans), max(span[1] for span in spans)
+    if match := re.fullmatch(r"(before|after) (.+)", text):
+        span = _exact_span(match[2])
+        if span is None:
+            return None
+        return (dt.date.min, span[1]) if match[1] == "before" else (span[0], dt.date.max)
+    approximate = re.match(r"(?:c\.|cca) ", text)
+    if approximate:
+        text = text[approximate.end():]
+    match = re.fullmatch(r"between (.+) and (.+)", text) or re.fullmatch(r"(\d{4}s?)\s*[-–]\s*(\d{4}s?)", text)
+    if match:
+        first, last = _exact_span(match[1]), _exact_span(match[2])
+        if first is None or last is None or first[0] > last[1]:
+            return None
+        span = first[0], last[1]
+    else:
+        span = _exact_span(text)
+    if span and approximate:
+        margin = dt.timedelta(days=366 * APPROXIMATE_YEARS)
+        span = span[0] - margin, span[1] + margin
+    return span
 
 
 def event_identity_key(event: dict[str, Any]) -> tuple[str, str, str, str, str, str]:
@@ -164,8 +229,17 @@ def normalize_db(db: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
     return out, changes
 
 
-def validate_db(db: dict[str, Any]) -> list[str]:
+def validate_db(db: dict[str, Any], data_dir: Path = DATA_DIR) -> list[str]:
+    """Return the problems found. ``data_dir`` is where relative ``local_image`` paths start."""
     issues: list[str] = []
+
+    def check_fields(record: dict[str, Any], known: Any, label: str) -> None:
+        for key in sorted(set(record) - set(known)):
+            issues.append(f"{label}: unknown field {key!r}")
+
+    def check_date(value: str, label: str) -> None:
+        if value and date_span(str(value)) is None:
+            issues.append(f"{label}: unreadable date {value!r}")
 
     def check_ids(items: list[dict[str, Any]], label: str) -> set[str]:
         seen: set[str] = set()
@@ -214,6 +288,28 @@ def validate_db(db: dict[str, Any]) -> list[str]:
         if person.get("father") and person.get("father") == person.get("mother"):
             issues.append(f"people:{person_id}: father and mother point to same person")
 
+        label = f"people:{person_id}"
+        check_fields(person, [*PERSON_FIELDS, "facts"], label)
+        for date_key in ("birth_date", "death_date"):
+            check_date(person.get(date_key, ""), f"{label}: {date_key}")
+        born, died = (date_span(person.get(key) or "") for key in ("birth_date", "death_date"))
+        if born and died and died[1] < born[0]:
+            issues.append(f"{label}: death {person['death_date']!r} is before birth {person['birth_date']!r}")
+        for number, fact in enumerate(person.get("facts") or [], start=1):
+            fact_label = f"{label}: fact {number} ({fact.get('type', '')})"
+            check_fields(fact, FACT_FIELDS, fact_label)
+            check_date(fact.get("date", ""), fact_label)
+            if fact.get("source_id") and fact["source_id"] not in source_ids:
+                issues.append(f"{fact_label}: unknown source_id {fact['source_id']}")
+
+    for source in db["sources"]:
+        label = f"sources:{source.get('id', '?')}"
+        check_fields(source, SOURCE_FIELDS, label)
+        check_date(source.get("date", ""), label)
+        image = source.get("local_image", "")
+        if image and not any((base / image).is_file() for base in (data_dir, ROOT)):
+            issues.append(f"{label}: missing file {image}")
+
     for parent_id, child_ids in children_by_parent.items():
         parent = people_by_id.get(parent_id, {})
         sex = parent.get("sex", "")
@@ -228,6 +324,10 @@ def validate_db(db: dict[str, Any]) -> list[str]:
 
     for event in db["events"]:
         event_id = event.get("id", "?")
+        check_fields(event, EVENT_FIELDS, f"events:{event_id}")
+        check_date(event.get("date", ""), f"events:{event_id}")
+        if event.get("event_type", "") not in VALID_EVENT_TYPES:
+            issues.append(f"events:{event_id}: unknown event_type {event.get('event_type', '')!r}")
         events_by_identity[event_identity_key(event)].append(event_id)
         if event.get("confidence", "") not in VALID_CONFIDENCE:
             issues.append(f"events:{event_id}: invalid confidence {event.get('confidence', '')!r}")
@@ -323,7 +423,7 @@ def main() -> None:
     path = Path(args.file)
     db = load_json(path)
     normalized, changes = normalize_db(db)
-    issues = validate_db(normalized)
+    issues = validate_db(normalized, path.resolve().parent)
 
     print(f"File: {path}")
     print(f"People: {len(normalized['people'])} | Events: {len(normalized['events'])} | Sources: {len(normalized['sources'])}")

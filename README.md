@@ -8,6 +8,7 @@ Project layout:
 - `outputs/` - generated export files: CSV, GEDCOM, reports
 - `docs/` - documentation (data model)
 - `_site/` - generated read-only static site (not committed; see below)
+- `.claude/skills/` - instructions for Claude Code: archive sessions, recording findings, data and checks, exports
 - `scripts/` - maintenance and build scripts:
   `genealogy_builder.py build` = regenerate `outputs/` and the static site in `_site/`
   `genealogy_builder.py site` = regenerate only the static site in `_site/`
@@ -18,6 +19,11 @@ Project layout:
   `genealogy_builder.py wizard` = manual editing helper
   `genealogy_guardrails.py check` = validate canonical JSON structure
   `genealogy_guardrails.py fix` = normalize canonical JSON and write it back safely
+  `gedcom_export.py` = GEDCOM 5.5.1 for MyHeritage or Gramps (`--file`, `--add`, `--max-people`, `--hide-living`)
+  `check_gedcom.py` = test the GEDCOM export and import
+  `life_cards.py` = Czech life-story cards as PDF (`--bw` for black-and-white printers)
+  `fan_chart.py` = fan chart of one person as HTML (`--print` adds A2 and A3 SVG/PDF)
+  `archive_browser.js` = visible browser for reading archive scans together with an agent
 
 Main files:
 
@@ -42,6 +48,7 @@ JSON guard rails:
 
 - `python3 scripts/genealogy_guardrails.py check`
 - `python3 scripts/genealogy_guardrails.py fix`
+- `python3 scripts/check_guardrails.py` = test that the guard rails still catch each kind of mistake
 - JSON is stored as readable UTF-8 (`š`, not `\u0161`). Scripts that edit a database should
   write it with `save_db()` from `scripts/genealogy_builder.py`, so diffs stay small.
 
