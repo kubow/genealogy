@@ -1287,7 +1287,7 @@
       "sex": "M",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Cottager (domkář) in Veřovice no. 241 by January 1874, father of Jan; a lodger in Mořkov when he married Rozina on 17 Feb 1873, aged 39 and a widower (S0127). First wife unknown. Son of Marianna Bartoň, an unmarried daughter of Josef Bartoň, cottager of Mořkov; father not named (S0126, S0127). Probably the Franz Barton born 30 Jul 1832 at Mořkov no. 57 (S0131); the 1873 marriage gives an age one year lower.",
+      "notes": "Cottager (domkář) in Veřovice no. 241 by January 1874, father of Jan; a lodger in Mořkov when he married Rozina on 17 Feb 1873, aged 39 and a widower (S0127). First married on 18 May 1858, aged 25, a day labourer at Mořkov no. 57, to Marianna, widow of Josef Görik, née Gerzabek (P0274, S0162). Son of Marianna Bartoň, an unmarried daughter of Josef Bartoň, cottager of Mořkov; father not named (S0126, S0127). Almost certainly the Franz Barton born 30 Jul 1832 at Mořkov no. 57 (S0131): house and age agree with the marriage of 1858; the 1873 marriage gives an age one year lower.",
       "birth_surname": "Bartoň",
       "facts": [
         {
@@ -1321,6 +1321,22 @@
           "place": "Mořkov",
           "source_id": "S0127",
           "evidence": "František Bartoň + Rozina Bartoňová recte Geryková marriage 17 Feb 1873, Mořkov (no. 3, scan 59)"
+        },
+        {
+          "type": "occupation",
+          "value": "Taglöhner (day labourer)",
+          "date": "1858-05-18",
+          "place": "Mořkov no. 57",
+          "source_id": "S0162",
+          "evidence": "Franz Barton × Marianna Görik née Gerzabek marriage 18 May 1858, Mořkov no. 57 (scan 30)"
+        },
+        {
+          "type": "marriage",
+          "value": "single, 25, married Marianna, widow of Josef Görik, née Gerzabek",
+          "date": "1858-05-18",
+          "place": "Mořkov no. 57",
+          "source_id": "S0162",
+          "evidence": "Franz Barton × Marianna Görik née Gerzabek marriage 18 May 1858, Mořkov no. 57 (scan 30)"
         }
       ],
       "review_status": "reviewed"
@@ -1358,16 +1374,16 @@
     {
       "id": "P0122",
       "name": "Josef",
-      "birth_date": "",
+      "birth_date": "c. 1816 (age 26 at marriage)",
       "death_date": "",
       "birth_place": "",
       "death_place": "",
       "father": "P0256",
-      "mother": "",
+      "mother": "P0278",
       "sex": "M",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Cottager (domkář) in Mořkov; father of Maria Anna and maternal grandfather of Maria (S0124). MyHeritage placed him in Rabensburg as Maria's father, one generation too late. František's mother (P0255) was also a daughter of a Josef Bartoň, cottager of Mořkov (S0126); identity not proven. Son of the late Johann Bartoň, cottager; living at Mořkov no. 140 in April 1843 (S0130); dead by 7 Aug 1852 if he is the husband named in S0129.",
+      "notes": "Cottager (domkář) in Mořkov; father of Maria Anna and maternal grandfather of Maria (S0124). MyHeritage placed him in Rabensburg as Maria's father, one generation too late. František's mother (P0255) was also a daughter of a Josef Bartoň, cottager of Mořkov (S0126); identity not proven. Son of the late Johann Bartoň, cottager; living at Mořkov no. 140 in April 1843 (S0130); dead by 7 Aug 1852 if he is the husband named in S0129. Married Marianna Görig on 2 Aug 1842, aged 26, single, a lodger at Mořkov no. 91; mother Susanna née Bartoň (S0164). Not the Josef Bartoň of no. 57 (P0275), who was dead by 27 Feb 1843.",
       "birth_surname": "Bartoň",
       "aliases": [
         "Bárton"
@@ -1388,6 +1404,22 @@
           "place": "Mořkov no. 140",
           "source_id": "S0130",
           "evidence": "Mariana (Maria Anna) Barton birth 27 Apr 1843, Mořkov no. 140 (scan 155)"
+        },
+        {
+          "type": "occupation",
+          "value": "Innwohner (lodger)",
+          "date": "1842-08-02",
+          "place": "Mořkov no. 91",
+          "source_id": "S0164",
+          "evidence": "Josef Barton × Marianna Görig marriage 2 Aug 1842, Mořkov nos. 91/140 (p. 85, scan 44)"
+        },
+        {
+          "type": "marriage",
+          "value": "single, 26, married Marianna Görig, 22",
+          "date": "1842-08-02",
+          "place": "Mořkov",
+          "source_id": "S0164",
+          "evidence": "Josef Barton × Marianna Görig marriage 2 Aug 1842, Mořkov nos. 91/140 (p. 85, scan 44)"
         }
       ],
       "review_status": "reviewed"
@@ -2699,12 +2731,12 @@
       "birth_date": "c. 1725–1735 (first child 1757)",
       "death_date": "1790-10 (c. 13 Oct)",
       "birth_place": "",
-      "death_place": "Kostelec u Holešova no. 10",
+      "death_place": "Kostelec u Holešova no. 16",
       "father": "P0188",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Farmer (rusticus) in Kostelec u Holešova; children baptised there from 1757 (index: Johann 1757 … Veronika). Father of Franz (b. 1764) — probably the holder of Kostelec no. 16 before him. Son of the late Georg Wa…(?) [Wajda], farmer of Kostelec; married Catharina 12 Jul 1756 (S0082).",
+      "notes": "Farmer (rusticus) in Kostelec u Holešova; children baptised there from 1757 (index: Johann 1757 … Veronika). Father of Franz (b. 1764) — probably the holder of Kostelec no. 16 before him. Son of the late Georg Wa…(?) [Wajda], farmer of Kostelec; married Catharina 12 Jul 1756 (S0082). Died in an accident at no. 16, age probably 63 (S0083, re-read 2026-12-28; earlier read as no. 10 and a stroke). Widower by 22 Jun 1784, when he married Marina, 24, from Roštění; his age there is 51, so born about 1733 (S0143).",
       "facts": [
         {
           "type": "occupation",
@@ -2715,16 +2747,32 @@
           "evidence": "Franciscus Wajda baptism 3 Jan 1764, Kostelec (book 7857, fol. 72)"
         },
         {
+          "type": "residence",
+          "value": "farmer at house no. 16",
+          "date": "1771-12-24",
+          "place": "Kostelec u Holešova no. 16",
+          "source_id": "S0156",
+          "evidence": "Eva Veronica Wayda baptism 24 Dec 1771, Kostelec no. 16 (book 7857, p. 115)"
+        },
+        {
           "type": "marriage",
-          "value": "married Catharina, daughter of Mathias Matusa(?), schoolmaster (ludi rector) of Kostelec; groom 'son of the late Georg Wa…, farmer of Kostelec'",
+          "value": "married Catharina, daughter of Mathias Matura, schoolmaster (ludi rector) of Kostelec; groom 'son of the late Georg Wa…, farmer of Kostelec'",
           "date": "1756-07-12",
           "place": "Kostelec u Holešova",
           "source_id": "S0082",
           "evidence": "Marriage Thomas Wajda × Catharina, 12 Jul 1756 (book 7871, p. 2)"
         },
         {
+          "type": "marriage",
+          "value": "married (2) Marina, daughter of Jiřík Trefil, farmer of Roštění; he is a widower, farmer, 51",
+          "date": "1784-06-22",
+          "place": "Kostelec u Holešova no. 16",
+          "source_id": "S0143",
+          "evidence": "Marriage Thomas Wayda × Maryna, 22 Jun 1784 (book 7871, p. 74)"
+        },
+        {
           "type": "death",
-          "value": "died as 'Inmann, ein armer Mann' (lodger, poor man) at Kostelec no. 10 — had handed the farm to son Franz; age blotted",
+          "value": "died in an accident ('An Unglücksfall') as 'Inmann, ein armer Mann' (lodger, poor man) at Kostelec no. 16 — had handed the farm to son Franz; age blotted, probably 63",
           "date": "1790-10",
           "place": "Kostelec u Holešova",
           "source_id": "S0083",
@@ -2736,17 +2784,17 @@
       "id": "P0182",
       "name": "Catharina",
       "sex": "F",
-      "birth_surname": "Matusa (?)",
+      "birth_surname": "Matura",
       "married_surname": "Wajda",
-      "birth_date": "",
-      "death_date": "",
+      "birth_date": "c. 1738",
+      "death_date": "1784-03-16",
       "birth_place": "",
-      "death_place": "",
-      "father": "",
+      "death_place": "Kostelec u Holešova no. 16",
+      "father": "P0262",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Daughter of Mathias Matusa(?), schoolmaster (ludi rector) in Kostelec (1756 marriage, S0082; reading uncertain).",
+      "notes": "Daughter of Mathias Matura, schoolmaster (ludi rector) in Kostelec (1756 marriage, S0082); 'Catharina nata Matturin' at daughter Anna's baptism in 1761 (S0148). Died at Kostelec no. 16 on 16 Mar 1784, aged 46 (S0144); Thomas remarried on 22 Jun 1784 (S0143).",
       "facts": [
         {
           "type": "family",
@@ -2758,11 +2806,19 @@
         },
         {
           "type": "marriage",
-          "value": "married Thomas Wajda; daughter of Mathias Matusa(?), ludi rector of Kostelec",
+          "value": "married Thomas Wajda; daughter of Mathias Matura, ludi rector of Kostelec",
           "date": "1756-07-12",
           "place": "Kostelec u Holešova",
           "source_id": "S0082",
           "evidence": "Marriage Thomas Wajda × Catharina, 12 Jul 1756 (book 7871, p. 2)"
+        },
+        {
+          "type": "death",
+          "value": "died at Kostelec no. 16, aged 46, as wife of Tomáš Wajda, farmer",
+          "date": "1784-03-16",
+          "place": "Kostelec u Holešova",
+          "source_id": "S0144",
+          "evidence": "Kateřina Wajda death 16 Mar 1784, Kostelec (book 7883, fol. 137)"
         }
       ]
     },
@@ -2772,15 +2828,15 @@
       "sex": "F",
       "birth_surname": "Zamečník",
       "married_surname": "Wajda",
-      "birth_date": "",
-      "death_date": "between 1797 and Nov 1798 (Franz a widower by 25 Nov 1798)",
+      "birth_date": "c. 1761 (age 36 at death)",
+      "death_date": "1797-10-15",
       "birth_place": "Kostelec u Holešova",
-      "death_place": "",
+      "death_place": "Kostelec u Holešova no. 16",
       "father": "",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "First wife of Franz Wajda; daughter of Paul Zamečník of Kostelec (1783 marriage S0081; the 1798 witness 'Pawel Zam…' is probably her father). Children baptised in Kostelec 1784–1797: Athanasius, Johann, Anna, Franz, Johanna, Paul, Josef. MyHeritage transcription S0093, Ahnentafel 65: birth cca 1750, death —; all imported details unverified. Source does not give a maiden name or supporting evidence.",
+      "notes": "First wife of Franz Wajda; daughter of Paul Zamečník of Kostelec (1783 marriage S0081; the 1798 witness 'Pawel Zam…' is probably her father). Children baptised in Kostelec 1784–1797: Athanasius, Johann, Anna, Franz, Johanna, Paul, Josef. MyHeritage transcription S0093, Ahnentafel 65: birth cca 1750, death —; all imported details unverified. Source does not give a maiden name or supporting evidence. Died 15 Oct 1797 aged 36 (S0139), so born about 1761, not about 1750.",
       "facts": [
         {
           "type": "family",
@@ -2815,14 +2871,14 @@
       "birth_surname": "Wajda",
       "married_surname": "",
       "birth_date": "1797",
-      "death_date": "young (marked †)",
+      "death_date": "1797-11-16",
       "birth_place": "Kostelec no. 16",
-      "death_place": "",
+      "death_place": "Kostelec u Holešova no. 16",
       "father": "P0152",
       "mother": "P0183",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Son of Franz and his first wife Veronika; died young. Not the ancestor Josef (b. c. 1803, son of Anna Dowrtil).",
+      "notes": "Son of Franz and his first wife Veronika; died young. Not the ancestor Josef (b. c. 1803, son of Anna Dowrtil). Died 16 Nov 1797 aged 2 months, a month after his mother (S0140).",
       "facts": [
         {
           "type": "residence",
@@ -2836,19 +2892,19 @@
     },
     {
       "id": "P0185",
-      "name": "Rosina",
+      "name": "Luzina",
       "sex": "F",
       "birth_surname": "Waida",
       "married_surname": "",
       "birth_date": "1799-01-02",
-      "death_date": "",
+      "death_date": "1799-10-05",
       "birth_place": "Kostelec u Holešova no. 16",
-      "death_place": "",
+      "death_place": "Kostelec u Holešova no. 16",
       "father": "P0152",
       "mother": "P0153",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "Child of Franz Wajda and Anna Dowrtil, baptised in Kostelec. First name reading uncertain.",
+      "notes": "Child of Franz Wajda and Anna Dowrtil, baptised in Kostelec. The first name was read as 'Rosina(?)' in the baptism (S0080); the death entry clearly has Luzina (S0137), changed 2026-12-28. Died 5 Oct 1799 aged 9 months 3 days, which matches the baptism date exactly.",
       "facts": [
         {
           "type": "birth",
@@ -2919,14 +2975,14 @@
       "birth_surname": "Wajda",
       "married_surname": "",
       "birth_date": "",
-      "death_date": "before 12 Jul 1756",
+      "death_date": "before 29 Sep 1755",
       "birth_place": "",
       "death_place": "",
       "father": "",
       "mother": "",
       "confidence": "possible",
       "provenance": "primary",
-      "notes": "Farmer (rusticus) in Kostelec, dead by 1756; father of Thomas. Surname obscured in the record (S0082) — Wajda via the index.",
+      "notes": "Farmer (rusticus) in Kostelec, dead by 1756; father of Thomas. Surname obscured in the record (S0082) — Wajda via the index. Father also of Paul (P0272), whose marriage entry of 29 Sep 1755 calls him 'defunctum Georgium Waida' of Kostelec (S0161): the surname is clear there, and he was already dead.",
       "facts": []
     },
     {
@@ -3014,14 +3070,14 @@
       "birth_surname": "Waida",
       "married_surname": "",
       "birth_date": "1793-03-30",
-      "death_date": "",
+      "death_date": "1794-05-09",
       "birth_place": "Kostelec u Holešova no. 16",
-      "death_place": "",
+      "death_place": "Kostelec u Holešova no. 16",
       "father": "P0152",
       "mother": "P0183",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Child of Franz Wajda and his first wife Veronika Zamečník; baptised 1793-03-30 at Kostelec no. 16 (S0087). Later life not yet traced.",
+      "notes": "Child of Franz Wajda and his first wife Veronika Zamečník; baptised 1793-03-30 at Kostelec no. 16 (S0087). Died of smallpox on 9 May 1794, aged 1 year (S0141).",
       "facts": [
         {
           "type": "birth",
@@ -3065,15 +3121,15 @@
       "sex": "F",
       "birth_surname": "Wajda",
       "married_surname": "Buchta (?)",
-      "birth_date": "",
+      "birth_date": "1761-08-07 (baptism)",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Kostelec u Holešova",
       "death_place": "",
       "father": "P0181",
-      "mother": "",
+      "mother": "P0182",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Daughter of Thomas Wajda (mother not named in the entries; probably Catharina, m. 1756). Wife of Paul Buchta(?), Bauer at Kostelec no. 57. Sister of Franz (P0152).",
+      "notes": "Daughter of Thomas Wajda and Catharina, baptised 7 Aug 1761 (S0148). Wife of Paul Buchta(?), Bauer at Kostelec no. 57. Sister of Franz (P0152).",
       "facts": [
         {
           "type": "family",
@@ -3133,15 +3189,15 @@
       "sex": "F",
       "birth_surname": "Wajda",
       "married_surname": "Blažek",
-      "birth_date": "",
+      "birth_date": "1759-06-11 (baptism)",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Kostelec u Holešova",
       "death_place": "",
       "father": "P0181",
-      "mother": "",
+      "mother": "P0182",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Daughter of Thomas Wajda (mother not named; probably Catharina). Wife of Anton Blažek, Inmann (lodger) at Kostelec no. 2. Sister of Franz (P0152). Probably also the 'Barbara, wife of Anton Blažek' who was godmother in Aug 1795 (fol. 248).",
+      "notes": "Daughter of Thomas Wajda and Catharina, baptised 11 Jun 1759 (S0151). Wife of Anton Blažek, Inmann (lodger) at Kostelec no. 2. Sister of Franz (P0152). Probably also the 'Barbara, wife of Anton Blažek' who was godmother in Aug 1795 (fol. 248).",
       "facts": [
         {
           "type": "family",
@@ -4263,7 +4319,7 @@
       "sex": "F",
       "birth_surname": "Geryková",
       "married_surname": "Bartoňová",
-      "birth_date": "",
+      "birth_date": "c. 1820 (age 22 at marriage)",
       "birth_place": "",
       "death_date": "",
       "death_place": "",
@@ -4273,7 +4329,17 @@
       "provenance": "primary",
       "review_status": "reviewed",
       "aliases": [],
-      "notes": "Wife, later widow, of Josef Bartoň, cottager in Mořkov; daughter of Josef Geryk, cottager of Mořkov, and Rosina née Mička (S0124, S0127, S0129, S0130). Mother of Maria Anna (b. 1843, S0130) and, as a widow, of Rozina (b. 7 Aug 1852, illegitimate, S0129), both born at Mořkov no. 140; later named as a lodger (podruhyně) in Mořkov (S0124). Her parents and husband were dead by 7 Aug 1852 (S0129). Merged on 2026-12-28, by the user's decision, with the former entry P0254 (Rozina's mother): same name, parents, husband's name and occupation, and house. Jan and Maria Bartoň were therefore half-first cousins, which fits the church and civil dispensations and the pedigree required for their marriage in 1898 (S0125, degree not stated)."
+      "notes": "Wife, later widow, of Josef Bartoň, cottager in Mořkov; daughter of Josef Geryk, cottager of Mořkov, and Rosina née Mička (S0124, S0127, S0129, S0130). Mother of Maria Anna (b. 1843, S0130) and, as a widow, of Rozina (b. 7 Aug 1852, illegitimate, S0129), both born at Mořkov no. 140; later named as a lodger (podruhyně) in Mořkov (S0124). Her parents and husband were dead by 7 Aug 1852 (S0129). Merged on 2026-12-28, by the user's decision, with the former entry P0254 (Rozina's mother): same name, parents, husband's name and occupation, and house. Jan and Maria Bartoň were therefore half-first cousins, which fits the church and civil dispensations and the pedigree required for their marriage in 1898 (S0125, degree not stated). Married Josef Bartoň on 2 Aug 1842, aged 22, single, of Mořkov no. 140; there her mother is Rosina née Kysely, not Mička (S0164).",
+      "facts": [
+        {
+          "type": "marriage",
+          "value": "single, 22, married Josef Bartoň, 26",
+          "date": "1842-08-02",
+          "place": "Mořkov no. 140",
+          "source_id": "S0164",
+          "evidence": "Josef Barton × Marianna Görig marriage 2 Aug 1842, Mořkov nos. 91/140 (p. 85, scan 44)"
+        }
+      ]
     },
     {
       "id": "P0253",
@@ -4303,13 +4369,13 @@
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0275",
+      "mother": "P0276",
       "confidence": "confirmed",
       "provenance": "primary",
       "review_status": "reviewed",
       "aliases": [],
-      "notes": "Lodger (podruhyně) in Mořkov, mother of František; née Bartoň, daughter of Josef Bartoň, cottager of Mořkov (S0126); unmarried, 'svobodná dcera' (S0127). Her father is not linked: he may or may not be the Josef Bartoň entered as P0122. Relationship to Maria Anna Bartoň (P0123), also daughter of a Josef Bartoň of Mořkov, is unknown. Probably at Mořkov no. 57 in July 1832, when her father was not marked as dead (S0131). Apparently not the Marianna Barton of no. 141, daughter of the late Joseph Barton and Marianna Gold, who had illegitimate sons in 1842 and 1843."
+      "notes": "Lodger (podruhyně) in Mořkov, mother of František; née Bartoň, daughter of Josef Bartoň, cottager of Mořkov (S0126); unmarried, 'svobodná dcera' (S0127). Parents linked on 2026-12-29 as probable: Josef Bartoň and Marianna née Czernoch of no. 57 (P0275, P0276), from the house number, her father's name and occupation (S0163); no record seen states it. Relationship to Maria Anna Bartoň (P0123), also daughter of a Josef Bartoň of Mořkov, is unknown. Probably at Mořkov no. 57 in July 1832, when her father was not marked as dead (S0131). Apparently not the Marianna Barton of no. 141, daughter of the late Joseph Barton and Marianna Gold, who had illegitimate sons in 1842 and 1843. Her son's marriage of 18 May 1858 is at the same house no. 57 (S0162)."
     },
     {
       "id": "P0256",
@@ -4329,7 +4395,7 @@
       "aliases": [
         "Barton"
       ],
-      "notes": "Cottager (Häusler); father of Josef Bartoň (P0122); dead by 27 Apr 1843 (S0130). Wife not named."
+      "notes": "Cottager (Häusler); father of Josef Bartoň (P0122); dead by 27 Apr 1843 (S0130). Wife Susanna née Bartoň (P0278, S0164); he was dead by 2 Aug 1842. Possibly the Johann, 27, son of Andreas Barton, cottager, who married Susanna Czernoch at no. 91 on 27 Sep 1804 (S0165); the bride's surname disagrees with S0164, so not linked."
     },
     {
       "id": "P0257",
@@ -4349,7 +4415,501 @@
       "aliases": [
         "Rozina"
       ],
-      "notes": "Wife of Josef Geryk, cottager of Mořkov, and mother of Marianna (S0127, S0129, S0130; surname written Mička, in S0130 roughly 'Muzka'). Dead by 7 Aug 1852 (S0129)."
+      "notes": "Wife of Josef Geryk, cottager of Mořkov, and mother of Marianna (S0127, S0129, S0130; surname written Mička, in S0130 roughly 'Muzka'). Dead by 7 Aug 1852 (S0129). The marriage of 1842 calls her née Kysely (S0164); unresolved, possibly a clerk's error or a second wife of Josef Geryk."
+    },
+    {
+      "id": "P0258",
+      "name": "Marina",
+      "sex": "F",
+      "birth_surname": "Trefil",
+      "married_surname": "Wajda",
+      "birth_date": "c. 1760",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Second wife of Thomas Wajda (P0181), married 22 Jun 1784, aged 24 (S0143); daughter of Jiřík Trefil, farmer of Roštění. Not the mother of Franz (P0152), born 1764. As a widow of 30 she married Joseph Schimonda(?) on 24 Jan 1791 (S0142); that she is the same woman follows from name, age and date. Surname from the baptism of her daughter Marianna (S0145), 'Georg Trefil von Rosstenj'. A Georgius Trefil, farmer of Roštění, and his wife Anna were godparents on 28 May 1767 and 16 July 1769 (book 7857, scans 47 and 52): perhaps her parents, but no record seen names her mother.",
+      "facts": [
+        {
+          "type": "marriage",
+          "value": "married Thomas Wajda, farmer and widower of Kostelec no. 16; daughter of Jiřík Trefil, farmer of Roštění",
+          "date": "1784-06-22",
+          "place": "Kostelec u Holešova",
+          "source_id": "S0143",
+          "evidence": "Marriage Thomas Wayda × Maryna, 22 Jun 1784 (book 7871, p. 74)"
+        },
+        {
+          "type": "family",
+          "value": "mother at daughter Marianna's baptism; 'Marina, Tochter des Georg Trefil von Rosstenj'",
+          "date": "1785-08-16",
+          "place": "Kostelec u Holešova no. 16",
+          "source_id": "S0145",
+          "evidence": "Marianna Wayda baptism 16 Aug 1785, Kostelec (book 7857, p. 204)"
+        },
+        {
+          "type": "marriage",
+          "value": "as widow of Thomas Wayda, farmer, married Joseph Schimonda(?), 28",
+          "date": "1791-01-24",
+          "place": "Kostelec u Holešova",
+          "source_id": "S0142",
+          "evidence": "Marriage Joseph Schimonda(?) × Marina, widow of Thomas Wayda, 24 Jan 1791 (book 7871, p. 84)"
+        }
+      ]
+    },
+    {
+      "id": "P0259",
+      "name": "Marianna",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1785-08-16 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova no. 16",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0258",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "First known child of Thomas Wajda and his second wife Marina, half-sister of Franz (P0152) (S0145). The births index calls her Marina.",
+      "facts": []
+    },
+    {
+      "id": "P0260",
+      "name": "Johanna",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1787-09-03 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova no. 16",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0258",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda and his second wife Marina, half-sister of Franz (P0152) (S0146).",
+      "facts": []
+    },
+    {
+      "id": "P0261",
+      "name": "Veronika",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1790-04-03 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova no. 16",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0258",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda and his second wife Marina, half-sister of Franz (P0152) (S0147). Last of Thomas's children in the births index; he died half a year later.",
+      "facts": []
+    },
+    {
+      "id": "P0262",
+      "name": "Mathias",
+      "sex": "M",
+      "birth_surname": "Matura",
+      "married_surname": "",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Schoolmaster (ludi rector) in Kostelec u Holešova, father of Catharina (P0182), wife of Thomas Wajda (S0082). In 1759 his wife was Rosalia (S0149); whether she was Catharina's mother is open.",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "schoolmaster (ludi rector) in Kostelec; father of the bride Catharina",
+          "date": "1756-07-12",
+          "place": "Kostelec u Holešova",
+          "source_id": "S0082",
+          "evidence": "Marriage Thomas Wajda × Catharina, 12 Jul 1756 (book 7871, p. 2)"
+        },
+        {
+          "type": "occupation",
+          "value": "schoolmaster (ludi rector) in Kostelec; godfather with his wife Rosalia",
+          "date": "1759-05-13",
+          "place": "Kostelec u Holešova",
+          "source_id": "S0149",
+          "evidence": "Baptism of Georg Mlčák(?), 13 May 1759 (book 7857, p. 33)"
+        }
+      ]
+    },
+    {
+      "id": "P0263",
+      "name": "Johann",
+      "sex": "M",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1757-06-30 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Son of Thomas Wajda and his first wife Catharina, full brother of Franz (P0152) (S0152). First child of the marriage. What became of him is not known; Franz took over the farm.",
+      "facts": []
+    },
+    {
+      "id": "P0264",
+      "name": "Johanna",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1766-03-25 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda and his first wife Catharina, full sister of Franz (P0152) (S0153). Another daughter was named Johanna on 22 Nov 1767 (P0265), so this one probably died very young; her death has not been found.",
+      "facts": []
+    },
+    {
+      "id": "P0265",
+      "name": "Johanna",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1767-11-22 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda and his first wife Catharina, full sister of Franz (P0152) (S0154). Second daughter of this name: the first was baptised on 25 Mar 1766 (P0264).",
+      "facts": []
+    },
+    {
+      "id": "P0266",
+      "name": "Katharina",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1769-07-16 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda and his first wife Catharina, full sister of Franz (P0152) (S0155).",
+      "facts": []
+    },
+    {
+      "id": "P0267",
+      "name": "Eva Veronika",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1771-12-24 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova no. 16",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda and his first wife Catharina, full sister of Franz (P0152) (S0156). Baptised Eva Veronica on 24 December, the feast of Adam and Eve.",
+      "facts": []
+    },
+    {
+      "id": "P0268",
+      "name": "Peter",
+      "sex": "M",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1774-07-02 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova no. 16",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Son of Thomas Wajda and his first wife Catharina, full brother of Franz (P0152) (S0157). The Petr Wayda in the Kostelec deaths index, fol. 99 (book 7883), is probably he; entry not read.",
+      "facts": []
+    },
+    {
+      "id": "P0269",
+      "name": "Apolonia",
+      "sex": "F",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1776-02-08 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Daughter of Thomas Wajda and his first wife Catharina, full sister of Franz (P0152) (S0158). Baptised on the eve of the feast of Saint Apollonia. The Apollonia Wayda in the Kostelec deaths index, fol. 111 (book 7883), is probably she; entry not read.",
+      "facts": []
+    },
+    {
+      "id": "P0270",
+      "name": "Wenzl",
+      "sex": "M",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1778-09-17 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova no. 16",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Son of Thomas Wajda and his first wife Catharina, full brother of Franz (P0152) (S0159). In the register Venceslaus, in the index Wenzl (Czech Václav).",
+      "facts": []
+    },
+    {
+      "id": "P0271",
+      "name": "Martin",
+      "sex": "M",
+      "birth_surname": "Wajda",
+      "married_surname": "",
+      "birth_date": "1781-10-30 (baptism)",
+      "death_date": "",
+      "birth_place": "Kostelec u Holešova",
+      "death_place": "",
+      "father": "P0181",
+      "mother": "P0182",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Son of Thomas Wajda and his first wife Catharina, full brother of Franz (P0152) (S0160). Last child of the first marriage; Catharina died on 16 Mar 1784.",
+      "facts": []
+    },
+    {
+      "id": "P0272",
+      "name": "Paul",
+      "sex": "M",
+      "birth_surname": "Waida",
+      "married_surname": "",
+      "birth_date": "c. 1727–1734 (ages 66 in 1793, 65 in 1799)",
+      "death_date": "1799-04-23 (probable)",
+      "birth_place": "",
+      "death_place": "Kostelec u Holešova no. 16 (probable)",
+      "father": "P0188",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Son of the late Georg Waida of Kostelec, married 29 Sep 1755 (S0161); so brother or half-brother of Thomas (P0181), if both fathers are the same Georg, which fits name, village and time but is not stated. Lodger (inquilinus) in 1757 and 1764. The later records are probably the same man: widower who married Anna Ruschikwas in 1780 (S0135), retired farmer at no. 16 who married Katharina Wymietalek(?) in 1793 (S0136), beggar who died at no. 16 in 1799 (S0138). His children in the births index (Wenzl 1756, Veronika, Franz 1764, Johann) are not entered in the tree.",
+      "facts": [
+        {
+          "type": "marriage",
+          "value": "married Veronika, daughter of the late Wenzl Gelinek of Roštění; groom 'son of the late Georg Waida' of Kostelec",
+          "date": "1755-09-29",
+          "place": "Holešov parish",
+          "source_id": "S0161",
+          "evidence": "Marriage Paul Waida × Veronika, 29 Sep 1755 (book 7590, p. 91)"
+        },
+        {
+          "type": "occupation",
+          "value": "inquilinus (lodger) in Kostelec; father at the death of his infant son Wenzl",
+          "date": "1757-01-14",
+          "place": "Kostelec u Holešova",
+          "source_id": "S0134",
+          "evidence": "Wenceslaus Waida death 14 Jan 1757 (book 7883, fol. 6)"
+        },
+        {
+          "type": "marriage",
+          "value": "probably the same man: widower, married Anna, widow of Johann Ruschikwas",
+          "date": "1780-10-12",
+          "place": "Kostelec u Holešova",
+          "source_id": "S0135",
+          "evidence": "Marriage Paul Wajda × Anna, 12 Oct 1780 (book 7871, p. 65)"
+        },
+        {
+          "type": "marriage",
+          "value": "probably the same man: retired farmer (Ausgedingler) at no. 16, widower, 66, married Katharina, widow of Paul Wymietalek(?)",
+          "date": "1793-09-30",
+          "place": "Kostelec u Holešova no. 16",
+          "source_id": "S0136",
+          "evidence": "Marriage Paul Wayda × Katharina, 30 Sep 1793 (book 7871, p. 86)"
+        },
+        {
+          "type": "death",
+          "value": "probably the same man: beggar at no. 16, aged 65, dropsy",
+          "date": "1799-04-23",
+          "place": "Kostelec u Holešova no. 16",
+          "source_id": "S0138",
+          "evidence": "Paul Wayda death 23 Apr 1799 (book 7883, fol. 178)"
+        }
+      ]
+    },
+    {
+      "id": "P0273",
+      "name": "Veronika",
+      "sex": "F",
+      "birth_surname": "Gelinek",
+      "married_surname": "Waida",
+      "birth_date": "",
+      "death_date": "before 12 Oct 1780 (probable)",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "First wife of Paul Waida (P0272), married 29 Sep 1755; daughter of the late Wenzl Gelinek (Jelínek) of Roštění (S0161). Mother at the baptism of a son Franz on 22 Apr 1764 (noted in S0076). Dead by 12 Oct 1780 if the widower Paul of S0135 is her husband.",
+      "facts": [
+        {
+          "type": "marriage",
+          "value": "married Paul Waida of Kostelec; daughter of the late Wenzl Gelinek of Roštění",
+          "date": "1755-09-29",
+          "place": "Holešov parish",
+          "source_id": "S0161",
+          "evidence": "Marriage Paul Waida × Veronika, 29 Sep 1755 (book 7590, p. 91)"
+        }
+      ]
+    },
+    {
+      "id": "P0274",
+      "name": "Marianna",
+      "sex": "F",
+      "birth_surname": "Jeřábková (Gerzabek)",
+      "married_surname": "Bartoňová",
+      "birth_date": "c. 1829 (age 29 at marriage)",
+      "death_date": "before 17 Feb 1873",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "First wife of František Bartoň (P0120), married 18 May 1858; widow of Josef Görik (Geryk), cottager; daughter of Georg Gerzabek (Jeřábek), cottager of Mořkov, and Anna née Czernoch (S0162). Dead by 17 Feb 1873, when František is a widower (S0127). Not an ancestor: Jan (P0118) is the son of the second wife. Whether her first husband was related to Marianna Geryk (P0252) is unknown.",
+      "facts": [
+        {
+          "type": "marriage",
+          "value": "widow of Josef Görik, cottager; married Franz Barton, day labourer in Mořkov",
+          "date": "1858-05-18",
+          "place": "Mořkov no. 57",
+          "source_id": "S0162",
+          "evidence": "Franz Barton × Marianna Görik née Gerzabek marriage 18 May 1858, Mořkov no. 57 (scan 30)"
+        }
+      ]
+    },
+    {
+      "id": "P0275",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Bartoň",
+      "married_surname": "",
+      "birth_date": "",
+      "death_date": "before 27 Feb 1843",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Cottager (Häusler) in Mořkov, no. 57; named as the late father of Josef (P0277) in 1843 (S0163). Probable parent of Marianna (P0255): same house no. 57, father's name and occupation (S0131, S0162, S0163); no record seen states it. Added as probable by the user's decision, 2026-12-29. Not the Josef Bartoň of no. 140 (P0122), who is not marked as dead on 27 Apr 1843 (S0130).",
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "Häusler (cottager); named as the late father of the groom",
+          "date": "1843-02-27",
+          "place": "Mořkov no. 57",
+          "source_id": "S0163",
+          "evidence": "Josef Barton + Anna Wrbitza(?) marriage 27 Feb 1843, Mořkov no. 57 (scan 46)"
+        }
+      ]
+    },
+    {
+      "id": "P0276",
+      "name": "Marianna",
+      "sex": "F",
+      "birth_surname": "Černochová (Czernoch)",
+      "married_surname": "Bartoňová",
+      "birth_date": "",
+      "death_date": "before 27 Feb 1843",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Wife of Josef Bartoň of Mořkov no. 57; named as the late mother of Josef (P0277) in 1843 (S0163). Probable parent of Marianna (P0255): same house no. 57, father's name and occupation (S0131, S0162, S0163); no record seen states it. Added as probable by the user's decision, 2026-12-29.",
+      "facts": [
+        {
+          "type": "family",
+          "value": "named as the late mother of the groom, Marianna Czernoch",
+          "date": "1843-02-27",
+          "place": "Mořkov no. 57",
+          "source_id": "S0163",
+          "evidence": "Josef Barton + Anna Wrbitza(?) marriage 27 Feb 1843, Mořkov no. 57 (scan 46)"
+        }
+      ]
+    },
+    {
+      "id": "P0277",
+      "name": "Josef",
+      "sex": "M",
+      "birth_surname": "Bartoň",
+      "married_surname": "",
+      "birth_date": "c. 1817 (age 26 at marriage)",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "P0275",
+      "mother": "P0276",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Cottager at Mořkov no. 57; married Anna, daughter of the late Franz Wrbitza(?), smith, and the late Anna Kyssely, on 27 Feb 1843 (S0163). His parents are stated in the record; that he was a brother of Marianna (P0255) is probable only.",
+      "facts": [
+        {
+          "type": "marriage",
+          "value": "single, 26, cottager; married Anna Wrbitza(?), 24",
+          "date": "1843-02-27",
+          "place": "Mořkov no. 57",
+          "source_id": "S0163",
+          "evidence": "Josef Barton + Anna Wrbitza(?) marriage 27 Feb 1843, Mořkov no. 57 (scan 46)"
+        }
+      ]
+    },
+    {
+      "id": "P0278",
+      "name": "Susanna",
+      "sex": "F",
+      "birth_surname": "Bartoňová",
+      "married_surname": "Bartoňová",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "confidence": "confirmed",
+      "provenance": "primary",
+      "notes": "Wife of Johann Bartoň, cottager (P0256), and mother of Josef (P0122); born Bartoň, a cottager's daughter of Mořkov (S0164). Her father is not named; kinship with her husband is unknown. Possibly the Susanna Czernoch, 22, who married Johann Barton at no. 91 on 27 Sep 1804 (S0165): then 'geb. Barton' in S0164 would be an error.",
+      "facts": [
+        {
+          "type": "family",
+          "value": "named as mother of the groom: 'Susanna geb. Barton, Häuslerstochter allda'",
+          "date": "1842-08-02",
+          "place": "Mořkov",
+          "source_id": "S0164",
+          "evidence": "Josef Barton × Marianna Görig marriage 2 Aug 1842, Mořkov nos. 91/140 (p. 85, scan 44)"
+        }
+      ]
     }
   ],
   "events": [
@@ -4829,17 +5389,18 @@
     {
       "id": "Eundated-marriage-070",
       "event_type": "Marriage",
-      "date": "",
-      "place": "",
+      "date": "1842-08-02",
+      "place": "Mořkov nos. 91/140",
       "confidence": "confirmed",
       "groom_id": "P0122",
       "bride_id": "P0252",
       "provenance": "primary",
       "source_ids": [
+        "S0164",
         "S0124",
         "S0130"
       ],
-      "notes": "Named as a married couple in S0124; date unknown. Previously paired Josef with Maria Anna, who is his daughter."
+      "notes": "Named as a married couple in S0124; date and place from S0164; groom 26, bride 22, both single. Previously paired Josef with Maria Anna, who is his daughter."
     },
     {
       "id": "E-marriage-josef-veronika",
@@ -5340,14 +5901,14 @@
       "id": "E1790-10-death-thomas-wajda",
       "event_type": "Death",
       "date": "1790-10",
-      "place": "Kostelec u Holešova no. 10",
+      "place": "Kostelec u Holešova no. 16",
       "confidence": "confirmed",
       "person_id": "P0181",
       "source_ids": [
         "S0083"
       ],
       "provenance": "primary",
-      "notes": "Inmann, poor man; age illegible."
+      "notes": "Inmann, poor man; accident (An Unglücksfall); age blotted, probably 63."
     },
     {
       "id": "E1786-06-18-baptism-joannes-wajda",
@@ -6111,9 +6672,315 @@
       "provenance": "primary",
       "person_id": "P0120",
       "source_ids": [
-        "S0131"
+        "S0131",
+        "S0162"
       ],
-      "notes": "Baptised 31 Jul 1832 as Franz. Father not named. Age one year off against S0127."
+      "notes": "Baptised 31 Jul 1832 as Franz. Father not named. Age one year off against S0127. House no. 57 and age 25 at his marriage on 18 May 1858 agree with this birth (S0162)."
+    },
+    {
+      "id": "E1799-10-05-death-luzina-wayda",
+      "event_type": "Death",
+      "date": "1799-10-05",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0185",
+      "source_ids": [
+        "S0137"
+      ],
+      "provenance": "primary",
+      "notes": "Aged 9 months 3 days."
+    },
+    {
+      "id": "E1797-10-15-death-veronika-wayda",
+      "event_type": "Death",
+      "date": "1797-10-15",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0183",
+      "source_ids": [
+        "S0139"
+      ],
+      "provenance": "primary",
+      "notes": "Aged 36; internal inflammation (innerlicher Brand)."
+    },
+    {
+      "id": "E1797-11-16-death-josef-wayda",
+      "event_type": "Death",
+      "date": "1797-11-16",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0184",
+      "source_ids": [
+        "S0140"
+      ],
+      "provenance": "primary",
+      "notes": "Aged 2 months; wasting (Abzehrung)."
+    },
+    {
+      "id": "E1794-05-09-death-johanna-wayda",
+      "event_type": "Death",
+      "date": "1794-05-09",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0192",
+      "source_ids": [
+        "S0141"
+      ],
+      "provenance": "primary",
+      "notes": "Smallpox (Blattern); stated age 1 year 3 days."
+    },
+    {
+      "id": "E1784-06-22-marriage-thomas-marina-wajda",
+      "event_type": "Marriage",
+      "date": "1784-06-22",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "groom_id": "P0181",
+      "bride_id": "P0258",
+      "source_ids": [
+        "S0143",
+        "S0142",
+        "S0145"
+      ],
+      "provenance": "primary",
+      "notes": "Read directly; the groom is identified as P0181 by widower status, occupation, house no. 16 and the groom index."
+    },
+    {
+      "id": "E1784-03-16-death-catharina-wajda",
+      "event_type": "Death",
+      "date": "1784-03-16",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0182",
+      "source_ids": [
+        "S0144"
+      ],
+      "provenance": "primary",
+      "notes": "Kateřina, wife of Tomáš Wajda, farmer; aged 46."
+    },
+    {
+      "id": "E1785-08-16-birth-marianna-wajda",
+      "event_type": "Birth",
+      "date": "1785-08-16",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0259",
+      "source_ids": [
+        "S0145"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenzl Lochmann, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1787-09-03-birth-johanna-wajda",
+      "event_type": "Birth",
+      "date": "1787-09-03",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0260",
+      "source_ids": [
+        "S0146"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenzl Lochmann, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1790-04-03-birth-veronika-wajda",
+      "event_type": "Birth",
+      "date": "1790-04-03",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0261",
+      "source_ids": [
+        "S0147"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenzl Lochman, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1761-08-07-birth-anna-wajda",
+      "event_type": "Birth",
+      "date": "1761-08-07",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0194",
+      "source_ids": [
+        "S0148"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1759-06-11-birth-barbara-wajda",
+      "event_type": "Birth",
+      "date": "1759-06-11",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0196",
+      "source_ids": [
+        "S0151"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1757-06-30-birth-johann-wajda",
+      "event_type": "Birth",
+      "date": "1757-06-30",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0263",
+      "source_ids": [
+        "S0152"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, here still a lodger (inquilinus), and Barbara his wife."
+    },
+    {
+      "id": "E1766-03-25-birth-johanna-wajda",
+      "event_type": "Birth",
+      "date": "1766-03-25",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0264",
+      "source_ids": [
+        "S0153"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1767-11-22-birth-johanna-wajda",
+      "event_type": "Birth",
+      "date": "1767-11-22",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0265",
+      "source_ids": [
+        "S0154"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, then a village councillor (p.t. Consul), and Barbara his wife."
+    },
+    {
+      "id": "E1769-07-16-birth-katharina-wajda",
+      "event_type": "Birth",
+      "date": "1769-07-16",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0266",
+      "source_ids": [
+        "S0155"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, village councillor (p.t. Consul), and Barbara his wife."
+    },
+    {
+      "id": "E1771-12-24-birth-eva-wajda",
+      "event_type": "Birth",
+      "date": "1771-12-24",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0267",
+      "source_ids": [
+        "S0156"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, village councillor (p.t. Consul), and Barbara his wife."
+    },
+    {
+      "id": "E1774-07-02-birth-peter-wajda",
+      "event_type": "Birth",
+      "date": "1774-07-02",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0268",
+      "source_ids": [
+        "S0157"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann and Barbara his wife."
+    },
+    {
+      "id": "E1776-02-08-birth-apolonia-wajda",
+      "event_type": "Birth",
+      "date": "1776-02-08",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0269",
+      "source_ids": [
+        "S0158"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1778-09-17-birth-wenzl-wajda",
+      "event_type": "Birth",
+      "date": "1778-09-17",
+      "place": "Kostelec u Holešova no. 16",
+      "confidence": "confirmed",
+      "person_id": "P0270",
+      "source_ids": [
+        "S0159"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, farmer, and Barbara his wife."
+    },
+    {
+      "id": "E1781-10-30-birth-martin-wajda",
+      "event_type": "Birth",
+      "date": "1781-10-30",
+      "place": "Kostelec u Holešova",
+      "confidence": "confirmed",
+      "person_id": "P0271",
+      "source_ids": [
+        "S0160"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenceslaus Lochmann, farmer, and Barbara his wife; October because the next heading is November."
+    },
+    {
+      "id": "E1755-09-29-marriage-paul-veronika-waida",
+      "event_type": "Marriage",
+      "date": "1755-09-29",
+      "place": "Holešov parish (Kostelec, Roštění)",
+      "confidence": "confirmed",
+      "groom_id": "P0272",
+      "bride_id": "P0273",
+      "source_ids": [
+        "S0161"
+      ],
+      "provenance": "primary",
+      "notes": "Read directly on the scan. The entry gives the villages of the couple, not the church."
+    },
+    {
+      "id": "E1858-05-18-marriage-frantisek-marianna-barton",
+      "event_type": "Marriage",
+      "date": "1858-05-18",
+      "place": "Mořkov no. 57",
+      "confidence": "confirmed",
+      "groom_id": "P0120",
+      "bride_id": "P0274",
+      "source_ids": [
+        "S0162"
+      ],
+      "provenance": "primary",
+      "notes": "Read directly; the groom is identified as P0120 by his unmarried mother Marianna, her father Josef Bartoň, cottager, the village, and his being a widower in 1873."
+    },
+    {
+      "id": "E1843-02-27-marriage-josef-anna-barton",
+      "event_type": "Marriage",
+      "date": "1843-02-27",
+      "place": "Mořkov no. 57",
+      "confidence": "confirmed",
+      "person_id": "P0277",
+      "groom_id": "P0277",
+      "source_ids": [
+        "S0163"
+      ],
+      "provenance": "primary",
+      "notes": "Read directly. Bride Anna Wrbitza(?), 24, no. 95; not entered as a person."
     }
   ],
   "sources": [
@@ -7060,7 +7927,7 @@
     },
     {
       "id": "S0081",
-      "title": "Marriage Franciscus Wajda × Veronica Zamečník, 25 Feb 1783, Kostelec no. 16 (marriages 1755–1865, book 7871, p. 71, scan 39): 'Wajda Franciscus honestus adolescens filius Wajda Thomae et honesta ancilla Veronica filia legitima Zamečník Pauli'; witnesses Georgius Doležel rusticus Kostelec, Joannes Wibiral quadrans Roštění. Groom index W (scan 126): Wajda Thomas p.2, Paul p.66, Franz p.71, Thomas p.81, Paul p.85, Athanas p.97 — no second marriage of Franz (1798/99) in this book. Read 2026-11-20 (direct scan URL supplied by user).",
+      "title": "Marriage Franciscus Wajda × Veronica Zamečník, 25 Feb 1783, Kostelec no. 16 (marriages 1755–1865, book 7871, p. 71, scan 39): 'Wajda Franciscus honestus adolescens filius Wajda Thomae et honesta ancilla Veronica filia legitima Zamečník Pauli'; witnesses Georgius Doležel rusticus Kostelec, Joannes Wibiral quadrans Roštění. Groom index W (scan 126): Wajda Thomas p.2, Paul p.65, Franz p.71, Thomas p.74, Paul p.85, Athanas p.97 — no second marriage of Franz (1798/99) in this book. Read 2026-11-20 (direct scan URL supplied by user).",
       "type": "Parish marriage register",
       "parish": "Kostelec u Holešova",
       "date": "1783-02-25",
@@ -7072,7 +7939,7 @@
     },
     {
       "id": "S0082",
-      "title": "Marriage Thomas [Wajda] × Catharina, 12 Jul 1756, Kostelec (book 7871, p. 2, scan 4): 'Adolescens Thomas filius post defunctum Georgium Wa…(?) rusticum Kostelecio cum virgine Catharina filia Mathiae Matusa(?) Ludi-Rectoris Kostelecio'; witnesses Georgius Schiska, Joannes Mlčák(?), rustici. Groom's surname obscured by ink bleed-through — identified as Wajda by the groom index ('Wajda Thomas p. 2'). Bride's surname reading uncertain. Read 2026-11-20.",
+      "title": "Marriage Thomas [Wajda] × Catharina, 12 Jul 1756, Kostelec (book 7871, p. 2, scan 4): 'Adolescens Thomas filius post defunctum Georgium Wa…(?) rusticum Kostelecio cum virgine Catharina filia Mathiae Matura Ludi-Rectoris Kostelecio'; witnesses Georgius Schiska, Joannes Mlčák(?), rustici. Groom's surname obscured by ink bleed-through — identified as Wajda by the groom index ('Wajda Thomas p. 2'). Read 2026-11-20.",
       "type": "Parish marriage register",
       "parish": "Kostelec u Holešova",
       "date": "1756-07-12",
@@ -7081,11 +7948,11 @@
       "local_image": "media/vajda/mza_7871_004_thomas_wajda_catharina_1756.jpg",
       "reliability": "high",
       "priority": "primary",
-      "notes": "Direct scan 4 URL supplied and confirmed by user; Thomas–Catharina entry visible on 12 July."
+      "notes": "Direct scan 4 URL supplied and confirmed by user; Thomas–Catharina entry visible on 12 July. Bride's surname re-read 2026-12-28 as Matura (earlier 'Matusa(?)'): the letter is a long r, and S0148 has 'Catharina nata Matturin'."
     },
     {
       "id": "S0083",
-      "title": "Thomas Wajda death, Oct 1790 (day 13?), Kostelec no. 10 (deaths 1755–1847, book 7883, fol. 153, scan 78): 'Thomas Wajda, Inmann, ein armer Mann'; age blotted (6x?); cause read 'an Schlagfluss'(?). Index W (scan 184) lists him at fol. 15[3]. Read 2026-11-20 (URL image code inferred; open book 8883 scan 78).",
+      "title": "Thomas Wajda death, Oct 1790 (day 13?), Kostelec no. 16 (deaths 1755–1847, book 7883, fol. 153, scan 78): 'Thomas Wajda, Inmann, ein armer Mann'; age blotted, probably 63; cause 'An Unglücksfall' (accident). Index W (scan 184) lists him at fol. 15[3]. Read 2026-11-20 (URL image code inferred; open book 8883 scan 78).",
       "type": "Parish death register",
       "parish": "Kostelec u Holešova",
       "date": "1790-10",
@@ -7094,7 +7961,7 @@
       "local_image": "media/vajda/mza_7883_078_thomas_wajda_death_1790.jpg",
       "reliability": "high",
       "priority": "primary",
-      "notes": "Correct direct scan URL supplied by user: B06190, scan 78."
+      "notes": "Correct direct scan URL supplied by user: B06190, scan 78. Re-read 2026-12-28 from the saved crop: the house number is 16 (the second digit has the long upper loop of a 6), earlier read as 10; the cause is 'An Unglücksfall', earlier read as 'an Schlagfluss'(?); the blotted age is probably 63, which gives a birth about 1727."
     },
     {
       "id": "S0084",
@@ -7708,7 +8575,449 @@
       "local_image": "media/barton/opava_2063_scan113_franz_barton_1832.png",
       "reliability": "high",
       "priority": "primary",
-      "notes": "Read 2026-12-28 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 1, inv. no. 2063, Mořkov N 1784–1846; open scan 113, right page; the year 1832 is in the page heading, second picture media/barton/opava_2063_scan113_top_1832.png). Born 30 Jul, baptised 31 Jul 1832 by the parish priest (Franz Till); house no. 57; boy, illegitimate; father's column empty. Mother: 'Marianna, Tochter des Joseph Barton, Häuslers.' Godparents: Joseph Mitschka, Häusler, and Marianna, of Andreas Konečný (?), Inwohnerin. Identification with František Bartoň (P0120) is probable, not stated: mother, her father, his occupation, the village and the missing father agree with S0126 and S0127, but he would have been 40 at the marriage of 17 Feb 1873, where the age is 39. The other candidate, Franz born 13 Jul 1843 at no. 141, would have been 29."
+      "notes": "Read 2026-12-28 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 1, inv. no. 2063, Mořkov N 1784–1846; open scan 113, right page; the year 1832 is in the page heading, second picture media/barton/opava_2063_scan113_top_1832.png). Born 30 Jul, baptised 31 Jul 1832 by the parish priest (Franz Till); house no. 57; boy, illegitimate; father's column empty. Mother: 'Marianna, Tochter des Joseph Barton, Häuslers.' Godparents: Joseph Mitschka, Häusler, and Marianna, of Andreas Konečný (?), Inwohnerin. Identification with František Bartoň (P0120) is probable, not stated: mother, her father, his occupation, the village and the missing father agree with S0126 and S0127, but he would have been 40 at the marriage of 17 Feb 1873, where the age is 39. The other candidate, Franz born 13 Jul 1843 at no. 141, would have been 29. Update 2026-12-29: the first marriage of František, 18 May 1858 (S0162), gives house no. 57 and the age 25, which fits this birth exactly; the identification is now very strong."
+    },
+    {
+      "id": "S0132",
+      "title": "Rosina Waidin death or burial, 3 Jul 1756, Kostelec, age 80 (book 7883, fol. 3, scan 3); relationship to Georg Wajda unknown",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1756-07-03",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00030.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00030.jp2",
+      "local_image": "media/vajda/mza_7883_scan003_rosina_waidin_1756.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened; reading confirmed by the user. Right page, headed 1756. '3tia July: Rosina Waidin Inquilina, Kostelecio; in eodem coemeterio Kostel[ec]; 80; Idem.' The entry does not say whether the date is of death or burial. No husband is named and she is not called a widow, so she is not linked to Georg (P0188) and not entered in the tree. By the stated age born about 1676, so very unlikely to be the mother of Thomas (birth estimated 1726–1736); she could be Georg's mother, an older relative, or his widow if Thomas had another mother (hypotheses only)."
+    },
+    {
+      "id": "S0133",
+      "title": "Elisabetha Waidin death or burial, March 1758 (day 27 or 24), Kostelec, age 61 (book 7883, fol. 17, scan 10); possibly the widow of Georg Wajda",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1758-03",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00100.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00100.jp2",
+      "local_image": "media/vajda/mza_7883_scan010_elisabetha_waidin_1758.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. '27(?): Elisabetha Waidin Inquilina, Kostelecio; in eodem coemeterio Kostel[ec]; 61; Idem.' Day: 24 as read by the user; 27 more likely by comparison with the clerk's other digits (his 4 has a crossbar, this digit has none). Month March read by the user from the page; it is not on the saved picture. Year: 'Anno 1758' opens fol. 15 (scan 9). The entry does not say whether the date is of death or burial. No husband is named and she is not called a widow. By the stated age born about 1697, so about 29–39 at the estimated birth of Thomas (1726–1736): she could be Georg's (P0188) widow and Thomas's mother, but this is a hypothesis; Paul Wajda was also a lodger in Kostelec. Not entered in the tree."
+    },
+    {
+      "id": "S0134",
+      "title": "Wenceslaus Waida, infant son of Paul Waida, death or burial 14 Jan 1757, Kostelec (book 7883, fol. 6, scan 5); relationship of Paul to Georg Wajda unproven",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1757-01-14",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00050.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00050.jp2",
+      "local_image": "media/vajda/mza_7883_scan005_wenceslaus_waida_1757.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page, headed 'Anno 1757, Januarius', third entry). '14: Infans Wenceslaus Pauli Waida Inquilini, Kostel[ec]; in eodem coemeterio Kostel[ec]; 1/2; Idem.' Age half a year, so born about mid-1756. The entry does not say whether the date is of death or burial. The father Paul Waida, lodger, is probably the Paulus Wajda, lodger, whose son was baptised 22 Apr 1764. Not entered in the tree: Paul is possibly a brother of Thomas, but no record names his father. Update 2026-12-28: the marriage of 29 Sep 1755 (S0161) names Paul's father, the late Georg Waida of Kostelec; Paul is now in the tree as P0272."
+    },
+    {
+      "id": "S0135",
+      "title": "Marriage Paul Wajda, widower × Anna, widow of Johann Ruschikwas, 12 Oct 1780, Kostelec (book 7871, p. 65, scan 36); Paul's father not named",
+      "type": "Parish marriage register",
+      "parish": "Kostelec u Holešova",
+      "date": "1780-10-12",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00360.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00360.jp2",
+      "local_image": "media/vajda/mza_7871_scan036_paul_wajda_anna_1780.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page, last entry). '[Octobri] 12: Idem [Franciscus Kučera, capellanus localis]; honest[us] Viduus Wajda Paulus et honest[a] Vidua Anna def[uncti] Ruschikwas Joannis; testes Zamečnik Martinus quad[rans?] et Schischka Antonius rusticus; Cath.; Kostelecio; 16.' Year 1780: the facing page closes with a note of 31 Dec 1780, followed by 'Anno 1781'. The column headed 'Num Domus' shows 16 in all three entries on this page, including one from Roštění, so it is not used as evidence that Paul lived at the Wajda farm no. 16. As a widower he is probably the lodger Paul of S0134 (child in 1756) and of the baptism of 22 Apr 1764. No father is named, so a relationship to Georg (P0188) or Thomas stays unproven. Not entered in the tree. Update 2026-12-28: the marriage of 29 Sep 1755 (S0161) names Paul's father, the late Georg Waida of Kostelec; Paul is now in the tree as P0272, probably the man of this entry."
+    },
+    {
+      "id": "S0136",
+      "title": "Marriage Paul Wayda, retired farmer (Ausgedingler), widower, 66 × Katharina, widow of Paul Wymietalek(?), 30 Sep 1793, Kostelec no. 16 (book 7871, p. 86, scan 46); probably a brother of Thomas Wajda",
+      "type": "Parish marriage register",
+      "parish": "Kostelec u Holešova",
+      "date": "1793-09-30",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00460.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00460.jp2",
+      "local_image": "media/vajda/mza_7871_scan046_paul_wayda_katharina_1793.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, year 1793). 'September 30, Ignatz von Paburg(?) Lokalkaplan; 16; Paul Wayda Ausgedingler von da; [Catholic]; 66; [widower]. Katharina nach dem Paul Wymietalek(?) hinterbliebene Witwe von Rosstienij(?); [Catholic]; 49; [widow]. Karl Odložilik, Bauer von da; Johann Waczlawik, Potsetker von da.' House numbers vary on this page and 16 was compared with the digits of 12 and 77 around it. No. 16 was then the farm of Franz Wajda, son of Thomas (S0084–S0088). By the stated age Paul was born about 1727, so of Thomas's generation; probably the widower of S0135 and the lodger of S0134. Living in retirement at the farm of Thomas's son supports Paul being Thomas's brother and so a son of Georg (P0188), but no record states it. Not entered in the tree. Update 2026-12-28: the marriage of 29 Sep 1755 (S0161) names Paul's father, the late Georg Waida of Kostelec; Paul is now in the tree as P0272, probably the man of this entry."
+    },
+    {
+      "id": "S0137",
+      "title": "Luzina Wayda, daughter of Franz Wayda, farmer, death 5 Oct 1799, Kostelec no. 16, aged 9 months 3 days (book 7883, fol. 179, scan 91)",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1799-10-05",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00910.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00910.jp2",
+      "local_image": "media/vajda/mza_7883_scan091_luzina_wayda_1799.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, headed 1799). 'October 5.; derselbe; 16; Luzina Tochter des Frantz Wayda Bauer; [Catholic, female]; 9 [months] 3 [days]; Stick(?)kartar.' (cause of death read uncertainly, probably Stickkatarrh). The age counts back to 2 Jan 1799, the date of the baptism in S0080 (first name read there as 'Rosina(?)'), so this is P0185."
+    },
+    {
+      "id": "S0138",
+      "title": "Paul Wayda, beggar (Bettler), death 23 Apr 1799, Kostelec no. 16, aged 65 (book 7883, fol. 178, scan 91); probably a brother of Thomas Wajda",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1799-04-23",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00910.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00910.jp2",
+      "local_image": "media/vajda/mza_7883_scan091_paul_wayda_1799.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page, part headed 'Im Jahre 1799'). 'Aprilis 23.; derselbe; derselbe; 16; Wayda Paul Bettler; [Catholic, male]; 65; Wassersucht' (dropsy). Probably the Paul who married in 1793 as Ausgedingler at the same house (S0136). The ages disagree: 65 here gives a birth about 1734, 66 in 1793 gives about 1727. He died in the house of Franz, son of Thomas, but no relationship is stated. Not entered in the tree. Update 2026-12-28: the marriage of 29 Sep 1755 (S0161) names Paul's father, the late Georg Waida of Kostelec; Paul is now in the tree as P0272, probably the man of this entry."
+    },
+    {
+      "id": "S0139",
+      "title": "Veronika, wife of Franz Wayda, farmer, death 15 Oct 1797, Kostelec no. 16, aged 36 (book 7883, fol. 176, scan 90)",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1797-10-15",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00900.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00900.jp2",
+      "local_image": "media/vajda/mza_7883_scan090_veronika_wayda_1797.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page, headed 1797). 'October 15.; Thomas Gelinek Lokalkapl.; derselbe; 16; Veronika Eheweib des Frantz Wayda Bauer; [Catholic, female]; 36; Innerlicher Brand' (internal inflammation). First wife of Franz (P0183). She died shortly after the birth of Josef (S0078)."
+    },
+    {
+      "id": "S0140",
+      "title": "Josef, son of Franz Wayda, farmer, death 16 Nov 1797, Kostelec no. 16, aged 2 months (book 7883, fol. 176, scan 90)",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1797-11-16",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00900.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00900.jp2",
+      "local_image": "media/vajda/mza_7883_scan090_josef_wayda_1797.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page, headed 1797; the row stands between the headings November and December). '16.; derselbe; 16; Joseph Sohn des Frantz Wayda Bauer; [Catholic, male]; 2 [months]; Abzerung' (wasting). The baptism is S0078."
+    },
+    {
+      "id": "S0141",
+      "title": "Johanna, child of Franz Wayda, farmer, death 9 May 1794, Kostelec no. 16, aged 1 year 3 days, smallpox (book 7883, fol. 168, scan 86)",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1794-05-09",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00860.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00860.jp2",
+      "local_image": "media/vajda/mza_7883_scan086_johanna_wayda_1794.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page; 1794 in the heading, and 'Im Jahre 1795' starts lower on the same page). 'Maji 9.; Ignatz von Paburg Lokalkapl.; 16; Johanna, Kind des Frantz Wayda Bauer von da; [Catholic, female]; 1 [year] – 3 [days]; Blattern' (smallpox). This is P0192, baptised 30 Mar 1793 (S0087); by that date she was 1 year, 1 month and 9 days old, so the stated age is slightly too low."
+    },
+    {
+      "id": "S0142",
+      "title": "Marriage Joseph Schimonda(?), 28 × Marina, 30, widow of Thomas Wayda, farmer, 24 Jan 1791, Kostelec no. 19 (book 7871, p. 84, scan 45); widow of Thomas Wajda (P0181), see S0143",
+      "type": "Parish marriage register",
+      "parish": "Kostelec u Holešova",
+      "date": "1791-01-24",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00450.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00450.jp2",
+      "local_image": "media/vajda/mza_7871_scan045_marina_widow_wayda_1791.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, 'Pro Anno 1791'). 'Januarius 24.; Ignatz von Paburg Administrator; 19(?); Joseph Schimonda(?); [Catholic]; 28; [single]. Marina Witwe nach dem Verstorbenen Thomas Wayda Bauer von da; [Catholic]; 30; [widow]. Joseph Schischka, Inwohner von da; Fabian Warzecha(?), Podsedker von da.' Thomas Wajda (P0181) died in October 1790, three months earlier; he had married Maryna, 24, on 22 June 1784 (S0143), which fits the age 30 here. She is entered as P0258."
+    },
+    {
+      "id": "S0143",
+      "title": "Marriage Thomas Wayda, farmer, widower, 51 × Maryna, 24, daughter of Jiřík Trefil, farmer of Roštění, 22 Jun 1784, Kostelec no. 16 (book 7871, p. 74, scan 40)",
+      "type": "Parish marriage register",
+      "parish": "Kostelec u Holešova",
+      "date": "1784-06-22",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00400.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8879?image=216000010-000253-003374-000000-007871-000000-00-B02884-00400.jp2",
+      "local_image": "media/vajda/mza_7871_scan040_thomas_wayda_maryna_1784.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, heading 'Dědina Kostelec od 1 January 1784'). 'Juny 22.; 16; Tomáš Wayda sedlák z Kostelce; [Catholic]; 51; [widower]. Maryna dcera Jiříka Trefila sedláka z Roštění; [Catholic]; 24; [single]. Jan Zavřel(?), podsedník(?) z Kostelce; Jan Odložilík, sedlák z Roštění. Franciscus Kominek, capellanus localis.' The house column varies on this page (23, 40, 16), so 16 is a real house number. Identified as Thomas Wajda (P0181): widower, farmer, no. 16, where he died in October 1790, and the groom index has no other Thomas besides his marriage of 1756. The bride fits Marina, 30, widow of Thomas Wayda, in January 1791 (S0142). The age 51 gives a birth about 1733; the blotted, probable 63 at his death gives about 1727. No father is named. The bride's surname is Trefil: compared on 2026-12-28 with the baptisms of her daughters (S0145–S0147) and with 'Georgius Trefil rusticus' of Roštění, a godfather in 1767 (book 7857, scan 47). Earlier the same day it was misread as 'Trasil(?)' and 'Trestil'; the long letter is an f."
+    },
+    {
+      "id": "S0144",
+      "title": "Death Kateřina, wife of Tomáš Wajda, farmer, 16 Mar 1784, Kostelec no. 16, aged 46 (book 7883, fol. 137, scan 70)",
+      "type": "Parish death register",
+      "parish": "Kostelec u Holešova",
+      "date": "1784-03-16",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00700.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8883?image=216000010-000253-003374-000000-007883-000000-00-B06190-00700.jp2",
+      "local_image": "media/vajda/mza_7883_scan070_katerina_wajdova_1784.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, heading 'Dědina Kostelec od 1 January 1784'). 'Martij 16.; 16; Kateřina manželka Tomáše Wajdy sedláka; [Catholic]; [female]; 46. Versehen und begraben von Frantz Kominek, Lokalkaplan des Orts.' She is Catharina (P0182), married 12 Jul 1756 (S0082). The age gives a birth about 1738. No cause of death is given. Thomas remarried on 22 June 1784 (S0143)."
+    },
+    {
+      "id": "S0145",
+      "title": "Baptism Marianna Wayda, 16 Aug 1785, Kostelec no. 16, daughter of Thomas Wayda, farmer, and Marina, daughter of Georg Trefil of Roštění (book 7857, p. 204, scan 103)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1785-08-16",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01030.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01030.jp2",
+      "local_image": "media/vajda/mza_7857_scan103_marianna_wayda_1785.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, heading 1785, month Augusti above the previous entry). '16. Idem [Frantz Kominek Lokalkaplan]; 16; Mariaanna; [Catholic]; [female]; [legitimate]. Thomas Wayda, Bauer; Marina, Tochter des Georg Trefil von Rosstenj. Wentzl Lochmann, Bauer von da; Barbara, sein Weib.' The births index (S0076) calls her Marina. The godparents are the couple of Franz's baptism in 1764."
+    },
+    {
+      "id": "S0146",
+      "title": "Baptism Johanna Wayda, 3 Sep 1787, Kostelec no. 16, daughter of Thomas Wayda, farmer, and Marina, daughter of Georg Trefil of Roštění (book 7857, p. 211, scan 107)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1787-09-03",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01070.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01070.jp2",
+      "local_image": "media/vajda/mza_7857_scan107_johanna_wayda_1787.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page, last entry but one). 'Septemb. 3, P. Benjamin Witzenberger; 16; Johanna; [Catholic]; [female]; [legitimate]. Thomas Wayda, Bauer; Marina, Tochter des Georg Trefil von Roschtenj. Wenzl Lochmann, Bauer; Barbara, sein Weib.' The day 3 is clear in the second, sharper picture. The year 1787 was read by the user in the page heading and fits p. 207 (June and July 1786) and p. 219 (July 1789)."
+    },
+    {
+      "id": "S0147",
+      "title": "Baptism Veronika Wayda, 3 Apr 1790, Kostelec no. 16, daughter of Thomas Wayda, farmer, and Marina, daughter of Georg Trefil of Roštění (book 7857, p. 222, scan 112)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1790-04-03",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01120.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-01120.jp2",
+      "local_image": "media/vajda/mza_7857_scan112_veronika_wayda_1790.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, heading 1790; the month April stands at the previous entry). '3. Idem [Frantz Kominek Lokalkaplan]; 16; Veronica; [Catholic]; [female]; [legitimate]. Thomas Wayda, Bauer; Marina, Tochter des Georg Trefil von Rosstenj. Wenzl Lochman, Bauer von da; Barbara, sein Weib. Hebamme Katharina Walkin, Nro 42.' Thomas died in October of the same year (S0083)."
+    },
+    {
+      "id": "S0148",
+      "title": "Baptism Anna Wajda, 7 Aug 1761, Kostelec, daughter of Thomas Wajda, farmer, and Catharina née Matturin (book 7857, p. 54, scan 28)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1761-08-07",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00280.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00280.jp2",
+      "local_image": "media/vajda/mza_7857_scan028_anna_wajda_1761.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, heading 1761). 'Augustus 7; Idem; Anna; Thomas Wajda rusticus, Catharina nata Matturin, Kostelecio; Wenceslaus Lochmann rusticus, Barbara uxor ejus, Kostelecio.' Matturin is the female form of Mattura (Matura). The births index (S0076) has only one Anna among Thomas's children, so she is P0194."
+    },
+    {
+      "id": "S0149",
+      "title": "Mathias Mattura, schoolmaster of Kostelec, and his wife Rosalia, godparents of Georg Mlčák(?), 13 May 1759, Kostelec (book 7857, p. 33, scan 18)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1759-05-13",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00180.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00180.jp2",
+      "local_image": "media/vajda/mza_7857_scan018_mathias_mattura_rosalia_1759.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, last entry). '13 Maji; Georgius; Joannes Mlčák(?) rusticus, Anna nata Ležatkin, Kostelecio; Mathias Mattura, Ludi-Rector Kostelecio, et uxor ejus Rosalia.' He is the father of Catharina (P0182), named with the same office at her marriage in 1756 (S0082). Rosalia was his wife in 1759; no record seen says that she was Catharina's mother, so she is not entered in the tree."
+    },
+    {
+      "id": "S0150",
+      "title": "Baptism Josef Waida, 5 Feb 1759, Roštění, son of Joseph Waida, farmer, and Anna née Eliasch (book 7857, p. 33, scan 18); relationship to Georg Wajda open",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1759-02-05",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00180.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00180.jp2",
+      "local_image": "media/vajda/mza_7857_scan018_josef_waida_rosteni_1759.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, first entry). '5ta Februarij, Ludovicus Ignatius Glöckel Capellanus; Josephus; Josephus Waida rusticus, Anna nata Eliaschin, Roshczenio; Paulus Nevřala(?) inquilinus et uxor ejus Anna, Roshczenio.' A Waida family of farmers in Roštění, in the same parish, at the time of Thomas and Paul in Kostelec. No relationship is stated. Not entered in the tree. Checked again 2026-12-28 because a Laida family of farmers lived in Roštění (S0161): the crop has a W, Waida."
+    },
+    {
+      "id": "S0151",
+      "title": "Baptism Barbara Waida, 11 Jun 1759, Kostelec, daughter of Thomas Waida, farmer, and Catharina née Matturin (book 7857, p. 34, scan 19)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1759-06-11",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00190.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00190.jp2",
+      "local_image": "media/vajda/mza_7857_scan019_barbara_waida_1759.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (left page, heading 1759, month Junius two entries above). '11; Idem [Ludovicus Ignatius Glöckel, Capellanus]; Barbara; Thomas Waida rusticus, Catharina nata Matturin, Kostelecio; Wenceslaus Lochmann rusticus et uxor ejus Barbara, Kostelecio.' The births index (S0076) has only one Barbara among Thomas's children, so she is P0196."
+    },
+    {
+      "id": "S0152",
+      "title": "Baptism Johann Waida, 30 Jun 1757, Kostelec, son of Thomas Waida, farmer, and Catharina née Maturin (book 7857, p. 16, scan 10)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1757-06-30",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00100.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00100.jp2",
+      "local_image": "media/vajda/mza_7857_scan010_johann_waida_1757.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Left page, year 1757, month Junius in the heading. '30; Idem [Ludovicus Glöckel, Capellanus]; Joannes; Thomas Waida rusticus, Catharina nata Maturin, Kostelecio; Wenceslaus Lochmann inquilinus et uxor ejus Barbara, Kostelecio.' First child of the marriage of 12 July 1756 (S0082)."
+    },
+    {
+      "id": "S0153",
+      "title": "Baptism Johanna Wayda, 25 Mar 1766, Kostelec, daughter of Thomas Wayda, farmer, and Catharina (book 7857, p. 86, scan 44)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1766-03-25",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00440.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00440.jp2",
+      "local_image": "media/vajda/mza_7857_scan044_johanna_wayda_1766.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Right page, 'Anno 1766', month Martii two entries above. '25 dito; Idem [Georgius Witisk(?), Capellanus loci]; Johanna; Thomas Wayda rusticus, Catharina, Kostelecio; Wenceslaus Lochmann rusticus, Barbara uxor ejus, Kostelecio.'"
+    },
+    {
+      "id": "S0154",
+      "title": "Baptism Johanna Wajda, 22 Nov 1767, Kostelec, daughter of Thomas Wajda, farmer, and Catharina (book 7857, p. 93, scan 48)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1767-11-22",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00480.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00480.jp2",
+      "local_image": "media/vajda/mza_7857_scan048_johanna_wajda_1767.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Left page, 'Anno 1767', month November five entries above. '22; Idem [Georgius Witisk(?), Capellanus]; Johanna; Thomas Wajda rusticus, Catharina, Kostelecio; Wenceslaus Lochmann p.t. Consul, Barbara uxor ejus, Kostelecio.' 'p.t. Consul' means that the godfather was then a village councillor."
+    },
+    {
+      "id": "S0155",
+      "title": "Baptism Katharina Wajda, 16 Jul 1769, Kostelec, daughter of Thomas Wajda, farmer, and Catharina (book 7857, p. 102, scan 52)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1769-07-16",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00520.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00520.jp2",
+      "local_image": "media/vajda/mza_7857_scan052_katharina_wajda_1769.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Left page, 'Anno 1769', month Julii three entries above. '16; Idem [Georgius Witisk(?), Capellanus]; Catharina; Thomas Wajda rusticus, Catharina, Kostelecio; Wenceslaus Lochmann p.t. Consul, Barbara uxor ejus, abinde.'"
+    },
+    {
+      "id": "S0156",
+      "title": "Baptism Eva Veronica Wayda, 24 Dec 1771, Kostelec no. 16, daughter of Thomas Wayda, farmer, and Catharina (book 7857, p. 115, scan 58)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1771-12-24",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00580.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00580.jp2",
+      "local_image": "media/vajda/mza_7857_scan058_eva_wajda_1771.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Right page, 1771, 'In Mense Decembri'. '24; Idem [Georgius Witisk(?), Capellanus loci]; Eva Veronica; Wayda Thomas rusticus, Catharina; Wenceslaus Lochmann p.t. Consul, Barbara uxor ejus, Kostelecio; Catholici; Kostelecio 16.' House no. 16 is written in the entry: the earliest record seen that places Thomas there."
+    },
+    {
+      "id": "S0157",
+      "title": "Baptism Peter Wayda, 2 Jul 1774, Kostelec no. 16, son of Thomas Wayda, farmer, and Catharina (book 7857, p. 129, scan 65)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1774-07-02",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00650.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00650.jp2",
+      "local_image": "media/vajda/mza_7857_scan065_peter_wayda_1774.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Right page, 1774, 'In Julio'. '2; Idem [Georgius Witisk(?), Capellanus loci]; Petrus; Wayda Thomas rusticus, Catharina; Wenc. Lochmann, Barbara uxor ejus, Kostelecio; Kostelecio 16.' The Petrus in the next row, 9 July, is a son of Wenceslaus Pospischilik of Roštění."
+    },
+    {
+      "id": "S0158",
+      "title": "Baptism Apolonia Vayda, 8 Feb 1776, Kostelec, daughter of Thomas Vayda, farmer, and Catharina (book 7857, p. 139, scan 71)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1776-02-08",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00710.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00710.jp2",
+      "local_image": "media/vajda/mza_7857_scan071_apolonia_wayda_1776.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Left page, 1776, 'In Februario', first entry. '8va, Capellanus loci; Apolonia; Vayda Thomas rusticus, Catharina; Lochman Venceslaus rusticus, Barbara ejus uxor, Kostelecio; Kostelecio 1[6](?).' The second digit of the house number is in the fold. The number 139 is used twice: for this page and for the page before it (scan 70, right)."
+    },
+    {
+      "id": "S0159",
+      "title": "Baptism Wenzl Wayda, 17 Sep 1778, Kostelec no. 16, son of Thomas Wayda, farmer, and Catharina née Maturin (book 7857, p. 157, scan 80)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1778-09-17",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00800.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00800.jp2",
+      "local_image": "media/vajda/mza_7857_scan080_wenzl_wayda_1778.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Left page, 1778, month '7bris' (September) two entries above. '17; Idem [Nepomucenus Langosch, Capellanus localis]; Venceslaus; Wayda Thomas rusticus, Catharina nata Maturin; Lochmann Wenceslaus rusticus et uxor ejus Barbara, Kostelecio; Kostellecio 16.'"
+    },
+    {
+      "id": "S0160",
+      "title": "Baptism Martin Wajda, 30 Oct 1781, Kostelec, son of Thomas Wajda, farmer, and Catharina (book 7857, p. 181, scan 92)",
+      "type": "Parish birth/baptism register",
+      "parish": "Kostelec u Holešova",
+      "date": "1781-10-30",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00920.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8870?image=216000010-000253-003374-000000-007857-000000-00-B04902-00920.jp2",
+      "local_image": "media/vajda/mza_7857_scan092_martin_wajda_1781.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened. Left page, 1781. 'dito [30]; Idem [Franciscus Kučera, Capellanus localis]; Martinus; Wajda Thomas rusticus, M: Catharina; Lochman Wenceslaus rusticus et Barbara uxor ejus; Cath.; Kostelecio 1[6](?).' The month is not written on this page: the entry stands directly before the heading Novembri, so October. The second digit of the house number is in the fold."
+    },
+    {
+      "id": "S0161",
+      "title": "Marriage Paul Waida, son of the late Georg Waida of Kostelec × Veronika, daughter of the late Wenzl Gelinek of Roštění, 29 Sep 1755 (Holešov marriages 1749–1783, book 7590, p. 91, scan 46)",
+      "type": "Parish marriage register",
+      "parish": "Holešov",
+      "date": "1755-09-29",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/8727?image=216000010-000253-003374-000000-007590-000000-00-B04882-00460.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/8727?image=216000010-000253-003374-000000-007590-000000-00-B04882-00460.jp2",
+      "local_image": "media/vajda/mza_7590_scan046_paul_waida_veronika_1755.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-28 from the page the user opened (right page, fifth entry, month September; year from the heading 'Anno 1755' on scan 43). '29: Adolescens Paulus filius post def[un]ctum Georgium Waida Kostelecio Rusticus(?), cum Virgine Veronica filia post def[un]ctum Wenceslaum Gelinek Rustic[um](?) Roshcz[enio]; [witnesses] Wenceslaus Zaoral, Joannes Zaoral, Rustici ambo Kostelecio; Idem [Georgius Loska, cooperator].' It is not clear whether 'rusticus' (farmer) belongs to Paul or to his father. A later pencil note in the margin seems to read 'Laida neb Waida(?)'. The ink has W: same letter as in 'Wenceslaus', different from the L of 'Georgy Laida' of Roštění one entry above. Georg is identified with P0188 by name, village and being dead before Thomas's marriage of 12 July 1756 (S0082). No record calls Paul and Thomas brothers."
+    },
+    {
+      "id": "S0162",
+      "title": "Franz Barton + Marianna Görik née Gerzabek marriage 18 May 1858, Mořkov no. 57 (scan 30); first marriage of František Bartoň",
+      "type": "Parish marriage register",
+      "parish": "Mořkov",
+      "date": "1858-05-18",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be8737d4-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be8737d4-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2067_scan30_franz_barton_marianna_1858.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-29 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 5, inv. no. 2067, Mořkov O 1845–1877, no index; open scan 30, right page). '1858 Mai 18; 57; Augustin Petrasch, Pfarrer. Barton Franz, Taglöhner in Murk, Sohn der Mariana Barton, geb. Jos. Barton, Häuslers Tochter aus Murk; 25; [single]. Marianna Görik, Witwe nach Jos. Görik, Häusler, Tochter des Georg Gerzabek, Häuslers in Murk, und dessen Eheweibes Anna, geb. Martin Czernoch, Häuslers in Murk; 29; [widow]. Josef Neusser, Kirchendiener in Seitend[or]f; Math. Neusser, Häusler in Seitendorf.' Marriage consent of 2 May 1858, parish archive Fach II, Fasc. 858 no. 10. Identified with František (P0120): the mother, her father, his occupation and the village agree with S0126 and S0127, where he is a widower. It also supports the baptism S0131: the same house no. 57, and a child born 30 Jul 1832 was 25 on this day. The mother's father is not marked as dead."
+    },
+    {
+      "id": "S0163",
+      "title": "Josef Barton + Anna Wrbitza(?) marriage 27 Feb 1843, Mořkov no. 57 (scan 46); groom probably a brother of František Bartoň's mother Marianna",
+      "type": "Parish marriage register",
+      "parish": "Mořkov",
+      "date": "1843-02-27",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be873766-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be873766-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2066_scan46_josef_barton_no57_1843.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-29 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 4, inv. no. 2066, Mořkov O 1784–1844; open scan 46, left page, last entry). '1843 Februar 27; Franz Till, Pfarrer; 57; Joseph Barton, Häusler allda, Sohn des † Joseph Barton, Häuslers, und der † Marianna Czernoch; [Catholic]; 26; [single]. 95; Anna, Tochter des † Franz Wrbitza(?), Schmid allda, und der † Anna Kyssely; 24; [single].' Witnesses Franz Czernoch and Johann Görik (rest not on the picture). House no. 57 is where Franz (P0120) was born in 1832 to Marianna, daughter of Joseph Barton, cottager (S0131), and where he married in 1858 (S0162). So the late Joseph Barton and Marianna née Czernoch are probably also the parents of Marianna (P0255); no record seen states it. This Joseph the elder was dead by 27 Feb 1843, while Josef Bartoň of no. 140 (P0122), son of a Johann, is not marked as dead on 27 Apr 1843 (S0130): they were two different men."
+    },
+    {
+      "id": "S0164",
+      "title": "Josef Barton + Marianna Görig (Geryk) marriage 2 Aug 1842, Mořkov nos. 91/140 (p. 85, scan 44)",
+      "type": "Parish marriage register",
+      "parish": "Mořkov",
+      "date": "1842-08-02",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be873766-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be873766-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2066_scan44_josef_barton_marianna_gorig_1842.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-29 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 4, inv. no. 2066, Mořkov O 1784–1844; open scan 44, right page 85, year 1842 in the heading). 'Den 2ten August; Franz Till, Pfarrer; 91; Barton Joseph, Innwohner allda, Sohn nach Johann Barton, Häusler, und der Susanna geb. Barton, Häuslerstochter allda; [Catholic]; 26; [single]. 140; Görig Marianna, Tochter nach Joseph Görig, Häusler, und der Rosina geb. Kysely, Häuslerstochter allda; [Catholic]; 22; [single]. Johann Czernoch, Häusler; Joseph Kysely, Häusler, beide von hier. Mit obervormundschaftl. Bewilligung.' Identified with P0122 and P0252: names, both fathers and house no. 140 agree with the baptism of their daughter on 27 Apr 1843 (S0130). Contradiction: the bride's mother is Rosina née Kysely here, but née Mička in S0127 and S0129 and roughly 'Mučzka' in S0130; a witness is a Joseph Kysely. Not resolved; P0257 stays as Mička."
+    },
+    {
+      "id": "S0165",
+      "title": "Johann, son of Andreas Barton + Susanna, daughter of the late Johann Czernoch, marriage 27 Sep 1804, Mořkov no. 91 (p. 27(?), scan 15); probably the parents of Josef Bartoň",
+      "type": "Parish marriage register",
+      "parish": "Mořkov",
+      "date": "1804-09-27",
+      "archive_url": "https://digi.archives.cz/da/permalink?xid=be873766-f13c-102f-8255-0050568c0263",
+      "image_url": "https://digi.archives.cz/da/permalink?xid=be873766-f13c-102f-8255-0050568c0263",
+      "local_image": "media/barton/opava_2066_scan15_johann_barton_susanna_1804.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2026-12-29 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 4, inv. no. 2066, Mořkov O 1784–1844; open scan 15, right page; year 1804 in the heading, month September from the entries above). 'Den 27ten d[ett]o; Vinzenz Ottopal, Pfarrer; 91; Johann des Andreas Barton Häuslers Sohn; 27; [single]. Susanna nach Johann Czernoch Häuslers Tochter; 22; [single]. Joseph Kissely, Bauer; Johann Görig, Bauer, beyde von Murk.' Probably Johann (P0256) and Susanna (P0278), parents of Josef (P0122): both first names, the occupation and house no. 91, where Josef lived in 1842 (S0164). Against it: S0164 calls Josef's mother 'Susanna geb. Barton'; that may be a clerk's error (married name for maiden name) or another couple. Not entered in the tree: Andreas Barton would be Johann's father. The baptism of Josef, about 1816, should decide."
     }
   ]
 }
