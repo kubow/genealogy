@@ -2592,7 +2592,7 @@
       "sex": "M",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Died before 1848. Alive on 17 Dec 1836 as far as S0166 shows (not marked as dead). Son of Nikolaus Novosad of the Želechovice pasekas; no Novosad stands in the Mladcová births index before fol. 61 (1836), so he probably moved to Mladcová as an adult. Married first on 4 Feb 1800, very young (17 in the entry, 15 by his baptism), Marina Žaludek of Želechovice (S0189); in S0167 (1838) a retired farmer Joseph Nowosad of Mladcová no. 35 has a grown son Joseph by Mariana 'Haladek(?)', probably the same woman. The son is not linked. Baptism S0186: 22 Oct 1784, no. 106, son of Nikolaus and Anna, the same house as in 1819 (S0185). The other Joseph Nowosad in the index (July 1788, p. 17) is a son of Martin and Elisabetha, so he is ruled out. Married second Rosina Doležal between 18 Mar 1814, when Marina died (S0194), and 9 Jun 1816 (S0192).",
+      "notes": "Died before 1848. Alive on 17 Dec 1836 as far as S0166 shows (not marked as dead). Son of Nikolaus Novosad of the Želechovice pasekas; no Novosad stands in the Mladcová births index before fol. 61 (1836), so he probably moved to Mladcová as an adult. Married first on 4 Feb 1800, very young (17 in the entry, 15 by his baptism), Marina Žaludek of Želechovice (S0189); in S0167 (1838) a retired farmer Joseph Nowosad of Mladcová no. 35 has a grown son Joseph by Mariana 'Haladek(?)', probably the same woman. The son is linked as probable (P0341). Baptism S0186: 22 Oct 1784, no. 106, son of Nikolaus and Anna, the same house as in 1819 (S0185). The other Joseph Nowosad in the index (July 1788, p. 17) is a son of Martin and Elisabetha, so he is ruled out. Married second Rosina Doležal between 18 Mar 1814, when Marina died (S0194), and 9 Jun 1816 (S0192).",
       "birth_surname": "Novosad",
       "married_surname": "",
       "facts": [
@@ -4460,11 +4460,11 @@
       "sex": "M",
       "birth_surname": "Bartoň",
       "married_surname": "",
-      "birth_date": "",
+      "birth_date": "c. 1777 (age 27 in September 1804; probable)",
       "birth_place": "",
       "death_date": "",
       "death_place": "",
-      "father": "",
+      "father": "P0343",
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
@@ -4472,7 +4472,7 @@
       "aliases": [
         "Barton"
       ],
-      "notes": "Cottager (Häusler); father of Josef Bartoň (P0122); dead by 27 Apr 1843 (S0130). Wife Susanna née Bartoň (P0278, S0164); he was dead by 2 Aug 1842. Possibly the Johann, 27, son of Andreas Barton, cottager, who married Susanna Czernoch at no. 91 on 27 Sep 1804 (S0165); the bride's surname disagrees with S0164, so not linked."
+      "notes": "Cottager (Häusler); father of Josef Bartoň (P0122); dead by 27 Apr 1843 (S0130). Wife Susanna née Bartoň (P0278, S0164); he was dead by 2 Aug 1842. Probably the Johann, 27, son of Andreas Barton, cottager, who married Susanna Czernoch at no. 91 on 27 Sep 1804 (S0165); the bride's surname disagrees with S0164. Father linked as probable (P0343) by the user's decision, 2027-01-01."
     },
     {
       "id": "P0257",
@@ -4968,7 +4968,7 @@
       "sex": "F",
       "birth_surname": "Bartoňová",
       "married_surname": "Bartoňová",
-      "birth_date": "",
+      "birth_date": "c. 1782 (age 22 in September 1804; probable)",
       "death_date": "",
       "birth_place": "",
       "death_place": "",
@@ -4976,7 +4976,7 @@
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Wife of Johann Bartoň, cottager (P0256), and mother of Josef (P0122); born Bartoň, a cottager's daughter of Mořkov (S0164). Her father is not named; kinship with her husband is unknown. Possibly the Susanna Czernoch, 22, who married Johann Barton at no. 91 on 27 Sep 1804 (S0165): then 'geb. Barton' in S0164 would be an error.",
+      "notes": "Wife of Johann Bartoň, cottager (P0256), and mother of Josef (P0122); born Bartoň, a cottager's daughter of Mořkov (S0164). Her father is not named; kinship with her husband is unknown. Probably the Susanna Czernoch, 22, who married Johann Barton at no. 91 on 27 Sep 1804 (S0165): then 'geb. Barton' in S0164 would be an error.",
       "facts": [
         {
           "type": "family",
@@ -5046,15 +5046,15 @@
       "sex": "M",
       "birth_surname": "Novosad",
       "married_surname": "",
-      "birth_date": "",
+      "birth_date": "1746-12-01",
       "death_date": "before 1813-07-15 († per S0191)",
-      "birth_place": "",
+      "birth_place": "Želechovice nad Dřevnicí",
       "death_place": "",
       "father": "P0318",
-      "mother": "",
+      "mother": "P0324",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Father of Josef Novosad (P0174). Probably alive on 27 Jan 1807, not marked as dead at his daughter's marriage (S0187). Dead before 15 Jul 1813, when his daughter Veronika had a child baptised (S0191). His death is not in the Želechovice deaths 5024: not in index N (1784–1867), and the pages from January 1807 to July 1813 were read. His widow Anna died in no. 106 on 18 Sep 1826, aged 78 (S0200). Married Anna Martisch on 8 Nov 1778 as a bachelor; son of Franz (S0203).",
+      "notes": "Father of Josef Novosad (P0174). Probably alive on 27 Jan 1807, not marked as dead at his daughter's marriage (S0187). Dead before 15 Jul 1813, when his daughter Veronika had a child baptised (S0191). His death is not in the Želechovice deaths 5024: not in index N (1784–1867), and the pages from January 1807 to July 1813 were read. His widow Anna died in no. 106 on 18 Sep 1826, aged 78 (S0200). Married Anna Martisch on 8 Nov 1778 as a bachelor; son of Franz (S0203). Probable baptism: 1 Dec 1746, son of Franz Novosad and Anna of Želechovice (S0219). Name, father and village agree with the marriage of 1778, where he would be 31; no record states that it is the same Nikolaus, but no other Nikolaus Novosad was found among the Želechovice baptisms from February 1747 to December 1749, and he is not among the deaths to the end of 1749.",
       "aliases": [
         "Nowosad",
         "Mikuláš"
@@ -5100,7 +5100,7 @@
       "mother": "P0323",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Wife of Nikolaus Novosad, mother of Josef (P0174). Surname Martisch in 1784 ('Martischin', S0186) and in 1836 (S0166, first read as Martinetz(?)). Died suddenly of a stroke ('Blutschlag') as a widow, aged 78, in the house of her son (S0200). Married on 8 Nov 1778 (S0203). Two possible baptisms with the same parents: Anna Theresia on 17 Oct 1753 (S0210; she would be 72 at death), and Anna on 1 Aug 1750, Želechovice, daughter of Johann Martisch and Elisabetha (S0207). She would be 76, not 78, at death; an older sister of the same name is not excluded, as births before March 1750 (Zlín book 4154) are not read.",
+      "notes": "Wife of Nikolaus Novosad, mother of Josef (P0174). Surname Martisch in 1784 ('Martischin', S0186) and in 1836 (S0166, first read as Martinetz(?)). Died suddenly of a stroke ('Blutschlag') as a widow, aged 78, in the house of her son (S0200). Married on 8 Nov 1778 (S0203). Two possible baptisms with the same parents: Anna Theresia on 17 Oct 1753 (S0210; she would be 72 at death), and Anna on 1 Aug 1750, Želechovice, daughter of Johann Martisch and Elisabetha (S0207). She would be 76, not 78, at death; no older sister of the same name was found in the Želechovice baptisms from 1744 to December 1749 (Zlín book 4154), so the age at death is probably about two years too high.",
       "aliases": [
         "Martischin"
       ]
@@ -5119,7 +5119,7 @@
       "mother": "",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Father of Rosina, wife of Josef Novosad. Farmer in Lípa: 'Lippa' is confirmed by S0059 (1848). A Thomas Doležal, farmer in Lípa, was dead before 8 Feb 1803, when his widow Veronika, 24, married again (S0188); possibly the same man with a second wife, not proved. A Thomas Doležal, son of Matthias, Lípa no. 6, married Katharina Kraiča on 31 Jan 1780 (S0205): possibly the same man with an earlier wife, not proved.",
+      "notes": "Father of Rosina, wife of Josef Novosad. Farmer in Lípa: 'Lippa' is confirmed by S0059 (1848). A Thomas Doležal, farmer in Lípa, was dead before 8 Feb 1803, when his widow Veronika, 24, married again (S0188); possibly the same man with a second wife, not proved. A Thomas Doležal, son of Matthias, Lípa no. 6, married Katharina Kraiča on 31 Jan 1780 (S0205): possibly the same man with an earlier wife, not proved. That groom was probably baptised on 19 Dec 1756, son of Matthias, farmer in Lípa, and Anna (S0212).",
       "facts": [
         {
           "type": "occupation",
@@ -5905,18 +5905,19 @@
       "death_date": "",
       "birth_place": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0327",
+      "mother": "P0332",
       "sex": "M",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Father of Nikolaus Novosad (P0281), named in his son's marriage of 1778 (S0203) without 'def.', so probably alive then. Other Novosad families lived in the Želechovice pasekas (Wenzel, Passeker, 1779); no relationship is stated. Probably also the father of Anna, married on 16 Jan 1780, again without 'def.' (S0204). Probably also the father of Martin, married on 20 Jan 1782, again without 'def.' (S0206). His wife in July 1752 was Anna (S0208, P0324), if it is the same Franz. Also the father of Josef, baptised on 5 Dec 1754 (S0211, P0325).",
+      "notes": "Father of Nikolaus Novosad (P0281), named in his son's marriage of 1778 (S0203) without 'def.', so probably alive then. Other Novosad families lived in the Želechovice pasekas (Wenzel, Passeker, 1779); no relationship is stated. Probably also the father of Anna, married on 16 Jan 1780, again without 'def.' (S0204). Probably also the father of Martin, married on 20 Jan 1782, again without 'def.' (S0206). His wife in July 1752 was Anna (S0208, P0324), if it is the same Franz. Also the father of Josef, baptised on 5 Dec 1754 (S0211, P0325). Also the father of Rosina, baptised on 7 Apr 1758 (S0213, P0326); there he is called passecarius. Martin Mareček of Želechovice was dead by Dec 1754 (S0211), and his widow Rosina was godmother to children of Franz Novosad and Anna in 1754 and 1758 (S0211, S0213). Josef Mareček, son of the late Martin, married Anna, daughter of Franz Novosad, in 1780 (S0204). If it is the same Martin, this supports that the Franz of the baptisms and the Franz of the marriages are one man. Married Anna Bedřichová on 10 Nov 1743 as a bachelor, son of the late Wenzel Novosad of Želechovice (S0214); the identity rests on the names and the village. Mother Catharina (P0332) is probable only: wife of Wenzel Novosad in 1726 and 1728 (S0227, S0230).",
       "birth_surname": "Novosad",
       "married_surname": "",
       "aliases": [
         "Nowosad",
         "Franciscus",
-        "František"
+        "František",
+        "Novosadek"
       ],
       "facts": [
         {
@@ -5934,26 +5935,35 @@
           "place": "Želechovice nad Dřevnicí",
           "source_id": "S0211",
           "evidence": "Baptism of his son Josef, 5 Dec 1754 (book 4987, scan 14)"
+        },
+        {
+          "type": "occupation",
+          "value": "settler on the clearings (passecarius)",
+          "date": "1758-04-07",
+          "place": "Želechovice nad Dřevnicí",
+          "source_id": "S0213",
+          "evidence": "Baptism of his daughter Rosina, 7 Apr 1758 (book 4987, scan 22)"
         }
       ]
     },
     {
       "id": "P0319",
       "name": "Anna",
-      "birth_date": "",
+      "birth_date": "1749-07-11",
       "death_date": "",
-      "birth_place": "",
+      "birth_place": "Želechovice nad Dřevnicí",
       "death_place": "",
       "father": "P0318",
-      "mother": "",
+      "mother": "P0324",
       "sex": "F",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "Probably a sister of Nikolaus Novosad (P0281): daughter of Franz Novosad of Želechovice (S0204), and Peter Novosad was a witness at both marriages (S0203). No record says that it is the same Franz. Her age is not given.",
+      "notes": "Probably a sister of Nikolaus Novosad (P0281): daughter of Franz Novosad of Želechovice (S0204), and Peter Novosad was a witness at both marriages (S0203). No record says that it is the same Franz. Her age is not given at the marriage. Probable baptism: 11 Jul 1749 as Anna Rosina, daughter of Franz Novosad and Anna (S0226); she would be 30 at the marriage of 1780. Name, father and village agree, and the godmother of 1749 was a Mareček, the surname of her husband; no record states that it is the same Anna.",
       "birth_surname": "Novosadová",
       "married_surname": "Marečková",
       "aliases": [
-        "Nowosad"
+        "Nowosad",
+        "Anna Rosina"
       ],
       "facts": []
     },
@@ -5969,7 +5979,7 @@
       "sex": "M",
       "confidence": "confirmed",
       "provenance": "primary",
-      "notes": "Husband of Anna Novosadová (P0319). Son of the late Martin Mareček (S0204).",
+      "notes": "Husband of Anna Novosadová (P0319). Son of the late Martin Mareček (S0204). His father may be the Martin Mareček of Želechovice who was dead by Dec 1754 and whose widow Rosina was godmother in the Novosad family (S0211, S0213); an Anna Rosina Mareček was godmother there in 1749 (S0226); not proved. If so, he was born before about mid-1755. Possible baptism: 8 Mar 1736 at Jaroslavice, son of Martin Mareček and Rosina (S0234); he would have been almost 44 at the marriage; not proved.",
       "birth_surname": "Mareček",
       "married_surname": "",
       "aliases": [
@@ -6038,7 +6048,7 @@
       "sex": "F",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "Wife of Johann Martisch (P0279) at the baptism of Anna on 1 Aug 1750 (S0207). Also the mother of Anna Theresia, 17 Oct 1753 (S0210). Probably the mother of Anna (P0282), whichever of the two she is. Maiden name not stated.",
+      "notes": "Wife of Johann Martisch (P0279) at the baptism of Anna on 1 Aug 1750 (S0207). Also the mother of Anna Theresia, 17 Oct 1753 (S0210). Probably the mother of Anna (P0282), whichever of the two she is. Maiden name not stated. Also the mother of Anton, 13 Jun 1746 (S0218).",
       "birth_surname": "",
       "married_surname": "Martischová",
       "facts": []
@@ -6050,15 +6060,18 @@
       "death_date": "",
       "birth_place": "",
       "death_place": "",
-      "father": "",
-      "mother": "",
+      "father": "P0328",
+      "mother": "P0335",
       "sex": "F",
       "confidence": "probable",
       "provenance": "primary",
-      "notes": "Wife of Franz Novosad at the baptism of Martin on 23 Jul 1752 (S0208). Also the mother of Josef, 5 Dec 1754 (S0211). Maiden name not stated. Possibly also the mother of Nikolaus (P0281) and Anna (P0319); their baptisms are not found.",
-      "birth_surname": "",
+      "notes": "Wife of Franz Novosad at the baptism of Martin on 23 Jul 1752 (S0208). Also the mother of Josef, 5 Dec 1754 (S0211). Her maiden name comes from the marriage of 10 Nov 1743: daughter of the late Wenzel Bedřich of Lužkovice (S0214); the identity rests on the names and the village. Probably also the mother of Nikolaus (P0281), 1 Dec 1746 (S0219). Probably also the mother of Anna (P0319), 11 Jul 1749 (S0226). Also the mother of Rosina, 7 Apr 1758 (S0213). Also the mother of the twins Mariana and Rosina, 13 Dec 1744 (S0217), 13 months after the marriage. Nikolaus Stuchlik of Lužkovice, her home village, was godfather in 1744, 1752 and 1758; this agrees with the bride of 1743 being the mother of all these children, but he was a godfather in many other families too, so it is weak evidence. Mother Anna (P0335) is probable only: wife of Wenzel Bedřich of Lužkovice from 1727 on.",
+      "birth_surname": "Bedřichová",
       "married_surname": "Novosadová",
-      "facts": []
+      "facts": [],
+      "aliases": [
+        "Bedrzich"
+      ]
     },
     {
       "id": "P0325",
@@ -6080,6 +6093,386 @@
         "Josephus"
       ],
       "facts": []
+    },
+    {
+      "id": "P0326",
+      "name": "Rosina",
+      "birth_date": "1758-04-07",
+      "death_date": "",
+      "birth_place": "Želechovice nad Dřevnicí",
+      "death_place": "",
+      "father": "P0318",
+      "mother": "P0324",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Daughter of Franz Novosad, settler on the clearings of Želechovice, and Anna (S0213). Probably a sister of Nikolaus (P0281), Martin (P0321) and Josef (P0325): the father's name and the pasekas agree, but no record says that it is the same Franz. Date of baptism.",
+      "birth_surname": "Novosadová",
+      "married_surname": "",
+      "facts": []
+    },
+    {
+      "id": "P0327",
+      "name": "Wenzel",
+      "birth_date": "",
+      "death_date": "before 1743-11-10 († per S0214)",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "sex": "M",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Father of Franz Novosad (P0318), dead by his son's marriage on 10 Nov 1743 (S0214). The Wenzel Novosad with children in 1752 and 1756 (S0209) is a younger man, possibly another son; not proved. A Nikolaus Novosad lived in Želechovice in 1728, when his daughter Barbara married (S0216); possibly a relative, not proved. His death was not found in the Želechovice deaths from January 1726 to November 1743 (book 4154, scans 326 to 351), so he may have died before 1726, when that list starts, or in another parish. A Wenzel Novosad of Zádveřice with his wife Catharina had a daughter Rosina baptised on 10 Mar 1726 (S0227); the same couple, with the same godparents, had a son Wenzel baptised on 25 Apr 1728 in Želechovice (S0230). Probably the same man as the father of Franz, and Catharina possibly Franz's mother; not proved. If so, he was alive about July 1727, and his death is missing from the Želechovice deaths read to 1743. Wife Catharina (P0332) and the children Rosina (P0333) and Wenzel (P0334) entered as probable, 2027-01-01.",
+      "birth_surname": "Novosad",
+      "married_surname": "",
+      "facts": [
+        {
+          "type": "residence",
+          "value": "Želechovice nad Dřevnicí",
+          "date": "before 1743-11-10",
+          "place": "Želechovice nad Dřevnicí",
+          "source_id": "S0214",
+          "evidence": "Marriage of Franz Novosad and Anna Bedřichová, 10 Nov 1743 (book 4154, scan 295)"
+        }
+      ]
+    },
+    {
+      "id": "P0328",
+      "name": "Wenzel",
+      "birth_date": "c. 1698 (age 40 in November 1738)",
+      "death_date": "1738-11-23 (probable)",
+      "birth_place": "",
+      "death_place": "Lužkovice",
+      "father": "",
+      "mother": "",
+      "sex": "M",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Father of Anna (P0324), wife of Franz Novosad; dead by her marriage on 10 Nov 1743 (S0214). Possibly the Wenzel Bedřich of Lužkovice who had a daughter Elisabeth with his wife Anna, baptised 15 Dec 1737 (S0215); not proved. Probably the Wenzel Bedřich of Lužkovice who died on 23 Nov 1738, aged 40 (S0221); the Želechovice deaths from January 1726 to the wedding in November 1743 were read and show no other man of this name. Elisabeth died on 19 Mar 1738, aged 3 months (S0222). A Wenzel Bedřich of Lužkovice and his wife Anna also had a daughter Margaretha, baptised on 21(?) Jun 1727 (S0229); the godparents came from the same family as in 1737 (S0215), and again at the baptism of a daughter Catharina on 10 Oct 1729 (S0231) of a son Wenzel on 22 Feb 1732 (S0232) and of a daughter Rosina on 29(?) Oct 1734 (S0233), so it is very probably one couple, and the wife Anna may be the mother of Anna (P0324); not proved. Wife Anna (P0335) and the five children (P0336–P0340) entered as probable, 2027-01-01. Another Wenzel Bedřich, with a wife Catharina, was a godfather at Příluky in March 1738 (book 4154, scan 264); probably another man.",
+      "birth_surname": "Bedřich",
+      "married_surname": "",
+      "facts": [
+        {
+          "type": "residence",
+          "value": "Lužkovice",
+          "date": "before 1743-11-10",
+          "place": "Lužkovice",
+          "source_id": "S0214",
+          "evidence": "Marriage of Franz Novosad and Anna Bedřichová, 10 Nov 1743 (book 4154, scan 295)"
+        }
+      ]
+    },
+    {
+      "id": "P0329",
+      "name": "Mariana",
+      "birth_date": "1744-12-13",
+      "death_date": "1744-12-28",
+      "birth_place": "Želechovice nad Dřevnicí",
+      "death_place": "Želechovice nad Dřevnicí",
+      "father": "P0318",
+      "mother": "P0324",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Twin of Rosina (P0330), daughter of Franz Novosad and Anna of Želechovice (S0217); the surname is written Novosadek. Probably the first children after the marriage of 10 Nov 1743 (S0214). Date of baptism. Died aged 12 days (S0223).",
+      "birth_surname": "Novosadová",
+      "married_surname": "",
+      "facts": []
+    },
+    {
+      "id": "P0330",
+      "name": "Rosina",
+      "birth_date": "1744-12-13",
+      "death_date": "1745-01-01 (probable)",
+      "birth_place": "Želechovice nad Dřevnicí",
+      "death_place": "Želechovice nad Dřevnicí",
+      "father": "P0318",
+      "mother": "P0324",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Twin of Mariana (P0329), daughter of Franz Novosad and Anna of Želechovice (S0217); the surname is written Novosadek. Probably the first children after the marriage of 10 Nov 1743 (S0214). Date of baptism. Probably the child who died on 1 Jan 1745, aged two weeks (S0224): the entry says Marianna, but Mariana had died four days earlier. Another daughter Rosina was baptised on 7 Apr 1758 (P0326).",
+      "birth_surname": "Novosadová",
+      "married_surname": "",
+      "facts": []
+    },
+    {
+      "id": "P0331",
+      "name": "Anton",
+      "birth_date": "1746-06-13",
+      "death_date": "",
+      "birth_place": "Želechovice nad Dřevnicí",
+      "death_place": "",
+      "father": "P0279",
+      "mother": "P0323",
+      "sex": "M",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Son of Johann Martisch and Elisabetha of Želechovice (S0218). Probably a brother of Anna (P0282), wife of Nikolaus Novosad: the father's name and the village agree, but no record says that it is the same Johann. Date of baptism.",
+      "birth_surname": "Martisch",
+      "married_surname": "",
+      "aliases": [
+        "Martis"
+      ],
+      "facts": []
+    },
+    {
+      "id": "P0332",
+      "name": "Catharina",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Wife of Wenzel Novosad at the baptisms of Rosina, 10 Mar 1726 (S0227), and Wenzel, 25 Apr 1728 (S0230). Probably the mother of Franz (P0318); no record names Franz's mother, and an earlier wife of Wenzel is not ruled out. Maiden name not stated. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "",
+      "married_surname": "Novosadová",
+      "aliases": [
+        "Kateřina"
+      ],
+      "facts": []
+    },
+    {
+      "id": "P0333",
+      "name": "Rosina",
+      "birth_date": "1726-03-10",
+      "death_date": "",
+      "birth_place": "Zádveřice",
+      "death_place": "",
+      "father": "P0327",
+      "mother": "P0332",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Daughter of Wenzel Novosad and Catharina (S0227). Probably a sister of Franz (P0318); he is not named in the entry. Date of baptism. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Novosadová",
+      "married_surname": "",
+      "facts": []
+    },
+    {
+      "id": "P0334",
+      "name": "Wenzel",
+      "birth_date": "1728-04-25",
+      "death_date": "",
+      "birth_place": "Želechovice nad Dřevnicí",
+      "death_place": "",
+      "father": "P0327",
+      "mother": "P0332",
+      "sex": "M",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Son of Wenzel Novosad and Catharina (S0230). Probably a brother of Franz (P0318); he is not named in the entry. Possibly the Wenzel Novosad who had children with his wife Barbara in 1752 and 1756 (S0209); not proved. Date of baptism. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Novosad",
+      "married_surname": "",
+      "aliases": [
+        "Václav"
+      ],
+      "facts": []
+    },
+    {
+      "id": "P0335",
+      "name": "Anna",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Wife of Wenzel Bedřich of Lužkovice at five baptisms from 1727 to 1737 (S0229, S0231, S0232, S0233, S0215); godmother with him on 1 Apr 1738. Probably the mother of Anna (P0324), who was married in 1743; no record states it, and an earlier wife is not ruled out. Maiden name not stated; possibly Stopa of Klečůvka, the family of most of the godparents (S0232), not proved. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "",
+      "married_surname": "Bedřichová",
+      "facts": []
+    },
+    {
+      "id": "P0336",
+      "name": "Margaretha",
+      "birth_date": "1727-06-21 (baptism; day uncertain)",
+      "death_date": "",
+      "birth_place": "Lužkovice",
+      "death_place": "",
+      "father": "P0328",
+      "mother": "P0335",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Daughter of Wenzel Bedřich and Anna of Lužkovice (S0229). Probably a sister of Anna (P0324); no record states it. Date of baptism. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Bedřichová",
+      "married_surname": "",
+      "aliases": [
+        "Markéta"
+      ],
+      "facts": []
+    },
+    {
+      "id": "P0337",
+      "name": "Catharina",
+      "birth_date": "1729-10-10",
+      "death_date": "",
+      "birth_place": "Lužkovice",
+      "death_place": "",
+      "father": "P0328",
+      "mother": "P0335",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Daughter of Wenzel Bedřich and Anna of Lužkovice (S0231). Probably a sister of Anna (P0324); no record states it. Date of baptism. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Bedřichová",
+      "married_surname": "",
+      "aliases": [
+        "Kateřina"
+      ],
+      "facts": []
+    },
+    {
+      "id": "P0338",
+      "name": "Wenzel",
+      "birth_date": "1732-02-22",
+      "death_date": "",
+      "birth_place": "Lužkovice",
+      "death_place": "",
+      "father": "P0328",
+      "mother": "P0335",
+      "sex": "M",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Son of Wenzel Bedřich and Anna of Lužkovice (S0232). Probably a brother of Anna (P0324); no record states it. Date of baptism. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Bedřich",
+      "married_surname": "",
+      "aliases": [
+        "Václav"
+      ],
+      "facts": []
+    },
+    {
+      "id": "P0339",
+      "name": "Rosina",
+      "birth_date": "1734-10-29 (baptism; day uncertain)",
+      "death_date": "",
+      "birth_place": "Lužkovice",
+      "death_place": "",
+      "father": "P0328",
+      "mother": "P0335",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Daughter of Wenzel Bedřich and Anna of Lužkovice (S0233). Probably a sister of Anna (P0324); no record states it. Date of baptism. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Bedřichová",
+      "married_surname": "",
+      "facts": []
+    },
+    {
+      "id": "P0340",
+      "name": "Elisabeth",
+      "birth_date": "1737-12-15",
+      "death_date": "1738-03-19",
+      "birth_place": "Lužkovice",
+      "death_place": "Lužkovice",
+      "father": "P0328",
+      "mother": "P0335",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Daughter of Wenzel Bedřich and Anna of Lužkovice (S0215). Probably a sister of Anna (P0324); no record states it. Date of baptism. Died aged 3 months (S0222). Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Bedřichová",
+      "married_surname": "",
+      "aliases": [
+        "Alžběta"
+      ],
+      "facts": []
+    },
+    {
+      "id": "P0341",
+      "name": "Joseph",
+      "birth_date": "between 1800 and 1814 (parents' marriage and mother's death)",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "P0174",
+      "mother": "P0310",
+      "sex": "M",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Called the younger; farmer at Mladcová no. 35 and father of Franz, born 24 Jul 1838 (S0167). Probably a half-brother of Tomáš (P0170), from the first marriage of Josef (P0174): same house no. 35, and his late mother Mariana 'Haladek(?)' of Želechovice is probably Marina Žaludek (P0310). Against it: her father is called Joseph there, Wenzel in 1800 (S0189). Baptism not found. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Novosad",
+      "married_surname": "",
+      "aliases": [
+        "Josef",
+        "Nowosad"
+      ],
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "Viertler (čtvrtník), house no. 35",
+          "date": "1838-07-24",
+          "place": "Mladcová",
+          "source_id": "S0167",
+          "evidence": "Franz Nowosad birth 24, baptism 25 Jul 1838, Mladcová no. 35 (book 4177, p. 67, scan 34)"
+        }
+      ]
+    },
+    {
+      "id": "P0342",
+      "name": "Mariana",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "P0296",
+      "mother": "P0300",
+      "sex": "F",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Wife of the younger Joseph Novosad (P0341) in July 1838, daughter of the late Fabian Skubal, farmer in the Zlín pasekas, and the late Rosina Pastyříková (S0167). Probably a sister of Veronika (P0177): Franz Šmigura and his wife Veronika were the godparents in 1838. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Skubalová",
+      "married_surname": "Novosadová",
+      "facts": [
+        {
+          "type": "family",
+          "value": "wife of Joseph Novosad the younger; mother of Franz, born 24 Jul 1838",
+          "date": "1838-07-24",
+          "place": "Mladcová no. 35",
+          "source_id": "S0167",
+          "evidence": "Franz Nowosad birth 24, baptism 25 Jul 1838, Mladcová no. 35 (book 4177, p. 67, scan 34)"
+        }
+      ]
+    },
+    {
+      "id": "P0343",
+      "name": "Andreas",
+      "birth_date": "",
+      "death_date": "",
+      "birth_place": "",
+      "death_place": "",
+      "father": "",
+      "mother": "",
+      "sex": "M",
+      "confidence": "probable",
+      "provenance": "primary",
+      "notes": "Cottager; father of the Johann Barton, 27, who married Susanna Czernoch at Mořkov no. 91 on 27 Sep 1804 (S0165). That this Johann is P0256 is probable: first names of the couple, occupation and house no. 91 agree; against it, the wife of P0256 is called Susanna née Barton in 1842 (S0164). The baptism of Josef (P0122), about 1816, should decide. Entered as probable by the user's decision, 2027-01-01.",
+      "birth_surname": "Bartoň",
+      "married_surname": "",
+      "aliases": [
+        "Ondřej",
+        "Barton"
+      ],
+      "facts": [
+        {
+          "type": "occupation",
+          "value": "Häusler (cottager)",
+          "date": "1804-09-27",
+          "place": "Mořkov",
+          "source_id": "S0165",
+          "evidence": "Johann Barton × Susanna Czernoch marriage 27 Sep 1804, Mořkov no. 91 (scan 15)"
+        }
+      ]
     }
   ],
   "events": [
@@ -8659,6 +9052,255 @@
       ],
       "provenance": "primary",
       "notes": "Date of baptism; godparents Nikolaus Trubela of Lužkovice and Rosina, widow of Martin Mareček of Želechovice."
+    },
+    {
+      "id": "E1758-04-07-birth-rosina-novosadova",
+      "event_type": "Birth",
+      "date": "1758-04-07",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "confirmed",
+      "person_id": "P0326",
+      "source_ids": [
+        "S0213"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Nikolaus Stuchlik of Lužkovice and Rosina, widow of Martin Mareček, settler on the clearings of Želechovice."
+    },
+    {
+      "id": "E1743-11-10-marriage-franz-novosad-anna-bedrichova",
+      "event_type": "Marriage",
+      "date": "1743-11-10",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "probable",
+      "groom_id": "P0318",
+      "bride_id": "P0324",
+      "source_ids": [
+        "S0214"
+      ],
+      "provenance": "primary",
+      "notes": "The entry itself is clear; that this couple are the parents of the children baptised 1752–1758 is probable. Witnesses: Martin Motil and Samuel Simerský, both of Želechovice."
+    },
+    {
+      "id": "E1744-12-13-birth-mariana-novosadova",
+      "event_type": "Birth",
+      "date": "1744-12-13",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "confirmed",
+      "person_id": "P0329",
+      "source_ids": [
+        "S0217"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism, twins; godparents Nikolaus Stuchlik and Mariana of Lužkovice, Martin Juřiček and Rosina of Želechovice."
+    },
+    {
+      "id": "E1744-12-13-birth-rosina-novosadova",
+      "event_type": "Birth",
+      "date": "1744-12-13",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "confirmed",
+      "person_id": "P0330",
+      "source_ids": [
+        "S0217"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism, twins; godparents Nikolaus Stuchlik and Mariana of Lužkovice, Martin Juřiček and Rosina of Želechovice."
+    },
+    {
+      "id": "E1746-06-13-birth-anton-martisch",
+      "event_type": "Birth",
+      "date": "1746-06-13",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "confirmed",
+      "person_id": "P0331",
+      "source_ids": [
+        "S0218"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Josef Pekárek and his wife Margarita, of Želechovice."
+    },
+    {
+      "id": "E1746-12-01-birth-nikolaus-novosad",
+      "event_type": "Birth",
+      "date": "1746-12-01",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "probable",
+      "person_id": "P0281",
+      "source_ids": [
+        "S0219"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Martin Juřiček of Želechovice and Marina Stuchlíčka(?) of Lužkovice. Probable, because the identity with the groom of 1778 rests on names and village."
+    },
+    {
+      "id": "E1738-11-23-death-wenzel-bedrich",
+      "event_type": "Death",
+      "date": "1738-11-23",
+      "place": "Lužkovice",
+      "confidence": "probable",
+      "person_id": "P0328",
+      "source_ids": [
+        "S0221"
+      ],
+      "provenance": "primary",
+      "notes": "Aged 40, with the sacraments; buried in Želechovice. Probable, because the entry names no wife or child."
+    },
+    {
+      "id": "E1744-12-28-death-mariana-novosad",
+      "event_type": "Death",
+      "date": "1744-12-28",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "probable",
+      "person_id": "P0329",
+      "source_ids": [
+        "S0223"
+      ],
+      "provenance": "primary",
+      "notes": "Aged 12 days."
+    },
+    {
+      "id": "E1745-01-01-death-rosina-novosad",
+      "event_type": "Death",
+      "date": "1745-01-01",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "probable",
+      "person_id": "P0330",
+      "source_ids": [
+        "S0224"
+      ],
+      "provenance": "primary",
+      "notes": "Aged two weeks. The entry says Marianna; probably Rosina, with her twin's name repeated by mistake."
+    },
+    {
+      "id": "E1749-07-11-birth-anna-rosina-novosadova",
+      "event_type": "Birth",
+      "date": "1749-07-11",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "probable",
+      "person_id": "P0319",
+      "source_ids": [
+        "S0226"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Nikolaus Trubela of Lužkovice and Anna Rosina Mareček of Želechovice. Probable, because the identity with the bride of 1780 rests on names and village."
+    },
+    {
+      "id": "E1726-03-10-birth-rosina-novosadova",
+      "event_type": "Birth",
+      "date": "1726-03-10",
+      "place": "Zádveřice",
+      "confidence": "probable",
+      "person_id": "P0333",
+      "source_ids": [
+        "S0227"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenzel Wrzalik(?) and his wife Anna."
+    },
+    {
+      "id": "E1728-04-25-birth-wenzel-novosad",
+      "event_type": "Birth",
+      "date": "1728-04-25",
+      "place": "Želechovice nad Dřevnicí",
+      "confidence": "probable",
+      "person_id": "P0334",
+      "source_ids": [
+        "S0230"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenzel Wrzalik(?) and his wife Anna, as in 1726."
+    },
+    {
+      "id": "E1727-06-21-birth-margaretha-bedrichova",
+      "event_type": "Birth",
+      "date": "1727-06-21",
+      "place": "Lužkovice",
+      "confidence": "probable",
+      "person_id": "P0336",
+      "source_ids": [
+        "S0229"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Johann Stopa of Klečůvka and Elisabeth, wife of Nikolaus Stopa; the day could be 24."
+    },
+    {
+      "id": "E1729-10-10-birth-catharina-bedrichova",
+      "event_type": "Birth",
+      "date": "1729-10-10",
+      "place": "Lužkovice",
+      "confidence": "probable",
+      "person_id": "P0337",
+      "source_ids": [
+        "S0231"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Johann Stopa of Klečůvka and his wife Barbara."
+    },
+    {
+      "id": "E1732-02-22-birth-wenzel-bedrich",
+      "event_type": "Birth",
+      "date": "1732-02-22",
+      "place": "Lužkovice",
+      "confidence": "probable",
+      "person_id": "P0338",
+      "source_ids": [
+        "S0232"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Wenzel Stopa and Barbara Stopa, both of Klečůvka."
+    },
+    {
+      "id": "E1734-10-29-birth-rosina-bedrichova",
+      "event_type": "Birth",
+      "date": "1734-10-29",
+      "place": "Lužkovice",
+      "confidence": "probable",
+      "person_id": "P0339",
+      "source_ids": [
+        "S0233"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Johann Stopa of Klečůvka and Rosina, daughter of Nikolaus Stopa; the day could be 28."
+    },
+    {
+      "id": "E1737-12-15-birth-elisabeth-bedrichova",
+      "event_type": "Birth",
+      "date": "1737-12-15",
+      "place": "Lužkovice",
+      "confidence": "probable",
+      "person_id": "P0340",
+      "source_ids": [
+        "S0215"
+      ],
+      "provenance": "primary",
+      "notes": "Date of baptism; godparents Nikolaus Stepa(?) of Klečůvka and his wife Barbara."
+    },
+    {
+      "id": "E1738-03-19-death-elisabeth-bedrichova",
+      "event_type": "Death",
+      "date": "1738-03-19",
+      "place": "Lužkovice",
+      "confidence": "probable",
+      "person_id": "P0340",
+      "source_ids": [
+        "S0222"
+      ],
+      "provenance": "primary",
+      "notes": "Aged 3 months; buried in Želechovice."
+    },
+    {
+      "id": "E1804-09-27-marriage-johann-barton-susanna",
+      "event_type": "Marriage",
+      "date": "1804-09-27",
+      "place": "Mořkov no. 91",
+      "confidence": "probable",
+      "groom_id": "P0256",
+      "bride_id": "P0278",
+      "source_ids": [
+        "S0165"
+      ],
+      "provenance": "primary",
+      "notes": "Probable: the bride is Susanna, daughter of the late Johann Czernoch, but S0164 calls the wife née Barton. Witnesses Joseph Kissely and Johann Görig, farmers."
     }
   ],
   "sources": [
@@ -10699,7 +11341,7 @@
       "local_image": "media/barton/opava_2066_scan15_johann_barton_susanna_1804.png",
       "reliability": "high",
       "priority": "primary",
-      "notes": "Read 2026-12-29 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 4, inv. no. 2066, Mořkov O 1784–1844; open scan 15, right page; year 1804 in the heading, month September from the entries above). 'Den 27ten d[ett]o; Vinzenz Ottopal, Pfarrer; 91; Johann des Andreas Barton Häuslers Sohn; 27; [single]. Susanna nach Johann Czernoch Häuslers Tochter; 22; [single]. Joseph Kissely, Bauer; Johann Görig, Bauer, beyde von Murk.' Probably Johann (P0256) and Susanna (P0278), parents of Josef (P0122): both first names, the occupation and house no. 91, where Josef lived in 1842 (S0164). Against it: S0164 calls Josef's mother 'Susanna geb. Barton'; that may be a clerk's error (married name for maiden name) or another couple. Not entered in the tree: Andreas Barton would be Johann's father. The baptism of Josef, about 1816, should decide."
+      "notes": "Read 2026-12-29 from the page the user opened (ZA Opava, NAD 165, sign. NJ VIII 4, inv. no. 2066, Mořkov O 1784–1844; open scan 15, right page; year 1804 in the heading, month September from the entries above). 'Den 27ten d[ett]o; Vinzenz Ottopal, Pfarrer; 91; Johann des Andreas Barton Häuslers Sohn; 27; [single]. Susanna nach Johann Czernoch Häuslers Tochter; 22; [single]. Joseph Kissely, Bauer; Johann Görig, Bauer, beyde von Murk.' Probably Johann (P0256) and Susanna (P0278), parents of Josef (P0122): both first names, the occupation and house no. 91, where Josef lived in 1842 (S0164). Against it: S0164 calls Josef's mother 'Susanna geb. Barton'; that may be a clerk's error (married name for maiden name) or another couple. Andreas Barton is in the tree as Johann's probable father (P0343) since 2027-01-01; the bride's father Johann Czernoch is not. The baptism of Josef, about 1816, should decide."
     },
     {
       "id": "S0166",
@@ -10725,7 +11367,7 @@
       "local_image": "media/novosad/mza_4177_scan034_franz_nowosad_1838.png",
       "reliability": "high",
       "priority": "primary",
-      "notes": "Read 2027-01-01 from the page the user opened and zoomed; year 1838 in the heading. '24/25 July; 35; Franz; Heb[amme] Antonia Chocholka(?), Nro 165 in Zlin. Joseph Nowosad, Viertler in Mlatzow, Sohn des Joseph Nowosad, Ausgedinglers in Mlatzow, und der Mutter † Mariana, Tochter des † Joseph Haladek(?), Bauers in Želechowitz. Mariana, Tochter des † Fabian Skubal, Passekers in Zlin, und der Mutter † Rosina, Tochter des † Mathias Pastirik, Passekers in Zlin. Godparents Franz Schmigura, Passeker in Zlin; Veronika dessen Eheweib.' The older Joseph, retired farmer, is probably P0174 (same house no. 35; farmer there in Dec 1836, S0166). Then the younger Joseph is a half-brother of Tomáš (P0170) from a first marriage with Mariana Haladek(?), and Rosina Doležal was the second wife. Not stated by the record, so the younger couple is source only. Note: 'Haladek(?)' is probably Žaludek, see the marriage of 1800 (S0189), where the bride's father is Wenzl, not Joseph."
+      "notes": "Read 2027-01-01 from the page the user opened and zoomed; year 1838 in the heading. '24/25 July; 35; Franz; Heb[amme] Antonia Chocholka(?), Nro 165 in Zlin. Joseph Nowosad, Viertler in Mlatzow, Sohn des Joseph Nowosad, Ausgedinglers in Mlatzow, und der Mutter † Mariana, Tochter des † Joseph Haladek(?), Bauers in Želechowitz. Mariana, Tochter des † Fabian Skubal, Passekers in Zlin, und der Mutter † Rosina, Tochter des † Mathias Pastirik, Passekers in Zlin. Godparents Franz Schmigura, Passeker in Zlin; Veronika dessen Eheweib.' The older Joseph, retired farmer, is probably P0174 (same house no. 35; farmer there in Dec 1836, S0166). Then the younger Joseph is a half-brother of Tomáš (P0170) from a first marriage with Mariana Haladek(?), and Rosina Doležal was the second wife. Not stated by the record, so the younger couple is in the tree as probable only (P0341, P0342). Note: 'Haladek(?)' is probably Žaludek, see the marriage of 1800 (S0189), where the bride's father is Wenzl, not Joseph."
     },
     {
       "id": "S0168",
@@ -11298,6 +11940,305 @@
       "reliability": "high",
       "priority": "primary",
       "notes": "Read 2027-01-01 from the page the user opened, heading '1754', 'December'. '5.; Joannes Jagosch, cooperator loci; Josephus; Franciscus Novosad, inquilinus Zelechovitio, Anna; Nicolaus Trubela, incola Luschkovitio, Rosina, uxor defuncti Martini Mareczek, incolae Zelechovitio.' The reading is clear. Same parents as Martin of 1752 (S0208), and very probably the same godmother, Rosina Marečková."
+    },
+    {
+      "id": "S0212",
+      "title": "Thomas Doležal, son of Matthias, farmer, and Anna, baptism 19 Dec 1756, Lípa (births, marriages and deaths book 4987, p. 36, scan 19 left)",
+      "type": "Parish birth register",
+      "parish": "Želechovice nad Dřevnicí",
+      "date": "1756-12-19",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/4841?image=216000010-000253-003371-000000-004987-000000-00-B07275-00190.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/4841?image=216000010-000253-003371-000000-004987-000000-00-B07275-00190.jp2",
+      "local_image": "media/novosad/mza_4987_scan019_thomas_dolezal_birth_1756.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading '1756', 'December'. '19; Idem [Josephus Baborsky, local chaplain]; Thomas; Mathias Dolezal, rusticus Lyppa, Anna; Joannes Petruschka, molitor Kleczuvka, Elisabetha, uxor sua.' The reading is clear. Source only: probably the groom of 31 Jan 1780 (S0205), son of Matthias of Lípa, who would be 23. Whether he is P0283, the father of Rosina (P0175), is not proved."
+    },
+    {
+      "id": "S0213",
+      "title": "Rosina Novosadová, daughter of Franz, settler on the clearings, and Anna, baptism 7 Apr 1758, Želechovice (births, marriages and deaths book 4987, p. 43, scan 22 right)",
+      "type": "Parish birth register",
+      "parish": "Želechovice nad Dřevnicí",
+      "date": "1758-04-07",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/4841?image=216000010-000253-003371-000000-004987-000000-00-B07275-00220.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/4841?image=216000010-000253-003371-000000-004987-000000-00-B07275-00220.jp2",
+      "local_image": "media/novosad/mza_4987_scan022_rosina_novosad_birth_1758.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading '1758', 'Aprilis'. '7.; Josephus Baborsky, capellanus loci; Rosina; Franciscus Novosad, passecarius Zielechovitio, Anna; Nicolaus Stuchlik, incola Luschkovitio, Rosina, vidua post defunctum Martinum Mareczek, passecarium Zielechovitio.' The reading is clear. Same godparents as Martin of 1752 (S0208)."
+    },
+    {
+      "id": "S0214",
+      "title": "Franz Novosad, son of Wenzel + Anna Bedřichová, marriage 10 Nov 1743, Želechovice (Zlín book 4154, scan 295 left)",
+      "type": "Parish marriage register",
+      "parish": "Zlín",
+      "date": "1743-11-10",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02950.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02950.jp2",
+      "local_image": "media/novosad/mza_4154_scan295_franz_novosad_anna_bedrich_marriage_1743.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'November'; the year 1743 is headed on scan 293 right, 1744 follows on scan 295 right. '10. Copulatus est ab eodem Jos[epho] Baborsky, coop[eratore] loci, honestus juvenis Franciscus post def[unctum] Wenceslaum Novosad Zelechovitio, cum honesta puella Anna, filia post def[unctum] Wenceslaum Bedrzich Luschkovitio. Testes Martinus Motil et Samuel Simersky, uterque Zelechovitio.' The reading is clear. Both fathers were dead."
+    },
+    {
+      "id": "S0215",
+      "title": "Elisabeth, daughter of Wenzel Bedřich and Anna, baptism 15 Dec 1737, Lužkovice (Zlín book 4154, scan 262 right)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1737-12-15",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02620.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02620.jp2",
+      "local_image": "media/novosad/mza_4154_scan262_elisabeth_bedrich_birth_1737.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, under the heading 'December', just before the heading 1738. 'Idem; 15; Elisabeth; Wenceslaus Bedrzich, Anna; Nicolaus Stepa(?), Barbara uxor ejus, Kleczuvka; Luskovitio.' Possibly a younger sister of Anna Bedřichová (P0324), whose late father was Wenzel Bedřich of Lužkovice (S0214): same name and village, but the identity is not proved, so Elisabeth is in the tree as probable only (P0340)."
+    },
+    {
+      "id": "S0216",
+      "title": "Georg Juřica(?) + Barbara Novosadová, daughter of Nikolaus, marriage 25 Jan 1728, Želechovice (Zlín book 4154, p. 537, scan 272 right)",
+      "type": "Parish marriage register",
+      "parish": "Zlín",
+      "date": "1728-01-25",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02720.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02720.jp2",
+      "local_image": "media/novosad/mza_4154_scan272_barbara_novosad_georg_juricek_marriage_1728.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened; the year 1728 and January are headed on scan 272 left. 'Die 25 hujus copulatus est ab eodem ut supra honestus juvenis Georgius, filius post defunctum Adamum(?) Juržicza(?) Jaroslavitio, cum honesta puella Barbara, Nicolai Nowosad Zelechovicio, praesentibus testibus Thoma Petruo(?) et Stephano Juržiczek(?).' The word 'filia' is left out; that Barbara was the daughter of Nikolaus is the natural reading. Nikolaus is not marked as dead. His relationship to Wenzel Novosad, father of Franz (S0214), is not stated, so this family is not in the tree."
+    },
+    {
+      "id": "S0217",
+      "title": "Mariana and Rosina Novosadová, twins, daughters of Franz and Anna, baptism 13 Dec 1744, Želechovice (Zlín book 4154, scan 319 left)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1744-12-13",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03190.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03190.jp2",
+      "local_image": "media/novosad/mza_4154_scan319_mariana_rosina_novosad_twins_birth_1744.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'December'; 1744 is headed on scan 316, 1745 follows on scan 319 right. 'Franciscus Ninger(?), coop. loci; 13; gemini Mariana et Rosina; Franciscus Novosadek, Anna uxor; 1. Nicolaus Stuchlik et Mariana uxor ejus Luschkovitio, 2. Martinus Juržiczek, Rosina uxor ejus Zelechovitio; Zelechovitio.' The surname is written in the diminutive form Novosadek. Nikolaus Stuchlik of Lužkovice was also godfather in 1752 (S0208) and 1758 (S0213), which agrees with one couple, but he was a godfather in many other families too."
+    },
+    {
+      "id": "S0218",
+      "title": "Anton Martisch, son of Johann and Elisabetha, baptism 13 Jun 1746, Želechovice (Zlín book 4154, scan 324 left)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1746-06-13",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03240.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03240.jp2",
+      "local_image": "media/novosad/mza_4154_scan324_anton_martisch_birth_1746.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'Junius'; 1746 is headed on scan 323 left. 'Idem [Bernardus Wessely, coop. loci]; 13; Antonius; Joannes Martis, Elisabetha; Josephus Pekarek, Margarita uxor ejus; omnes Zelechovitio.' The reading is clear; the surname is written Martis. Same parents and godparents as Anna in 1750 (S0207) and Anna Theresia in 1753 (S0210)."
+    },
+    {
+      "id": "S0219",
+      "title": "Nikolaus Novosad, son of Franz and Anna, baptism 1 Dec 1746, Želechovice (Zlín book 4154, p. 643, scan 325 right)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1746-12-01",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03250.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03250.jp2",
+      "local_image": "media/novosad/mza_4154_scan325_nikolaus_novosad_birth_1746.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'December'; 1746 is headed on scan 323 left. 'P. Bernard[us] Wessely, coop. loci; 1; Nicolaus; Franciscus Novosad, Anna; Martinus Juržiczek Zelechovitio, Marina Stuchliczka Luschkovitio; Zelechovitio.' The day is read as 1, written below a crossed-out number; the writer's 7 has a different shape. Martin Juřiček and the Stuchlík family of Lužkovice were also godparents of the twins in 1744 (S0217)."
+    },
+    {
+      "id": "S0220",
+      "title": "Nikolaus Novosad, inhabitant of Želechovice, death 22 Feb 1726, aged 75(?) (Zlín book 4154, p. 645, scan 326 right)",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1726-02-22",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03260.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03260.jp2",
+      "local_image": "media/novosad/mza_4154_scan326_nikolaus_novosad_death_1726.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, headings 'Matrica Zelechovicensis in Domino pie defunctorum, Annus 1726' and 'Februarius'. 'Die 22 hujus obiit Nicolaus Nowosad, incola Zelechovicensis, sacris(?) provisus, 75(?) annorum aetatis suae, sepultus ibidem.' The first digit of the age has the shape of the writer's 7 in 27, not of the 4 in 40 in the entry above; so born about 1651. Source only: no relative is named, and his relation to Wenzel (P0327) is unknown. Probably not the father of Barbara, married in 1728 (S0216): that entry marks the groom's father as dead, but not Nikolaus. A Nikolaus Novosad was also a witness in 1733 (scan 280, not yet read closely), so there seems to have been a second man of this name."
+    },
+    {
+      "id": "S0221",
+      "title": "Wenzel Bedřich of Lužkovice, death 23 Nov 1738, aged 40 (Zlín book 4154, scan 342 right)",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1738-11-23",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03420.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03420.jp2",
+      "local_image": "media/novosad/mza_4154_scan342_wenzel_bedrich_death_1738.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, under the heading 'November' 1738. '23 Obyt provisus Wenceslaus Bedrzich 40 An: Luskovitio, sepl: Zielecho[vitij].' He died with the sacraments and was buried in Želechovice; born about 1698. Probably the father of Anna (P0324), who was dead by her marriage on 10 Nov 1743 (S0214): name, village and date fit, but no wife or child is named here. No other Wenzel Bedřich of Lužkovice was found in the deaths from January 1726 to November 1743."
+    },
+    {
+      "id": "S0222",
+      "title": "Elisabeth, daughter of Wenzel Bedřich of Lužkovice, death 19 Mar 1738, aged 3 months (Zlín book 4154, scan 342 left)",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1738-03-19",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03420.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03420.jp2",
+      "local_image": "media/novosad/mza_4154_scan342_elisabeth_bedrich_death_1738.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, under the heading 'Marcius' 1738. '19 Obyt Inf: Elisabetha Wenceslai Bedrzich Luskovitio 3 mens: Ziel: sepl:' The age fits the baptism of 15 Dec 1737 (S0215). In the tree as probable (P0340), like S0215: that her father is the father of Anna (P0324) is not proved."
+    },
+    {
+      "id": "S0223",
+      "title": "Mariana Novosadová, daughter of Franz, death 28 Dec 1744, aged 12 days, Želechovice (Zlín book 4154, scan 352 right)",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1744-12-28",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03520.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03520.jp2",
+      "local_image": "media/novosad/mza_4154_scan352_mariana_novosad_death_1744.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, under the heading 'December' 1744. '28 obyt Infans Marianna Francisci Novosadek 12 dierum Zel: sep: ibidem.' The age is corrected by the writer, with 12 repeated above it. It fits the baptism of the twins on 13 Dec 1744 (S0217)."
+    },
+    {
+      "id": "S0224",
+      "title": "Daughter of Franz Novosad, written Marianna, probably Rosina, death 1 Jan 1745, aged two weeks, Želechovice (Zlín book 4154, scan 352 right)",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1745-01-01",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03520.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03520.jp2",
+      "local_image": "media/novosad/mza_4154_scan352_rosina_novosad_death_1745.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, first entry under 'Anno Domini 1745, Januarius'. '1 obyt Infans Marianna filia Francisci Novosadek duar: sep: Zelechovitio, sep: ibidem.' The name is Marianna, as in the entry of 28 Dec 1744 (S0223). Probably the other twin, Rosina (P0330), with her sister's name repeated by mistake; less likely the death of Mariana entered twice."
+    },
+    {
+      "id": "S0225",
+      "title": "Nikolaus Novosad of Želechovice, death 13 Apr 1744, aged 60 (Zlín book 4154, scan 352 left)",
+      "type": "Parish death register",
+      "parish": "Zlín",
+      "date": "1744-04-13",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03520.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03520.jp2",
+      "local_image": "media/novosad/mza_4154_scan352_nikolaus_novosad_death_1744.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, the only entry under 'Aprilis' 1744. '13 obyt SS: provisus Nicolaus Novosadek Zelechovitio 60 Annor: sep: ibidem.' Born about 1684. Probably the Nikolaus Novosadek whose son Nikolaus, aged 2, died on 3 May 1731, and the father of Barbara, married in 1728 (S0216). Source only: no relative is named, and his relation to Wenzel (P0327) is unknown."
+    },
+    {
+      "id": "S0226",
+      "title": "Anna Rosina Novosadová, daughter of Franz and Anna, baptism 11 Jul 1749, Želechovice (Zlín book 4154, scan 364 left)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1749-07-11",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03640.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-03640.jp2",
+      "local_image": "media/novosad/mza_4154_scan364_anna_rosina_novosad_birth_1749.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'Julius'; 1749 is headed on scan 363. 'Idem [Josephus Baborsky, coop. loci]; 11; Anna Rosina; Franciscus Novosad, Anna; Nicolaus Trubela Luschkovitio et Anna Rosina Mareczkin; reliqui Zelechovitio', that is, all but the godfather were from Želechovice. The day is read as 11; it stands between 3 and 16 July. The godmother has the surname Mareček, like the husband of Anna Novosadová (P0319)."
+    },
+    {
+      "id": "S0227",
+      "title": "Rosina, daughter of Wenzel Novosad and Catharina, baptism 10 Mar 1726, Zádveřice (Zlín book 4154, p. 438, scan 223 left)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1726-03-10",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02230.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02230.jp2",
+      "local_image": "media/novosad/mza_4154_scan223_rosina_novosad_zadverice_birth_1726.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'Martius' 1726. '10 | Rosina | Wenceslaus Nowosad & Catharina | Wenceslaus Wrzalik(?) & Anna uxor ejus | Zadverzitio.' In the tree as probable (P0333): the name and time would fit Wenzel (P0327), father of Franz, but the marriage of 1743 (S0214) places that Wenzel in Želechovice, and this entry has Zádveřice. In April 1728 the same couple, with the same godparents, is of Želechovice (S0230), so the family probably is that of P0327. That Catharina was Franz's mother is possible, not proved."
+    },
+    {
+      "id": "S0228",
+      "title": "Margaretha, daughter of Nikolaus Novosad and Veronica, baptism 26 Jun 1726, Želechovice (Zlín book 4154, p. 439, scan 223 right)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1726-06-26",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02230.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02230.jp2",
+      "local_image": "media/novosad/mza_4154_scan223_margaretha_novosad_birth_1726.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'Junius' 1726. '26 | Margaretha | Nicolaus Nowosad & Veronica | Joannes Diedek(?) & Anna uxor ejus | Zelechovitio omnes.' The father is not marked as dead, so he is very probably not the Nikolaus who died on 22 Feb 1726 aged 75(?) (S0220); probably the one who died on 13 Apr 1744 aged 60 (S0225). Source only: his relation to Wenzel (P0327) is unknown."
+    },
+    {
+      "id": "S0229",
+      "title": "Margaretha, daughter of Wenzel Bedřich and Anna, baptism 21(?) Jun 1727, Lužkovice (Zlín book 4154, p. 445, scan 226 right)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1727-06-21",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02260.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02260.jp2",
+      "local_image": "media/novosad/mza_4154_scan226_margaretha_bedrich_birth_1727.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'Junius' 1727. 'Idem | 21(?) | Margaretha | Wenceslaus Bedrzich & Anna | Joannes Stopa ex Kleczuwka & Elisabeth, Nicolai Stopa uxor, Wessela(?) | ex Luzkovit[io].' The day could be 24, but an empty row numbered 23 follows, so 21 fits better. In December 1737 a Nikolaus Stepa(?) of Klečůvka and his wife Barbara were godparents to Elisabeth, daughter of Wenzel Bedřich and Anna of Lužkovice (S0215): the same godparents' family, so both children are probably of one couple. Probably a younger sister of Anna Bedřichová (P0324), not proved, so Margaretha is in the tree as probable only (P0336). The surname Stopa is clear in other entries of 1727 and 1728 (scans 227 and 228), where the family lives in Klečůvka and Veselá."
+    },
+    {
+      "id": "S0230",
+      "title": "Wenzel, son of Wenzel Novosad and Catharina, baptism 25 Apr 1728, Želechovice (Zlín book 4154, p. 448, scan 228 left)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1728-04-25",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02280.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02280.jp2",
+      "local_image": "media/novosad/mza_4154_scan228_wenzel_novosad_birth_1728.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'Aprilis' 1728. 'R. D. Antonius Baumschlager, loci parochus | 25 | Wenceslaus | Wenceslaus Nowosad & Catharina | Wenceslaus Wrzalik(?) et Anna uxor ejus | Zelechovitio omnes.' The same parents and godparents as at the baptism of Rosina on 10 Mar 1726 (S0227), there with the village Zádveřice, so almost certainly one family. Probably the family of Wenzel (P0327), father of Franz, who is of Želechovice too (S0214), but Franz is not named, so the child is in the tree as probable only (P0334). The child may be the Wenzel Novosad who had children with his wife Barbara in 1752 and 1756 (S0209); not proved."
+    },
+    {
+      "id": "S0231",
+      "title": "Catharina, daughter of Wenzel Bedřich and Anna, baptism 10 Oct 1729, Lužkovice (Zlín book 4154, p. 458, scan 233 left)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1729-10-10",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02330.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02330.jp2",
+      "local_image": "media/novosad/mza_4154_scan233_catharina_bedrich_birth_1729.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened, heading 'October' 1729. 'Parochus | 10 | Catharina | Venclaus Bedrzich, Anna ex Lusskovicz | Joannes Stopa, Barbara uxor | ex Kleczuw[ka].' The Stopa family of Klečůvka were also godparents in 1727 (S0229) and probably in 1737 (S0215), so these children are very probably of one couple. Probably a younger sister of Anna Bedřichová (P0324), not proved, so Catharina is in the tree as probable only (P0337)."
+    },
+    {
+      "id": "S0232",
+      "title": "Wenzel, son of Wenzel Bedřich and Anna, baptism 22 Feb 1732, Lužkovice (Zlín book 4154, scan 240 right)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1732-02-22",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02400.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02400.jp2",
+      "local_image": "media/novosad/mza_4154_scan240_wenzel_bedrich_birth_1732.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened; the heading 'Februarius' 1732 is on the left page, 'Martius' follows below. 'Maximilianus Wendebaum Coop. Zlin. | 22 | Wenceslaus | Wenceslaus Bedrzich, et Anna uxor, Lusskovitio | Wenceslaus Stopa, et Barbara Avia ejus Stopin | ambo Kletczuvka.' 'Avia ejus' is 'his grandmother': most likely the grandmother of the godfather Wenzel Stopa, because this register uses 'mater ejus' and 'soror ejus' after a godfather in that way; if it meant the child's grandmother, the mother Anna could have been born Stopa. Not proved. The Stopa family of Klečůvka were also godparents in 1727 (S0229) and 1729 (S0231) and probably in 1737 (S0215), so these children are very probably of one couple. Probably a younger brother of Anna Bedřichová (P0324), not proved, so Wenzel is in the tree as probable only (P0338)."
+    },
+    {
+      "id": "S0233",
+      "title": "Rosina, daughter of Wenzel Bedřich and Anna, baptism 29(?) Oct 1734, Lužkovice (Zlín book 4154, scan 251 right)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1734-10-29 (day uncertain)",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02510.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02510.jp2",
+      "local_image": "media/novosad/mza_4154_scan251_rosina_bedrich_birth_1734.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened; the heading 'October' is at the top of the right page, the year 1734 comes from the heading on scan 248. 'Idem [Franciscus Hutter, Cooperator Loci] | 29(?) | Rosina | Wenceslaus Bedrzich, Anna uxor ejus | Joannes Stopa Kleczuvka, Rosina filia Nicolai Stopa Weselio | Luskovitio.' The day is 28 or 29; 29 is more likely, because the 8 in the row above has a different shape. The Stopa family were also godparents in 1727 (S0229), 1729 (S0231) and 1732 (S0232) and probably in 1737 (S0215), so these children are very probably of one couple. Probably a younger sister of Anna Bedřichová (P0324), not proved, so Rosina is in the tree as probable only (P0339)."
+    },
+    {
+      "id": "S0234",
+      "title": "Joseph, son of Martin Mareček and Rosina, baptism 8 Mar 1736, Jaroslavice (Zlín book 4154, scan 256 right)",
+      "type": "Parish birth register",
+      "parish": "Zlín",
+      "date": "1736-03-08",
+      "archive_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02560.jp2",
+      "image_url": "https://www.mza.cz/actapublica/matrika/detail/3963?image=216000010-000253-003371-000000-004154-000000-FM-B09734-02560.jp2",
+      "local_image": "media/novosad/mza_4154_scan256_joseph_marecek_birth_1736.png",
+      "reliability": "high",
+      "priority": "primary",
+      "notes": "Read 2027-01-01 from the page the user opened; '1736' is headed on the left page, 'Martius' on the right. 'Idem [Josephus Hutter, Parochus loci] | 8 | Josephus | Martinus Mareczek, Rosina uxor | Jacobus Filecz et Catharina uxor ejus | omnes Jaroslavicio.' The row above is a spoiled first version of the same entry and is crossed out. Possibly Josef Mareček (P0320), who married Anna Novosadová (P0319) in 1780 (S0204): the father's name agrees, the marriage was entered under Jaroslavice, and the widow of Martin Mareček of Želechovice was called Rosina too (S0211, S0213). Against it: he would have been almost 44, the bride about 30, and a couple of the same names lived at Želechovice in 1746. Not proved, so no birth date is set."
     }
   ]
 }
