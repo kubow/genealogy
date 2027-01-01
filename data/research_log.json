@@ -616,5 +616,454 @@
       "Mořkov marriages (inv. no. 2066), 18 Sep 1804 or soon after, no. 101, scan 15: Georg, 23, son of Martin Barton, cottager, × Rosina, 23, daughter of Johann Czernoch: no link known"
     ],
     "method_notes": "Veřovice marriages, inv. no. 2144: even left page p = scan (p+2)/2, e.g. p. 18 and 19 = scan 10. 'Wernsdorf' in the entries is Veřovice. The Mořkov marriage book before 1845 was found by the user: O 1784–1844, sign. NJ VIII 4, inv. no. 2066, 48 scans, https://digi.archives.cz/da/permalink?xid=be873766-f13c-102f-8255-0050568c0263 (link built from the address of the open book). Mořkov marriages, inv. no. 2066: scan 17 = 1807, scan 44 = 1842. Around 1804 a single groom is usually entered as 'Johann des Andreas Barton Häuslers Sohn', so the surname stands after the father's name; widowers and householders have no father named."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad (Mladcová) — grandparents of Tomáš found through his brother Franz, 1836",
+    "summary": "Franz Nowosad, born and baptised 17 December 1836 at Mladcová no. 35 (S0166, book 4177, p. 61, scan 31), son of Joseph Nowosad, farmer, and Rosina Doležal: the parents and house of Tomáš (P0170), so his brother (P0285). The entry names the grandparents: Nikolaus Novosad, cottager in the Želechovice pasekas (P0281), and Anna (P0282), daughter of Johann Martinetz(?) (P0279); Thomas Doležal, farmer in Lípa(?) (P0283), and Katharina (P0284), daughter of Johann Leiterbach(?) (P0280). All six were dead by then. The Novosad line now reaches generation 9.",
+    "open_questions": [
+      "Baptism of Tomáš Novosad, about 1819–1820: Želechovice or Lípa area, or the Zlín town register",
+      "Marriage of Josef Novosad and Rosina Doležal, before about 1820, probably in the parish of Lípa or Želechovice",
+      "Second Franz Nowosad, fol. 67 of book 4177: another son of the same parents? Then the Franz of 1836 probably died young",
+      "Surnames Martinetz(?) and Leiterbach(?), village Lippa(?)"
+    ],
+    "negative_searches": [
+      "Mladcová births index 1784–1864 (book 4177, scan 79), whole N column: no Thomas Novosad about 1820, no Novosad at all before fol. 61 (1836)."
+    ],
+    "corrections": [
+      "P0175 Rosina: birth surname 'Dozal / Doložal (Doležal?)' changed to 'Doležalová'.",
+      "S0057: folio numbers of Franz (97, not 100) and Josepha (115, not 119)."
+    ],
+    "method_notes": "MZA worked normally: scans 79 and 31, opened and zoomed by the user."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad (Mladcová no. 35) — second Franz, 1838",
+    "summary": "Franz Nowosad, born 24 July 1838 at no. 35 (S0167, book 4177, p. 67, scan 34), is a son of Joseph Nowosad the younger, Viertler, and Mariana Skubal, not of Rosina Doležal. The father of the younger Joseph was Joseph Nowosad, retired farmer in Mladcová, his mother the late Mariana Haladek(?) of Želechovice. Probably the older Joseph is P0174, who then married twice. Godparents Franz Schmigura, Passeker in Zlín, and his wife Veronika: P0176 and P0177.",
+    "open_questions": [
+      "Is the retired farmer Joseph (1838) the same man as P0174? Marriage of Joseph Nowosad × Rosina Doležal: was he a widower?",
+      "Was Mathias Pastirik, Passeker in Zlín, related to František Pastyřík (P0172)?"
+    ],
+    "corrections": [
+      "The guess in the previous entry that the second Franz was a child of the same parents is wrong; the fate of Franz born 1836 stays open."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Pastyřík (Mladcová) — marriage index",
+    "summary": "The marriage of František Pastyřík (P0172) and Terezie Dohnalková (P0173) is not in the Mladcová index, so they probably married in the bride's parish (she came from Klečůvka).",
+    "open_questions": [
+      "Baptisms of children of František Pastyřík and Terezie in Mladcová, about 1855–1865: they should name all four grandparents"
+    ],
+    "negative_searches": [
+      "Mladcová marriages index 1784–1924 (book 4196, scan 85, letter P): Pastyřík grooms are only Joseph × Marina Martinetz(?) of Bohuslavice(?) fol. 5, Franz × Magdalena Malenin(?) fol. 8, Johann × Elisabeth Stuchly fol. 13, Joseph fol. 22, Johann × Rosina Slezak fol. 56."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Pastyřík (Mladcová) — parents of František",
+    "summary": "Franz Pastyřík, born 18 February 1861 at Mladcová no. 43, died 24 February 1863 (S0168, P0288), son of František Pastyřík (P0172) and Terezie Dohnalková (P0173). The entry names František's parents: Johann Pastyřík, cottager in Mladcová (P0286), and the late Elisabeth née Stuchlik (P0287). Terezie's father was already dead; his first name is not given.",
+    "open_questions": [
+      "Marriage of Johann Pastyřík × Elisabeth Stuchly, Mladcová marriages 4196, fol. 13 = about scan 9",
+      "Parents of Terezie Dohnalková, of Klečůvka",
+      "Is the Franz Pastirzik of fol. 46 in book 4177 František (P0172)?"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Pastyřík (Mladcová) — marriage of Johann, 1825",
+    "summary": "Johann Pastyřík (P0286), cottager, 27, married Elisabeth Stuchly (P0287), 27, daughter of the late Ignatz Stuchly, Passeker of Zlín (P0289), on 24 July 1825 (S0169, book 4196, scan 8). The groom's father is not named.",
+    "open_questions": [
+      "Baptism of Johann Pastyřík, about 1798: index of book 4177 has Pastirzik Johan, fol. 19 = scan 10",
+      "Baptism of František (P0172): index has Pastirzik Franz, fol. 46 = scan 24, about 1826 by position"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Pastyřík (Mladcová) — candidate baptism of Johann, 1800",
+    "summary": "Johann Pastirzik, baptised 5 May 1800 at Mladcová no. 8 (S0170, book 4177, fol. 19, scan 10), son of Joseph Pastirzik, lodger, and Marina Martinak. He is the only Johann Pastirzik in the index before 1825, but would have been 25, not 27, at the marriage of Johann (P0286) in July 1825. Kept as a source.",
+    "open_questions": [
+      "Death of Johann Pastyřík (P0286), after February 1861: his age",
+      "Is he the same as Johann of 1800, or was he born elsewhere about 1798?"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Pastyřík (Mladcová) — baptism of František, 1827",
+    "summary": "František Pastyřík (P0172) was born and baptised on 12 January 1827 in Mladcová (S0171, book 4177, fol. 46, scan 24), son of Johann and Elisabeth, daughter of the late Ignatz Stuchly. Johann's parents are not named.",
+    "open_questions": [
+      "Do the later Pastirzik baptisms name Johann's parents? Index: Barbara fol. 5? (54 or 59), Joseph fol. 67 = scan 34, Johann fol. 68 = scan 35, Franziska fol. 76 = scan 39; entries of 1836 and 1838 give grandparents"
+    ],
+    "corrections": [
+      "P0172: birth date 'c. 1830–1845 (est.: daughter b. c.1865)' replaced by 1827-01-12."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Pastyřík (Mladcová) — grandparents of František, 1838",
+    "summary": "Johann Pastyřík, born 8 December 1838 at no. 47 (S0172, P0295), son of Johann (P0286) and Elisabeth (P0287). The entry names Johann's parents, Joseph Pastyřík (P0292) and the late Mariana (P0293), daughter of the late Johann Martinetz of Pozlovice (P0290), and Elisabeth's mother, the late Rosina (P0294), daughter of the late Wenzel Pekařík of the Zlín pasekas (P0291). This settles the baptism of 1800 (S0170) as Johann's. The Pastyřík branch reaches generation 9.",
+    "open_questions": [
+      "Marriage of Joseph Pastyřík × Marina Martinetz, Mladcová marriages 4196, fol. 5, before May 1800",
+      "Was Johann Martinetz of Pozlovice related to the Johann Martinetz(?) of Želechovice (S0166)?"
+    ],
+    "negative_searches": [
+      "Book 4177, p. 67, scan 34: Joseph Pastiřik, born 9 September 1838, no. 47, is a son of Joseph Pastiřik, village herdsman(?), son of the late Franz and Kristina(?) Skyba, and Anna Schenkerzik: another family line, not entered."
+    ],
+    "corrections": [
+      "P0286: birth 'c. 1798 (age 27 in Jul 1825)' replaced by the baptism of 5 May 1800.",
+      "Bohuslavice(?) in the index entry for Marina Martinetz is Pozlovice."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Šmigura (Zlín) — marriage of 1819",
+    "summary": "Franz Schmigura, weaver, married Veronika, daughter of the late Fabian Skubal, weaver, in Zlín on 16 February 1819 (S0173, book 4184, fol. 72, scan 38). Probably P0176 and P0177, whose surname would then be Skubal, not Hříbal. If so, Mariana, wife of the younger Joseph Nowosad (S0167), was probably her sister, and their mother may be Rosina, daughter of Mathias Pastirik.",
+    "open_questions": [
+      "Mother's surname in the marriage of Thomas Nowosad × Veronika Schmigura, 1848 (S0059, scan 98): Skubal or Hříbal?"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Šmigura and Skubal (Zlín) — surname settled",
+    "summary": "The marriage of Tomáš Novosad, 1848 (S0059, scan 98), was read again: the bride's mother is 'Veronika, geborene Fabian Skubal, Passeker in Zlin'. With the marriage of 1819 (S0173) this gives P0177 the surname Skubalová and her father Fabian Skubal (P0296), generation 8. The same entry confirms Rosina née Doležal 'in Lippa' (Lípa).",
+    "open_questions": [
+      "Mother of Veronika Skubalová, born about 1793–1794: Rosina, daughter of Mathias Pastirik (S0167)? Her baptism in Zlín",
+      "Father of Franz Šmigura, born about 1793"
+    ],
+    "corrections": [
+      "P0177: 'Veronika (or Theresia)', born 'Hříbal(?)', changed to Veronika, born Skubalová; birth 'c. 1795–1810 (est.: daughter b. c.1828)' to c. 1794.",
+      "P0176: birth 'c. 1795–1808 (est.: daughter b. c.1828)' changed to c. 1793; surname without question mark."
+    ],
+    "method_notes": "MZA scans opened by the user in the visible window loaded normally all session. At about 13:29 three scripted catalogue searches (curl, no scans) were all refused with HTTP 403; not retried. Look up books in the browser only."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Pastyřík (Mladcová) — marriage of Joseph, 1796",
+    "summary": "Joseph Pastyřík (P0292), 20, son of Franz (P0297), married Marina (Mariana, P0293), 23, daughter of the late Johann Martinetz of the market town Pozlovice, on 8 September 1796 (S0174, book 4196, fol. 5, scan 4).",
+    "open_questions": [
+      "Baptism of Joseph Pastyřík, about 1776, before the Mladcová books start in 1784: Zlín births; would name his mother"
+    ],
+    "method_notes": "The user opened this scan after the 403 for the script; the window kept working normally."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — search for the baptism of František, about 1798",
+    "summary": "Zlín births 1784–1828 with its own index are book 4156 (MZA detail 3965, 226 scans), found by the user. No Franz Tureček of 1797–1798 was seen in the T column of the index (scan 222). Entries that look like Turczek: Victoria fol. 16, Anna 32, Anna 43, Franz 54 (about 1790), Philipp about 75, Thomas about 96, Anna 127 (about 1798); parents not checked.",
+    "open_questions": [
+      "Are the Turczek children of 1785–1798 those of David (P0250) and Rosina (P0251)?",
+      "Was František (P0224) left out of the index, or baptised elsewhere?"
+    ],
+    "negative_searches": [
+      "Book 4156, fol. 157, scan 79: Franz Joseph, 16 July 1802, no. 1, son of Joseph Tuczek(?) and Anna: not František Tureček (P0224)."
+    ],
+    "method_notes": "Book 4156: scan in the viewer = (odd folio + 1) / 2, even folio / 2 + 1; fol. 157 = scan 79. The file number in the address is higher by 2."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — baptism of František, 1826",
+    "summary": "František Tureček (P0226) was born on 5 February 1826 at Zlín no. 140 (S0175, book 4156, fol. 330, scan 181), illegitimate son of Anna, daughter of Johann Barwirz, tailor (P0249). A later note in the father's column names František Tureček, stocking-maker, and the legitimation by marriage: direct proof of the link to P0224.",
+    "corrections": [
+      "P0226: birth '1826' replaced by 1826-02-05, place Zlín no. 140.",
+      "P0249: confidence 'probable' changed to 'confirmed'.",
+      "Scan formula for book 4156 in the earlier entry holds only for the older part: fol. 330 = scan 181."
+    ],
+    "negative_searches": [
+      "Book 4156, fol. 127, scan 64: Anna Barbara, 14 November, no. 1, daughter of Joseph, Waldbereiter, and Anna: the same Tuczek(?) family as fol. 157, not Tureček."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček and Novosad (Zlín) — baptisms of January 1789",
+    "summary": "One page of book 4156 (fol. 43, scan 23) has Anna (P0298), daughter of David Tureczek and Rosina Skubalin, no. 118 (S0176), and Veronika, daughter of Fabian Skubal and Rosina Pastirzikin (S0177), probably P0177. New ancestors, probable: P0300 Rosina Pastyříková and her father P0299 Mathias (S0167).",
+    "corrections": [
+      "P0250 and P0251: confidence 'probable' changed to 'confirmed'; maiden name Skubalová is now read clearly.",
+      "Scan formula for book 4156: fol. 43 is on scan 23, one more than the formula gives."
+    ],
+    "open_questions": [
+      "Is the Veronika of 1789 P0177 (age 25(?) in Feb 1819), or was there a later sister of the same name?",
+      "Are Rosina Skubalová (P0251) and Fabian Skubal (P0296) related?",
+      "Franz Šmigura: index has fol. 60 (about 1791) and about fol. 96 (about 1794–1795)."
+    ],
+    "negative_searches": [
+      "Index S of book 4156, scan 217, fol. 1–110: no other Veronika Skubal read; fol. 64–66 faded."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — children of David and Rosina; Novosad — Franz Šmigura",
+    "summary": "Thomas Tureček (P0301), baptised 19 Dec 1794, is another child of David and Rosina (S0178, book 4156, fol. 96, scan 50). First candidate for Franz Šmigura (P0176): fol. 60, scan 32, 25 January, probably 1791, no. 21, son of Wenzel Schmigura, weaver, and Veronika Schubin; not linked, because the entry at about fol. 96 must be compared.",
+    "open_questions": [
+      "Which Franz Šmigura married in 1819: fol. 60 or about fol. 96?",
+      "Victoria fol. 16, Anna fol. 32, Franz about fol. 54 and Philipp about fol. 75 may also be children of David and Rosina."
+    ],
+    "method_notes": "Book 4156: fol. 43 = scan 23, fol. 60 = scan 32, fol. 96 = scan 50, fol. 127 = scan 64, fol. 157 = scan 79."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — Franz Šmigura",
+    "summary": "Franz Schmigura, baptised 21 Nov 1794 at Zlín no. 287 (S0179, book 4156, fol. 95, scan 49), is probably P0176: the 1819 marriage has the same house number. Parents added as probable: P0302 Joseph, weaver, and P0303 Anna.",
+    "open_questions": [
+      "Mother's two surnames: Czizikin(?) vel Stawianikin(?).",
+      "The second house number in S0173, read 297, may be 299, the house of Veronika's baptism in 1789 (S0177): compare on a closer view."
+    ],
+    "negative_searches": [
+      "Book 4156, fol. 60, scan 32: Franz Schmigura, 25 January, probably 1791, no. 21, son of Wenzel, weaver, and Veronika Schubin; less likely P0176 because of the house. Fol. 96, scan 50: no Šmigura."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — baptism of Anna Barvířová (P0225), about 1803",
+    "summary": "Index B of book 4156 (scan 198) lists Anna Barwirz at fol. 133, about 138, 150, 157, 183 and 192; none between fol. 158 and 170, the years around 1803. Wanted: father Johann Barwirz, tailor (S0175).",
+    "negative_searches": [
+      "Fol. 157, scan 79: Anna, July 1802, no. 350, daughter of Nikolaus Barwirz, shoemaker, and Franziska: not P0225.",
+      "Fol. 150, scan 76: Anna, 19 September 1801, daughter of Florian Barwirz, shoemaker, and Theresia Machanin: not P0225."
+    ],
+    "open_questions": [
+      "Still to check: fol. 183 (about scan 92), about 138 (scan 70), 133 (scan 67) and 192 (scan 97)."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — baptism of Anna Barvířová (P0225)",
+    "summary": "Candidate at fol. 183, scan 92: Anna, 30 May 1805 or 1806, no. 30, daughter of Johann Barwirz and Theresia Thorz(?) (S0180). The father is a shoemaker, while S0175 calls him a tailor, so she is not linked.",
+    "open_questions": [
+      "Still to check: fol. about 138 (scan 70), 133 (scan 67) and 192 (scan 97).",
+      "Was there one Johann Barwirz or two, a shoemaker and a tailor?"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — baptism of Anna Barvířová (P0225)",
+    "summary": "The Anna Barwirz with a faded folio number in index B is at fol. 136, scan 69, not 138; she is not P0225.",
+    "negative_searches": [
+      "Fol. 136, scan 69: Anna Barbara, 28 February 1800, no. 30, daughter of Thomas Barwirz, shoemaker, and Mariana Witaskova(?): not P0225.",
+      "Fol. 138, scan 70: the Barwirz child is Mariana, daughter of Nikolaus, shoemaker; no Anna Barwirz."
+    ],
+    "open_questions": [
+      "Still to check: fol. 133 (scan 67) and 192 (scan 97)."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — baptism of Anna Barvířová (P0225)",
+    "summary": "Anna, baptised 5 Oct 1799 at Zlín no. 19, daughter of Johann Barwirz, tailor, and Anna Adamkin (S0181, book 4156, fol. 133, scan 67), is probably P0225. Her mother is added: P0304 Anna Adamková. The shoemaker's daughter of S0180 is now unlikely.",
+    "open_questions": [
+      "Fol. 192 (about scan 97, c. 1807) has one more Anna Barwirz; check that she is not a later child of the same parents.",
+      "Marriage of Johann Barwirz and Anna Adamková, before Oct 1799, book 4184."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — baptism of Anna Barvířová (P0225)",
+    "summary": "All six Anna Barwirz entries read in index B of book 4156 are checked. Only the one of 5 Oct 1799 (S0181) has a tailor named Johann as father, so she stays the probable P0225. Next: the marriage of Johann Barwirz and Anna Adamková, before Oct 1799, book 4184.",
+    "negative_searches": [
+      "Fol. 191, scan 96 (the index number was read as 192): Anna, 8 October, c. 1807, no. 25, daughter of Philipp Barwirz, shoemaker, and Barbara Wlczek(?): not P0225.",
+      "Fol. 192 and 193, scan 97: no Anna Barwirz."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad and Tureček — three birth dates",
+    "summary": "Estimated births of Veronika Skubalová, Franz Šmigura and Anna Barvířová replaced by the dates of their probable baptisms.",
+    "corrections": [
+      "P0177: birth 'c. 1794 (age 25 in Feb 1819)' replaced by 1789-01-20, Zlín no. 299(?) (S0177), probable; approved by the user.",
+      "P0176: birth 'c. 1793 (age 26 in Feb 1819)' replaced by 1794-11-21, Zlín no. 287 (S0179), probable; approved by the user.",
+      "P0225: birth '1803' replaced by 1799-10-05, Zlín no. 19 (S0181), probable; approved by the user."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček (Zlín) — marriage of Jan Barvíř and Anna Adamková",
+    "summary": "Johann Barwirz, tailor, married Anna, daughter of Thaddäus Adamek, on 18 Nov 1790, Zlín no. 120 (S0182, book 4184, fol. 14, scan 9). New ancestor in generation 9: P0305 Tadeáš Adamek.",
+    "open_questions": [
+      "Groom's age: 20 or 26?",
+      "Baptisms of Johann Barwirz and Anna Adamková are before 1784, so in an older Zlín book than 4156."
+    ],
+    "method_notes": "Book 4184, index letter B: earlier part scan 151, later part (fol. 99 on) scan 150. Fol. 14 = scan 9, left."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — marriages of Joseph Šmigura and Fabian Skubal",
+    "summary": "Neither marriage was read in index S of the Zlín marriages 4184 (scan 162, first column, fol. 2–29, 1784 to about 1800). Both couples probably married before 1784, or in another parish.",
+    "negative_searches": [
+      "Index S, fol. 2–29: no Joseph Schmigura, no Fabian Skubal. Schmigura grooms read: Peter, Karl (twice), Wenzel (twice), Franz, Johann, Peter. Skubal grooms read: Thomas fol. 10, Martin fol. 14, Valentin fol. 15."
+    ],
+    "method_notes": "Index S, fol. 11: Wenzel Schmigura – Veronika Schubin, parents of the other Franz (fol. 60 of book 4156), so he belongs to a separate family."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — marriage of Joseph Šmigura and Anna",
+    "summary": "Joseph Schmigura, widower from the Zlín pasekas, married Anna, daughter of the late Nikolaus Stavjenik(?), on 22 Jan 1782 (S0183, book 4155, p. 463, scan 234); probably the parents of Franz (P0176). New in generation 9: P0306 Mikuláš Stawianik(?).",
+    "open_questions": [
+      "House no. 303 in 1782, 287 in 1794: a move, or another Joseph?",
+      "Marriage of Fabian Skubal and Rosina Pastyříková: pages around scan 234."
+    ],
+    "method_notes": "Book 4155 (MZA detail 3964), Latin, no index. Scan 234: marriages Nov 1781 to Jan 1782, pp. 462–463. Scan 250: burials Feb to Aug 1756, p. 495."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — marriage of Fabian Skubal and Rosina Pastyříková",
+    "summary": "Book 4155, marriages from August 1778 to November 1783 (scans 227–238, the end of the marriage section) read from whole-page views: the couple is not there. They married before August 1778 or in another parish.",
+    "negative_searches": [
+      "Book 4155, scans 227 to 238 (pp. 448–470): no Fabian Skubal and no Pastirzik as groom or bride.",
+      "Index S of book 4184 (scan 162) read again from the saved screenshots: fol. 2–12 (1784 to about 1790) are clear, the only Skubal groom there is Thomas (fol. 10)."
+    ],
+    "open_questions": [
+      "Scan 235, 6 June 1782, no. 59: Cyrill, son of the late Nikolaus Stavzenik(?), potter in Zlín, married Barbara, daughter of Wenzel Slavik, potter. Is he a brother of Anna (P0303), and her father (P0306) the potter?",
+      "Scan 237, p. 469, 31 August 1783(?), Zlín no. 113(?): Joseph, son of Franz Nowosad of Želechovice, married Carolina, daughter of the late Martin Klatil of Zlín. No known link to our line; not added to the tree.",
+      "Barwirz marriages in Zlín, possible relatives of Johann Barwirz (Tureček line), not added to the tree: 17 Sept 1781 Florian, son of Sigismund (scan 233, p. 461); 16 Oct 1781 Joseph, son of the late Philipp (scan 233, p. 461); 13 Jan 1783 Cyrill(?), son of Johann (scan 236, p. 467, no. 203).",
+      "Other Skubal grooms on scan 232, p. 459, not added to the tree: 18 Feb 1781 Franz, son of the late Johann Skubal of Kudlov, no. 12, with Rosina, daughter of the late Anton Schimaczek(?) of Březnice; 1 May 1781 Martin, son of the late Martin Skubal of Březnice, with Veronika, widow of Franz Kaydosch(?), Kudlov no. 1. Fabian may come from one of these villages.",
+      "Scan 231, p. 456, 15 Oct 1780, Kudlov no. 40(?): Florian Skubal, son of Jakob Skubal of Kudlov, married Thecla, daughter of Nikolaus Daniczik(?) of Kudlov. The name is Florian, not Fabian; not added to the tree.",
+      "Scan 230, p. 454, 21 Jan 1780, Kudlov: Martin Suchli(?), son of Paul, married Catharina, daughter of Wenzel Skubal from the Zlín pasekas. Fabian was a Passeker in Zlín, so Wenzel may be his father; to be checked in the baptisms.",
+      "Scan 230, p. 454, 26 Jan 1780, Zlín no. 10(?): Joseph Barwitzky(?), son of the late Joseph, married Apollonia, daughter of Franz Stavjania(?). Possibly another Barwirz.",
+      "Scan 227, p. 448, 24 Aug 1778: Elisabeth, daughter of the late Mathias Skubal of Kudlov, married Joseph Schalena, widower, Jaroslavice. Another Kudlov Skubal family; not added to the tree."
+    ],
+    "method_notes": "Book 4155: the marriages end on scan 238 left (p. 470); the burials start on scan 238 right (p. 471) with January 1750."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — baptism of Tomáš Novosad, about 1819–1820",
+    "summary": "Index N of the Zlín births 4156 (scan 214, whole page) has no Thomas Nowosad for 1819–1820. He was not baptised in Zlín town or the entry was not indexed.",
+    "negative_searches": [
+      "Book 4156, index N, scan 214: no Nowosad after fol. 142; between fol. 254 and 294 only two Nesesta(?) entries.",
+      "Joseph Nowosad of fol. 32 is not P0174: the entry of 14 April 1787(?) (scan 18) is an unnamed boy baptised by the midwife, son of Joseph Nowosad, lodger, and Carolina Klatilin."
+    ],
+    "open_questions": [
+      "Other Nowosad entries read in this index, parents not checked: Anna fol. 8, Thekla fol. 41, Ignaz(?) fol. 64, Thomas fol. 111(?), Karoline(?) about fol. 139. Probably children of the same Joseph and Carolina."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Tureček — Anna 1787",
+    "summary": "Found on the same page as the Nowosad entry: Anna, daughter of David Tureček, stocking-maker, and Rosina Skubalová, 11 Apr 1787(?), Zlín no. 199 (S0184, P0307).",
+    "open_questions": [
+      "Victoria fol. 16, Franz about fol. 54 and Philipp about fol. 75 may also be children of David and Rosina.",
+      "Death of the elder Anna before January 1789 not searched."
+    ],
+    "method_notes": "Book 4156: fol. 32 and 33 = scan 18."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — baptism of Tomáš Novosad found in Želechovice",
+    "summary": "Thomas Nowosad, born and baptised 6 August 1819 in Želechovice no. 106 (S0185, book 4988, p. 130, scan 67), son of Joseph Nowosad, Passeker, and Rosina, daughter of the late Thomas Doležal of Lípa.",
+    "corrections": [
+      "P0170 Tomáš: birth 'c. 1820' -> 1819-08-06, Želechovice no. 106.",
+      "P0283 Thomas Doležal: died before 1836-12-17 -> before 1819-08-06 (S0185)."
+    ],
+    "open_questions": [
+      "Josef (P0174): index N has Joseph 1784 fol. 3 and Joseph 1788 fol. 17; the parents should be Nikolaus and Anna Martinetz(?).",
+      "Possible siblings of Josef in index N: Martin 1786 fol. 9, Veronika 1787 fol. 14, Theresia 1793 fol. 34, Anna 1795 fol. 41.",
+      "Possible siblings of Tomáš in index N: Joseph 1809 fol. 92, Franz 1811 fol. 104, Anna 1812 fol. 106, Joseph, Theresia and Rosina 1813 fol. 112-113, Anna 1816(?) fol. 120, Anna 1818 fol. 126, Franz 1821 fol. 138-139, Anna 1823 and 1824, Johann and Rosalia 1825, Franz 1828, Franziska 1830, Joseph 1831. Two Joseph Nowosads had children in 1819: the other one's wife was Anna (Theresia, 20 July 1819, no. 104, p. 130)."
+    ],
+    "method_notes": "Book 4988 (Želechovice births 1784–1855, MZA detail 4842): address number = scan; p. 130 = scan 67 right; index N scan 160, with years."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — baptism of Josef Novosad",
+    "summary": "Joseph, son of Nikolaus Nowosad, lodger, and Anna Martischin(?), baptised 22 October 1784 in Želechovice no. 106 (S0186, book 4988, p. 3, scan 2): P0174. The other Joseph (July 1788, p. 17, scan 9) is a son of Martin Nowosad, lodger, and Elisabetha Lazlin(?).",
+    "corrections": [
+      "P0174 Josef: birth 'c. 1780–1800 (est.: son b. c.1820)' -> 1784-10-22."
+    ],
+    "open_questions": [
+      "Siblings of Josef: Martin 1786 p. 9, Veronika 1787 p. 14, Theresia 1793 p. 34, Anna 1795 p. 41 may be children of Nikolaus or of Martin Nowosad."
+    ],
+    "method_notes": "Book 4988: p. 2 and 3 = scan 2, p. 6 and 7 = scan 4 (even page left at the start; p. 130 = scan 67 right).",
+    "negative_searches": [
+      "Book 4988, p. 17, scan 9: Joseph Nowosad of July 1788 has the parents Martin and Elisabetha, so he is not P0174. He may be the Joseph whose wife Anna had Theresia in July 1819 (p. 130)."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — marriages in Želechovice (book 5007)",
+    "summary": "Index N of the Želechovice marriages 5007 (scan 90) has 'Nowosad Joseph mit Marina Zaludkin', year read 1800(?), and a sign like './.' instead of a folio; the row stands between 1794 and 1808. She may be the Mariana 'Haladek(?)' of S0167, so the surname there may be Žaludek. Found on the way: Veronika, daughter of Nikolaus Nowosad, Passeker, married Franz Swačina on 27 Jan 1807 (S0187, P0308, P0309). The marriage itself is on fol. 17, scan 11: 4 Feb 1800, Joseph, son of Niklas Nowosad, 17, and Marina, daughter of Wenzl Žaludek, 20 (S0189, P0310).",
+    "negative_searches": [
+      "Book 5007, index N, scan 90: no Joseph Nowosad with Rosina Doležal. They probably married in her parish (Lípa).",
+      "Book 5007, scans 12 to 16 (fol. 18–27, January 1801 to January 1809), read in halves: no Joseph Nowosad as groom."
+    ],
+    "open_questions": [
+      "Other Nowosad grooms in index N: Peter and Anna Bieleja(?) 1787 fol. 4, Johann and Susanna Ronga(?) 1788 fol. 5, Martin and Marina Polepil(?) 1794 fol. 10, Joseph and Anna Bieleja(?) 1811 fol. 30, Franz and Franziska Jakubek(?) 1857 fol. 94.",
+      "Joseph Žaludek, farmer in Želechovice, is a frequent witness about 1808 and the likely father of Mariana (S0167 'Joseph Haladek(?), Bauer in Želechowitz').",
+      "Thomas Doležal, farmer in Lípa, dead before 8 Feb 1803 (S0188): the father of Rosina (P0175)? Deaths of Lípa to be checked.",
+      "The father of Marina is Wenzl in 1800 and Joseph in S0167 (1838).",
+      "Younger Joseph Nowosad of Mladcová: index N of the births 4988 has Joseph 1809 p. 92 and Joseph 1813 p. 112."
+    ],
+    "method_notes": "Book 5007 (Želechovice marriages 1784–1872, MZA detail 4851): index N scan 90. Fol. 20/21 = scan 13, 22/23 = 14, 24/25 = 15, 26/27 = 16."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — children of Josef Novosad and Marina Žaludek (book 4988)",
+    "summary": "Theresia, born 23 Sep 1813 in Želechovice no. 106, daughter of Joseph Nowosad and Marina, daughter of the late Wenzel Žaludek (S0190, P0311): a half-sister of Tomáš. On the same scan Veronika Swačina, granddaughter of Nikolaus Nowosad, who was dead by 15 Jul 1813 (S0191). Anna, 9 Jun 1816, no. 106, daughter of Joseph Nowosad and Rosina Doležal (S0192, P0312): a full sister of Tomáš. Logged only: Theresia Swačina, no. 38, 4 May 1815, entered later at the end of 1815 (p. 119), another granddaughter of Nikolaus Nowosad. A second Anna, 20 Jul 1818, same parents and house, baptised by the midwife in an emergency (S0193, P0313).",
+    "corrections": [
+      "P0281 Nikolaus: death 'before 1836-12-17 († per S0166)' -> before 1813-07-15.",
+      "P0310 Marina: death 'before 1819-08-06' -> between 1813-10-28 and 1816-06-09.",
+      "P0283 Thomas Doležal: death 'before 1819-08-06 († per S0185)' -> before 1816-06-09."
+    ],
+    "negative_searches": [
+      "Book 4988, p. 92, scan 48: Joseph, 2 Jan 1809, no. 103, is a son of Franz Nowosad, Passeker, and Elisabeth, daughter of Johann Piwoda(?); not a son of Josef P0174.",
+      "Book 4988, p. 112, scan 58: Joseph, 30 Jul 1813, no. 14, is an illegitimate son of Elisabeth, daughter of the late Johann Nowosad; not a son of Josef P0174."
+    ],
+    "open_questions": [
+      "Baptism of the younger Joseph Nowosad of Mladcová no. 35 (S0167): neither Joseph of 1809 nor of 1813 fits.",
+      "The second marriage of Josef (to Rosina Doležal) falls between 18 Mar 1814 and 9 Jun 1816 (death of Marina: S0194).",
+      "Franz Nowosad, single, witness in 1800 (S0189), and Franz Nowosad, Passeker no. 103 in 1809: a brother of Josef?",
+      "Deaths of both girls named Anna (P0312, P0313), of Marina (P0310, 1813–1816) and of Nikolaus (P0281, 1807–1813): Želechovice deaths 5024, with index."
+    ],
+    "method_notes": "Book 4988: p. 91/92 = scan 48, p. 111/112 = scan 58. P. 119/120 = scan 62. P. 125/126 = scan 65."
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — deaths in Želechovice (book 5024)",
+    "summary": "Index N of the Želechovice deaths 5024 read whole (scan 106 right, end on scan 107 left). Nowosad rows, folio only: Franz 3, Barbara 8, Martin 8, Anna 11, Peter 11, Wenzl 13, Elisabeth 26, Wenzl 36, Elisabeth 38, Theresia 41, Franz 44, Anna 51, Marina 55, Theresia 56, Marina 62, Anna 69, Veronika 70, Joseph 73, Marina 76, Franz 80, Theresia 83, Martin 84, Anna 84, 85, 90, Theresia 91, Anna 96, Franz 98, Anna, Rosina(?) and Susanna 99, Johann 101; with years: Joseph 1830 fol. 105, Franz 1830 fol. 105, Franz 1833 fol. 111, Anna 1840 fol. 129, Theresia 1842 fol. 131, two faint rows about 1850 fol. 148, Elisabeth 1852 fol. 150, Franz 1863 fol. 175. Marina fol. 76 = the first wife of Josef, died 18 Mar 1814 in no. 106 (S0194, P0310). Anna fol. 69 = a daughter of Josef, about 14(?) days old, buried 1 Mar 1812 from no. 106 (S0195, P0314). On p. 64 and 65 (1810): Joseph Martisch, Passeker, 60, 1 May, and Franz Martisch, Passeker, 35, 12 December, both no. 113; the surname of Nikolaus's wife Anna. Not linked. Anna fol. 85 = P0313, died 20 Jul 1818, the day of her birth (S0196). Anna fol. 84 = P0312, died 16 Dec 1817, one year old (S0197). Theresia fol. 83 = P0311, died 6 Oct 1817, four years old (S0198). Anna fol. 96 = a daughter of Josef, lived a quarter of an hour, 7 May 1824, no. 106 (S0199, P0315); the family was still in Želechovice then. Anna fol. 99 = Anna Martisch (P0282), widow of Nikolaus, died 18 Sep 1826 in no. 106, aged 78 (S0200). Rosina fol. 99 = a daughter of Josef, one year old, 18 Dec 1826, no. 106 (S0201, P0316). Franz fol. 98 = a son of Josef, five years old, 7 Apr 1826, no. 106 (S0202, P0317).",
+    "negative_searches": [
+      "Book 5024, index N: no Nikolaus Nowosad (P0281). The rows 'Niklas' on fol. 35 and 44 are Nedbalek. He may be missing from the index or have died in another parish.",
+      "Book 5024, scans 29 to 39 (p. 54–75, late December 1806 to July 1813) read entry by entry: no Nikolaus Nowosad. Only the lower half of scan 39 was not opened (last days of December 1812). He died in another parish, was left out, or died before January 1807 without being marked as dead in S0187.",
+      "Not ours: Joseph fol. 73, 18 days, 1 Aug 1812, no. 104, son of the cottager Joseph Nowosad; Veronika fol. 70, 5 years, 28 Mar 1812, no. 104, child of Martin Nowosad, Passeker. No. 104 = family of Martin, no. 106 = family of Nikolaus.",
+      "Not ours: Marina fol. 62, about 40, September 1809, no. 104, wife of Martin Nowosad, Passeker.",
+      "Not ours: Theresia fol. 56, 12 years, 26 July 1807, no. 139, daughter of Johann Nowosad; Marina fol. 55, 20 days, 10 April 1807, no. 103, daughter of Franz Nowosad, Passeker.",
+      "Not ours: Martin fol. 84 = Martin Nowosad, Passeker, no. 104, died 11 November 1817, aged 60. Joseph, 1 year, son of Franz Swačina, no. 38, 26 August 1817 (p. 83): grandson of Nikolaus, not added.",
+      "Not ours: Theresia fol. 91, 1 year 2 months, 25 September 1820, no. 104, daughter of Joseph Nowosad; Anna fol. 90, 9 months, 10 July 1820, no. 136, daughter of Franz Nowosad.",
+      "Not ours: Susanna fol. 99, 56, January 1827, wife of Johann Nowosad, Passeker."
+    ],
+    "open_questions": [
+      "The second marriage of Josef falls between 18 Mar 1814 and 9 Jun 1816.",
+      "Leiterbach in no. 32: Franz, 70, 30 July 1808 (p. 59), his widow Justina, 60, 26 July 1809 (p. 61); related to Katharina, mother of Rosina Doležal (P0284), whose father was Johann Leiterbach?",
+      "Joseph Martisch's wife Anna, 70, died 21 October 1808 (p. 59).",
+      "Joseph Žaludek, farmer, no. 74, died 6 December 1820 aged 52 (p. 91): born about 1768, so not the father of Marina (P0310).",
+      "The family moved to Mladcová between December 1826 and December 1836."
+    ],
+    "method_notes": "Book 5024 (Želechovice deaths 1784–1867, MZA detail 4856, film FM-B09973, 113 scans): address number = scan x 10; index N scans 106 and 107. Fol. 105 = 1830, fol. 114 = 1834. P. 76/77 = scan 40 (even page left), 1814. P. 68/69 = scan 36, 70/71 = 37, 72/73 = 38, 74/75 = 39. P. 62/63 = scan 33, 64/65 = 34, 66/67 = 35. P. 54/55 = scan 29, 56/57 = 30, 58/59 = 31, 60/61 = 32. P. 82/83 = scan 44, 84/85 = scan 45 (the count shifts by one between p. 77 and 82). P. 90/91 = scan 48, 96/97 = scan 51. P. 98/99 = scan 52, 1826.",
+    "corrections": [
+      "P0310 Marina: death 'between 1813-10-28 and 1816-06-09 (godmother in October 1813; Josef's child by his next wife, S0192)' -> 1814-03-18.",
+      "P0279 Johann: surname 'Martinetz(?)' -> Martisch; P0282 Anna: 'Martinetzová(?)' -> Martischová (S0166 read again, S0186; approved by the user).",
+      "P0282 Anna: death 'before 1836-12-17 († per S0166)' -> 1826-09-18; birth '' -> c. 1748."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "branch": "Novosad — marriages and births in Želechovice (book 4987)",
+    "summary": "Marriage of Nikolaus Novosad (P0281) and Anna Martisch (P0282) found: 8 Nov 1778 (S0203). His father is Franz Novosad (P0318), one generation more; her father Johann Martisch (P0279) was dead. Anna, daughter of Franz Novosad, probably Nikolaus's sister, × Josef Mareček, soldier, 16 Jan 1780 (S0204, P0319, P0320). Thomas Doležal of Lípa no. 6, son of Matthias, × Katharina, daughter of the mayor Wenzel Kraiča, 31 Jan 1780 (S0205, source only). Martin, son of Franz Novosad, lodger in the pasekas, probably Nikolaus's brother, × Elisabeth Kozel, 20 Jan 1782 (S0206, P0321, P0322). Probable baptism of Anna Martisch, 1 Aug 1750, mother Elisabetha (S0207, P0323). Martin, son of Franz Novosad and Anna, baptised 23 Jul 1752 (S0208, P0324). Peter, son of Wenzel Novosad and Barbara, baptised 18 Nov 1752 (S0209, source only). Anna Theresia Martisch, same parents, baptised 17 Oct 1753 (S0210). Josef, son of Franz Novosad, lodger, and Anna, baptised 5 Dec 1754 (S0211, P0325). Read only, not saved as a source: Teresia, baptised 17 Apr 1756, daughter of Wenzel Novosad, incola et passecarius (settler on the clearings) in Želechovice, and Barbara; godparents Josef Lukschik, passecarius, and Katharina (p. 33, scan 17 right). Same parents as Peter of 1752 (S0209); how Wenzel is related to Franz is not known.",
+    "negative_searches": [
+      "Book 4987, marriages February 1773 to the end of 1783 (scans 135 to 152, end of the marriages) read entry by entry from whole-page pictures: no marriage of Thomas Doležal × Katharina Leiterbach, of Fabian Skubal × Rosina Pastyříková (before August 1778), or of Peter Nowosad. One groom's surname is not readable: 29 July 1782, Lípa, son of Jakob.",
+      "Book 4987, births January 1750 to 30 April 1756 (scans 1 to 17): the only Nowosad children are Martin and Peter (both 1752, scan 8) and Josef (1754, scan 14); no Nikolaus or Anna. A few surnames at the right edge of scans 5 to 13 were blurred, but no father there is called Franz Novosad."
+    ],
+    "open_questions": [
+      "Peter Novosad, unmarried in January 1780, lodger in the pasekas in January 1782, witness in 1777 (twice), 1778, 1780 and 1782: probably the son of Wenzel, baptised on 18 November 1752 (S0209), and not a brother of Nikolaus? Not stated.",
+      "Wenzel Nowosad, Passeker in Želechovice, father of Theresia, who married Martin Wawruscha of Jaroslavice on 31 January 1779: related to Franz?",
+      "Is Thomas Doležal of S0205 the father of Rosina (P0283)? Look for a marriage of the widower Thomas with Katharina Leiterbach after January 1780, and for the death of Katharina née Kraiča. His brother Wenzel, same house, × Katharina Szczulin(?) on the same day.",
+      "Doležal fathers in Lípa: Jakob (dead by January 1774), Georg (dead by June 1774), Matthias (1774), Josef (dead by November 1776). Jakob, son of the late Georg, × Rosina Wrablik, 21 September 1779. Johann, son of Jakob, × Rosina, widow of Georg Stiasta(?), 7(?) July 1783, Lípa pasekas, non-Catholic; Veronika, daughter of the late Georg, farmer in Lípa, × widower Joseph Mischkařzik, October 1783.",
+      "Franz Lauterbach, widower, Želechovice no. 32, × Justina, daughter of the late Matthias Wentrča(?) of Lípa, 14 June 1773: the couple who died in 1808 and 1809.",
+      "Elisabeth, widow of Anton 'Martischu'(?) of Příluky, married again on 18 September 1780: family of Anna Martisch? The surname is not read safely.",
+      "Petrus Smigura(?) of Zlín, witness in Klečůvka on 19 January 1783 (scan 151): related to Franz Šmigura, father of Veronika? Not stated.",
+      "Which Anna Martisch married Nikolaus and died in 1826 aged 78: the one of 1 August 1750 (S0207) or Anna Theresia of 17 October 1753 (S0210)? Look for a child burial of Anna Martisch 1750–1753 in the deaths of 4987, and for an older Anna in Zlín 4154, about 1746–1750. The birth date of P0282 stays 'c. 1748'.",
+      "Wenzel Doležal, son of Matthias and Anna of Lípa, baptised 13 August 1750 (scan 2): probably the brother of Thomas of S0205.",
+      "Nikolaus is not in the births of January 1750 to April 1756: either born before 1750 (Zlín 4154) or later (4987 from scan 18).",
+      "Joseph Mareček, son of Joseph and Rosina of Želechovice, baptised 18 March 1753 (scan 9): the soldier Josef (P0320), husband of Anna Novosadová? Only the name agrees."
+    ],
+    "corrections": [
+      "P0279 Johann Martisch: death 'before 1836-12-17 († per S0166)' -> before 1778-11-08.",
+      "P0281 Nikolaus: father '' -> P0318 Franz.",
+      "E1750-08-01-birth-anna-martischova: probable -> possible, because of the second Anna of 1753 (S0210)."
+    ],
+    "method_notes": "Book 4987 (Želechovice births, marriages, deaths 1750–1783, MZA detail 4841, film 00-B07275, 214 scans, no index): address number = scan x 10. Marriages: scan 135 = 1773, 136 = 1773/1774, 138 = 1774/1775, 140 = 1776, 141 = 1776/1777, 142 = 1777/1778, 143 = 1778/1779, 144 = 1779/1780, 145 = January to July 1780, 146 = 1780/1781, 147 = 1781, 148 = January 1782, 149 = to May 1782, 150 = June to November 1782, 151 = January to June 1783, 152 = June to November 1783, end of the marriages. Some weddings of Mladcová are in this book (1783). A picture of the whole double page, enlarged, is readable. Births start at scan 1 (p. 1, January 1750); scan 2 = March to September 1750; scan 3 = September 1750 to January 1751 (p. 4, 5). Scan 4 = January to April 1751, 5 = to September 1751, 6 = to January 1752, 7 = to June 1752, 8 = July to December 1752 (p. 14, 15). Scan 9 = January to April 1753, 10 = to 19 October 1753 (p. 18, 19). Scan 11 = October 1753 to February 1754, 12 = to July 1754, 13 = to November 1754, 14 = to 23 February 1755 (p. 26, 27). From November 1753 the father's status is given (rusticus, incola, inquilinus). Scan 15 = March to 9 August 1755 (p. 28, 29), 16 = 12 August 1755 to 29 January 1756 (p. 30, 31), 17 = 30 January to 30 April 1756 (p. 32, 33)."
   }
 ]
